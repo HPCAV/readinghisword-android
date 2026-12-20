@@ -88,7 +88,20 @@ def main():
     adb("shell", "am", "start", "-W", "-n", f"{PKG}/com.readinghisword.app.MainActivity")
     time.sleep(3)
     shot("01-first-run")
-    tap(r"^Continue$", timeout=45)  # a cold emulator can take a while to draw the first frame
+    # A cold emulator can take a while to draw the first frame, and may show a system dialog
+    # ("isn't responding", "Wait") over the app: dismiss it and start the app again, up to three times.
+    for attempt in range(3):
+        if tap(r"^Continue$", timeout=40, required=False):
+            break
+        texts = [n.get("text") for n in nodes() if n.get("text")]
+        log.append(f"first run not found (attempt {attempt + 1}); on screen: {texts[:20]}")
+        print(log[-1])
+        for b in (r"^Wait$", r"^Close app$", r"^OK$"):
+            tap(b, timeout=1, required=False)
+        adb("shell", "am", "start", "-W", "-n", f"{PKG}/com.readinghisword.app.MainActivity", check=False)
+        time.sleep(5)
+    else:
+        raise RuntimeError("not found: ^Continue$")
     time.sleep(2)
     shot("02-today")
     tap(r"^Lessons$", lowest=True)
