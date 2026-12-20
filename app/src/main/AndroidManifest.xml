@@ -7,6 +7,13 @@
     <!-- Reading-plan reminders, only if the reader turns them on (Android 13+ asks). -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
+    <!-- Word study: the device's own text-to-speech reads Hebrew and Greek words when no recording is installed. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+    </queries>
+
     <application
         android:name=".RhwApplication"
         android:allowBackup="false"

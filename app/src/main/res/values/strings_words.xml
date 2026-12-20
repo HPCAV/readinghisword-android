@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Word study and interlinear (Phase 6). English only for now; other languages fall back to English. -->
+<resources>
+    <string name="words_study_needed">The interlinear for %1$s (Hebrew or Greek words under each verse, with their meaning and parsing) comes with its study data.</string>
+    <string name="words_download_study">Download study data for %1$s (%2$s)</string>
+    <string name="words_download_study_nosize">Download study data for %1$s</string>
+    <string name="words_words_needed">The lexicons, concordance and usage of each word come with the word studies.</string>
+    <string name="words_download_words">Download word studies (%1$s)</string>
+    <string name="words_download_words_nosize">Download word studies</string>
+    <string name="words_audio_needed">Recorded pronunciations of each word are a separate download; until then the device’s voice reads the word.</string>
+    <string name="words_download_audio">Download pronunciations (%1$s)</string>
+    <string name="words_download_audio_nosize">Download pronunciations</string>
+    <string name="words_hide_interlinear">Turn off the interlinear</string>
+    <string name="words_pick">Tap a word for its lexicons, concordance and usage.</string>
+</resources>

@@ -105,6 +105,12 @@ import com.readinghisword.app.ui.common.RhwTopBar
 import com.readinghisword.app.ui.common.rhwApp
 import com.readinghisword.app.ui.common.shareText
 import com.readinghisword.app.ui.common.userDataState
+import com.readinghisword.app.ui.study.word.InterlinearChip
+import com.readinghisword.app.ui.study.word.InterlinearHeader
+import com.readinghisword.app.ui.study.word.VerseInterlinear
+import com.readinghisword.app.ui.study.word.WordStudySheet
+import com.readinghisword.app.ui.study.word.WordTarget
+import com.readinghisword.app.ui.study.word.rememberInterlinear
 import com.readinghisword.app.ui.theme.isAppInDarkTheme
 import com.readinghisword.app.userdata.UserDataStore
 import com.readinghisword.core.content.ContentEvents
@@ -293,11 +299,14 @@ fun ChapterScreen(
     val listState = rememberLazyListState()
     LaunchedEffect(bookId, chapter, verse) {
         app.userData.setLastBible(bookId, chapter)
-        // +1: the "Chapter n" heading is the list's first item.
-        if (verse > 1 && verses != null) listState.scrollToItem(verses.indexOfFirst { it.first == verse }.coerceAtLeast(0) + 1)
+        // +2: the "Chapter n" heading and the interlinear header are the list's first items.
+        if (verse > 1 && verses != null) listState.scrollToItem(verses.indexOfFirst { it.first == verse }.coerceAtLeast(0) + 2)
     }
     var selected by remember(bookId, chapter, verse) { mutableStateOf(if (verse > 0) verse else 0) }
     var sheetFor by remember { mutableStateOf<Int?>(null) }
+    // Word study (ui/study/word): the interlinear under each verse and the word panel.
+    val interlinear = book?.let { rememberInterlinear(it.slug, chapter) }
+    var wordAt by remember { mutableStateOf<WordTarget?>(null) }
     val dark = isAppInDarkTheme()
     val scale = readingSizePercent() / 100f
     val hasPrev = chapter > 1
@@ -353,6 +362,7 @@ fun ChapterScreen(
                     modifier = Modifier.semantics { contentDescription = ver.name },
                 )
             }
+            InterlinearChip()
         }
         if (book == null || verses == null) {
             EmptyState(stringResource(R.string.chapter_missing))
@@ -368,6 +378,7 @@ fun ChapterScreen(
                     modifier = Modifier.padding(start = 20.dp, end = 20.dp, top = 8.dp, bottom = 8.dp).clickable { onBookPicker(bookId) }.semantics { heading() },
                 )
             }
+            item(key = "interlinear") { if (interlinear != null) InterlinearHeader(interlinear, bookName) }
             itemsIndexed(verses, key = { _, v -> v.first }) { _, (v, t) ->
                 val key = UserDataStore.verseKey(book.slug, chapter, v)
                 val m = user.marks[key]
@@ -416,6 +427,7 @@ fun ChapterScreen(
                     if (!m?.note.isNullOrBlank()) {
                         Text(m!!.note, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 2.dp, start = 16.dp))
                     }
+                    if (interlinear != null) VerseInterlinear(interlinear, v) { w -> wordAt = WordTarget(book.id, book.slug, chapter, v, w.s) }
                 }
             }
             // A version that isn't public domain (CC BY-SA and the like) carries its notice wherever its text is shown.
@@ -482,6 +494,7 @@ fun ChapterScreen(
                     if (onSermons != null) {
                         TextButton(onClick = { sheetFor = null; onSermons(bookId, chapter, v) }) { Text(stringResource(R.string.site_sermons)) }
                     }
+                    TextButton(onClick = { sheetFor = null; wordAt = WordTarget(book.id, book.slug, chapter, v) }) { Text(stringResource(R.string.site_word_study)) }
                 }
                 Text(stringResource(R.string.site_highlight), style = MaterialTheme.typography.titleMedium)
                 Row(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalAlignment = Alignment.CenterVertically) {
@@ -514,6 +527,9 @@ fun ChapterScreen(
                 }
             }
         }
+    }
+    wordAt?.let { t ->
+        WordStudySheet(t, bookName, onDismiss = { wordAt = null }, onOpenRef = { b, c, _ -> wordAt = null; onChapter(b, c) })
     }
 }
 
