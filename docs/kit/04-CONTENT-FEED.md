@@ -84,6 +84,12 @@ File URLs are `base + p` (so most packs point at the existing `/study/…` files
 
 Measure the "?" sizes in Phase 0 and fill them in.
 
+Gap found in Phase 6 (Dec 20, 2026): the word study panel also reads `/study/data/extra/kjvcounts/<H|G><nn>.json`
+(KJV word counts) and `/study/data/syn/bystrong.json`, `syn/trench.json`, `syn/girdlestone.json` (synonyms), but no
+pack in the live feed lists them (`words` has base `/study/data/words/`; `topics` carries only `extra/harmony.json`).
+The app looks these paths up in any pack on the device whose `base` contains them, so adding them to a pack with base
+`/study/data/` (e.g. the `topics` pack, or a new `words-extra`) makes them work with no app change.
+
 ## New lesson files (built by `build/build.mjs`)
 
 - `/app/v1/lessons/index.json`:

@@ -12,7 +12,4 @@
     <string name="words_download_audio_nosize">Download pronunciations</string>
     <string name="words_hide_interlinear">Turn off the interlinear</string>
     <string name="words_pick">Tap a word for its lexicons, concordance and usage.</string>
-    <string name="words_no_words">No Hebrew or Greek words for this verse.</string>
-    <string name="words_strongs">Strong’s %1$s</string>
-    <string name="words_queued">Queued. Follow it on the Downloads page.</string>
 </resources>

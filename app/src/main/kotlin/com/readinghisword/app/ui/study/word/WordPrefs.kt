@@ -1,5 +1,6 @@
 package com.readinghisword.app.ui.study.word
 
+import android.annotation.SuppressLint
 import android.content.Context
 import androidx.core.content.edit
 import com.readinghisword.app.content.study.StudyChapter
@@ -16,6 +17,8 @@ class WordPrefs private constructor(private val app: Context) {
     companion object {
         val EDITIONS = listOf("SBL", "TR", "Byz")
 
+        // Holds only the application context.
+        @SuppressLint("StaticFieldLeak")
         @Volatile private var instance: WordPrefs? = null
 
         /** One per application (a new one when the application changes, as between Robolectric tests). */

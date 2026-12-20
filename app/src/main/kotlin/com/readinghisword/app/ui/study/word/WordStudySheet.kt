@@ -38,6 +38,7 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
@@ -49,6 +50,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
@@ -124,7 +126,8 @@ fun WordStudyPanel(target: WordTarget, bookName: String, onClose: () -> Unit, on
 @Composable
 private fun VersePicker(il: InterlinearState, v: Int, bookName: String, onWord: (IlWord) -> Unit) {
     val ctx = LocalContext.current
-    val ed = WordPrefs.get(ctx).edition.value
+    val res = LocalResources.current
+    val ed by WordPrefs.get(ctx).edition.collectAsState()
     if (!il.loaded) {
         Text(stringResource(R.string.site_load_word))
         return
@@ -134,7 +137,7 @@ private fun VersePicker(il: InterlinearState, v: Int, bookName: String, onWord: 
         MissingPackCard(
             packId = WordStudyRepository.studyPack(il.slug),
             message = stringResource(R.string.words_study_needed, bookName),
-            label = { size -> if (size != null) ctx.getString(R.string.words_download_study, bookName, size) else ctx.getString(R.string.words_download_study_nosize, bookName) },
+            label = { size -> if (size != null) res.getString(R.string.words_download_study, bookName, size) else res.getString(R.string.words_download_study_nosize, bookName) },
         )
         return
     }
@@ -164,6 +167,7 @@ private fun WordView(
     onOpenRef: (String, Int, Int) -> Unit,
 ) {
     val ctx = LocalContext.current
+    val res = LocalResources.current
     val repo = remember { WordStudyRepository.get(ctx) }
     val loaded by produceState(Loaded(false, null, false, null, emptyList(), false), s) {
         value = withContext(Dispatchers.IO) {
@@ -225,7 +229,7 @@ private fun WordView(
             MissingPackCard(
                 packId = WordStudyRepository.WORDS_PACK,
                 message = stringResource(R.string.words_words_needed),
-                label = { size -> if (size != null) ctx.getString(R.string.words_download_words, size) else ctx.getString(R.string.words_download_words_nosize) },
+                label = { size -> if (size != null) res.getString(R.string.words_download_words, size) else res.getString(R.string.words_download_words_nosize) },
                 modifier = Modifier.padding(vertical = 12.dp),
             )
         } else {
@@ -277,7 +281,7 @@ private fun HtmlText(html: String, onWord: (String) -> Unit, openRef: (String) -
 /** Lexicons in the site's order, Strong's first and open; then synonyms, then the offer of recorded pronunciations. */
 @Composable
 private fun LexiconTab(e: WordEntry, repo: WordStudyRepository, loaded: Loaded, onWord: (String) -> Unit, openRef: (String) -> Unit) {
-    val ctx = LocalContext.current
+    val res = LocalResources.current
     val listed = remember(e.hebrew) { repo.lexicons(e.hebrew) }
     val ids = remember(e, listed) { WordStudy.lexiconOrder(listed.map { it.id }, e.lex.keys) }
     if (ids.isEmpty()) Note(stringResource(R.string.site_no_lex))
@@ -308,7 +312,7 @@ private fun LexiconTab(e: WordEntry, repo: WordStudyRepository, loaded: Loaded, 
         MissingPackCard(
             packId = WordStudyRepository.AUDIO_PACK,
             message = stringResource(R.string.words_audio_needed),
-            label = { size -> if (size != null) ctx.getString(R.string.words_download_audio, size) else ctx.getString(R.string.words_download_audio_nosize) },
+            label = { size -> if (size != null) res.getString(R.string.words_download_audio, size) else res.getString(R.string.words_download_audio_nosize) },
             modifier = Modifier.padding(top = 12.dp),
         )
     }

@@ -28,6 +28,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
@@ -77,6 +78,7 @@ fun InterlinearChip() {
 @Composable
 fun InterlinearHeader(state: InterlinearState, bookName: String) {
     val ctx = LocalContext.current
+    val res = LocalResources.current
     val prefs = WordPrefs.get(ctx)
     val on by prefs.interlinear.collectAsState()
     if (!on || !state.loaded) return
@@ -86,8 +88,8 @@ fun InterlinearHeader(state: InterlinearState, bookName: String) {
             packId = WordStudyRepository.studyPack(state.slug),
             message = stringResource(R.string.words_study_needed, bookName),
             label = { size ->
-                if (size != null) ctx.getString(R.string.words_download_study, bookName, size)
-                else ctx.getString(R.string.words_download_study_nosize, bookName)
+                if (size != null) res.getString(R.string.words_download_study, bookName, size)
+                else res.getString(R.string.words_download_study_nosize, bookName)
             },
             modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
         ) {
