@@ -17,6 +17,7 @@ import androidx.navigation.navArgument
 import com.readinghisword.app.ui.bible.BibleHomeScreen
 import com.readinghisword.app.ui.bible.ChapterGridScreen
 import com.readinghisword.app.ui.bible.ChapterScreen
+import com.readinghisword.app.ui.study.passage.PassageStudyScreen
 import com.readinghisword.app.ui.common.rhwApp
 import com.readinghisword.app.ui.lessons.LessonScreen
 import com.readinghisword.app.ui.lessons.LessonsHomeScreen
@@ -44,6 +45,7 @@ private object Routes {
     const val BIBLE = "bible"
     const val CHAPTERS = "chapters/{book}"
     const val READ = "read/{book}/{chapter}?v={v}"
+    const val STUDY = "study/{book}/{chapter}?v={v}"
     const val NOTES = "notes"
     const val MORE = "more"
     const val LANGUAGE = "more/language"
@@ -61,13 +63,14 @@ private object Routes {
     fun lesson(id: String) = "lesson/$id"
     fun chapters(book: String) = "chapters/$book"
     fun read(book: String, chapter: Int, v: Int = 0) = "read/$book/$chapter?v=$v"
+    fun study(book: String, chapter: Int, v: Int = 0) = "study/$book/$chapter?v=$v"
     fun planSetup(series: String? = null) = "plan/setup" + (series?.let { "?series=$it" } ?: "")
 }
 
 private fun tabFor(route: String?): Destination = when {
     route == null -> Destination.Today
     route.startsWith("lesson") || route.startsWith("series") -> Destination.Lessons
-    route.startsWith("bible") || route.startsWith("chapters") || route.startsWith("read") -> Destination.Bible
+    route.startsWith("bible") || route.startsWith("chapters") || route.startsWith("read") || route.startsWith("study") -> Destination.Bible
     route.startsWith("notes") -> Destination.Notes
     route.startsWith("more") -> Destination.More
     else -> Destination.Today
@@ -197,6 +200,25 @@ private fun AppNavHost(nav: NavHostController) {
                 onChapter = { b, c -> nav.navigate(Routes.read(b, c)) { popUpTo(Routes.READ) { inclusive = true } } },
                 onBookPicker = { b -> nav.navigate(Routes.chapters(b)) },
                 onSermons = { b, c, v -> nav.navigate(SermonRoutes.list(b, c, v)) },
+                onStudy = { v -> nav.navigate(Routes.study(a?.getString("book").orEmpty(), a?.getInt("chapter") ?: 1, v)) },
+            )
+        }
+        composable(
+            Routes.STUDY,
+            listOf(
+                navArgument("book") { type = NavType.StringType },
+                navArgument("chapter") { type = NavType.IntType },
+                navArgument("v") { type = NavType.IntType; defaultValue = 0 },
+            ),
+        ) { e ->
+            val a = e.arguments
+            PassageStudyScreen(
+                bookId = a?.getString("book").orEmpty(),
+                chapter = a?.getInt("chapter") ?: 1,
+                verse = a?.getInt("v") ?: 0,
+                onBack = { nav.popBackStack() },
+                onPassage = openPassage,
+                onLesson = openLesson,
             )
         }
         composable(Routes.NOTES) {

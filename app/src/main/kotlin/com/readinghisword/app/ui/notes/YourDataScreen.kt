@@ -87,7 +87,8 @@ fun YourDataScreen(onBack: () -> Unit) {
     var confirmPurge by remember { mutableStateOf<Mark?>(null) }
     var confirmPurgeAll by remember { mutableStateOf(false) }
 
-    fun toast(msg: String) = Toast.makeText(context, msg, Toast.LENGTH_LONG).show()
+    // Callers may be on a database thread; toasts need the main thread.
+    fun toast(msg: String) { android.os.Handler(android.os.Looper.getMainLooper()).post { Toast.makeText(context, msg, Toast.LENGTH_LONG).show() } }
 
     val passError = when {
         !protect -> null

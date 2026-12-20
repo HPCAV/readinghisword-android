@@ -44,7 +44,7 @@ class RhwPack(private val store: PackStore, private val entryFor: (String) -> Ma
                     )
             }
             zip.putNextEntry(ZipEntry(INFO))
-            zip.write(PackJson.writeRhwPackInfo(entries, java.time.Instant.now().toString()).toByteArray())
+            zip.write(PackJson.writeRhwPackInfo(entries, java.text.SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss'Z'", java.util.Locale.ROOT).apply { timeZone = java.util.TimeZone.getTimeZone("UTC") }.format(java.util.Date())).toByteArray())
             zip.closeEntry()
             for (list in lists) {
                 zip.putNextEntry(ZipEntry("$LISTS${list.id}.json"))
