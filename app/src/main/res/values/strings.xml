@@ -83,5 +83,9 @@ Libraries: AndroidX (including WorkManager), Jetpack Compose, Kotlin, kotlinx.se
     <string name="pack_name_outlines_en">Lesson outlines (English)</string>
     <string name="pack_name_lessons_index">Lesson list</string>
     <string name="pack_name_figures">Figures for the outlines</string>
-    <string name="pack_name_meta">Bible books</string>
+    <string name="pack_name_study_core">Bible books</string>
+    <string name="pack_name_ui">Languages and Bible list</string>
+    <string name="pack_name_plans">Reading plans</string>
+    <string name="outline_show_original">Show the English original</string>
+    <string name="outline_show_translation">Show the translation</string>
 </resources>

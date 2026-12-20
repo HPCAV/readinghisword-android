@@ -113,7 +113,7 @@ class ContentEngine private constructor(private val context: Context) {
         },
     )
     val installer = PackInstaller(store, http)
-    val rhwPack = RhwPack(store)
+    val rhwPack = RhwPack(store) { id -> feed.cached()?.pack(id) }
 
     private val prefs = context.getSharedPreferences("content_engine", Context.MODE_PRIVATE)
     private val _allowMobileData = MutableStateFlow(prefs.getBoolean("allow_mobile_data", false))
@@ -189,6 +189,36 @@ class ContentEngine private constructor(private val context: Context) {
                 enqueueInstall(id, latest.bytes)
                 id
             }
+        }
+    }
+
+    /**
+     * First launch in a language (docs/app-feed.md, `auto` packs): queues that language's translated outlines and
+     * default Bible, unless they are already on the device, through the usual per-pack work (so the Wi‑Fi rule
+     * applies and the Downloads screen shows progress). Each pack is queued this way once: one the reader removes
+     * later isn't brought back. Returns the ids queued, or null if the feed couldn't be reached. Until the feed
+     * has both packs for the language (a language may have no translated outlines yet) later calls look again.
+     */
+    suspend fun queueLanguagePacks(lang: String, outlinesLang: String, defaultBible: String?): List<String>? {
+        val doneKey = "lang_packs_done:$lang"
+        if (prefs.getBoolean(doneKey, false)) return emptyList()
+        val manifest = try {
+            feed.fetch().manifest
+        } catch (_: Exception) {
+            return null
+        }
+        return withContext(Dispatchers.IO) {
+            val packs = manifest.languagePacks(lang, outlinesLang, defaultBible)
+            val queued = packs
+                .filter { !prefs.getBoolean("auto_queued:${it.id}", false) && store.current(it.id) == null }
+                .onEach {
+                    enqueueInstall(it.id, it.bytes)
+                    prefs.edit { putBoolean("auto_queued:${it.id}", true) }
+                }
+                .map { it.id }
+            val complete = packs.any { it.kind == "bible" } && (outlinesLang == "en" || packs.any { it.kind == "outlines" })
+            if (complete) prefs.edit { putBoolean(doneKey, true) }
+            queued
         }
     }
 

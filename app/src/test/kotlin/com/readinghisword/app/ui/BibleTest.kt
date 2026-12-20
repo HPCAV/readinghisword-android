@@ -83,4 +83,21 @@ class BibleTest : UiTestBase() {
         waitForText(str(R.string.site_highlight))
         shot("15_verse_sheet_kjv_bsb")
     }
+
+    @Test
+    fun downloadedVersionWithItsLicenseNotice() {
+        // A Bible downloaded from the feed (here Neno, Swahili, CC BY-SA): it can be shown with the bundled ones, with its notice.
+        installTestPack(app, "bible-onen", "/study/onen/", mapOf("Jhn.json" to """{"3":{"16":"Kwa maana jinsi hii Mungu aliupenda ulimwengu."}}"""))
+        launch(versions = listOf("kjv", "onen"))
+        openPassage("John 3", "John 3")
+        waitForText("KJV · Neno")
+        compose.onNode(hasScrollToKeyAction()).performScrollToKey(16)
+        waitFor(descStartsWith("16. ") and hasContentDescription("Neno: Kwa maana", substring = true))
+        compose.onNode(hasScrollToKeyAction()).performScrollToKey("notices")
+        waitForText("Licensed under CC BY-SA 4.0", substring = true)
+        shot("23_chapter_kjv_neno")
+        // The bundled BSB is offered too; adding it makes three.
+        waitFor(hasContentDescription("Berean Standard Bible") and hasClickAction()).performClick()
+        waitForText("KJV · Neno · BSB")
+    }
 }

@@ -14,13 +14,16 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import com.readinghisword.app.R
+import com.readinghisword.app.ui.Languages
 import com.readinghisword.app.ui.bible.READING_WIDTH
 import com.readinghisword.app.ui.bible.rememberBookNames
 import com.readinghisword.app.ui.common.rhwApp
@@ -34,6 +37,8 @@ fun TodayScreen(onLesson: (String) -> Unit, onChapter: (String, Int) -> Unit, on
     val content = app.content
     val user = userDataState()
     val names = rememberBookNames()
+    val context = LocalContext.current
+    val lang = remember { Languages.current(context).code }
     Column(
         Modifier.fillMaxSize().verticalScroll(rememberScrollState())
             .wrapContentWidth(Alignment.CenterHorizontally).widthIn(max = READING_WIDTH)
@@ -46,7 +51,7 @@ fun TodayScreen(onLesson: (String) -> Unit, onChapter: (String, Int) -> Unit, on
         val lastBible = user.lastBible?.split(" ")?.takeIf { it.size == 2 }
         if (last != null || lastBible != null) {
             Text(stringResource(R.string.continue_reading), style = MaterialTheme.typography.titleMedium)
-            if (last != null) Card(eyebrow = last.seriesTitle, title = last.passage, body = last.heading) { onLesson(last.id) }
+            if (last != null) Card(eyebrow = last.seriesTitle, title = last.passageIn(lang), body = last.headingIn(lang)) { onLesson(last.id) }
             if (lastBible != null) {
                 val (bookId, c) = lastBible
                 Card(eyebrow = stringResource(R.string.bible), title = "${names[bookId] ?: bookId} $c", body = null) { onChapter(bookId, c.toIntOrNull() ?: 1) }
@@ -55,7 +60,7 @@ fun TodayScreen(onLesson: (String) -> Unit, onChapter: (String, Int) -> Unit, on
 
         content.newestLesson()?.let { l ->
             Text(stringResource(R.string.newest_lesson), style = MaterialTheme.typography.titleMedium)
-            Card(eyebrow = formatDate(l.date) + " · " + l.seriesTitle, title = l.passage, body = l.heading) { onLesson(l.id) }
+            Card(eyebrow = formatDate(l.date) + " · " + l.seriesTitle, title = l.passageIn(lang), body = l.headingIn(lang)) { onLesson(l.id) }
         }
 
         content.series.firstOrNull { it.current }?.let { s ->

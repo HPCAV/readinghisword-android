@@ -6,6 +6,7 @@ import android.content.Context
 import android.widget.Toast
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -27,6 +28,7 @@ import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -79,7 +81,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.readinghisword.app.R
 import com.readinghisword.app.content.BibleBook
-import com.readinghisword.app.settings.BUNDLED_VERSIONS
+import com.readinghisword.app.content.BibleInfo
+import com.readinghisword.app.settings.MAX_BIBLE_VERSIONS
 import com.readinghisword.app.ui.Languages
 import com.readinghisword.app.ui.common.EmptyState
 import com.readinghisword.app.ui.common.RhwTopBar
@@ -87,6 +90,7 @@ import com.readinghisword.app.ui.common.rhwApp
 import com.readinghisword.app.ui.common.shareText
 import com.readinghisword.app.ui.common.userDataState
 import com.readinghisword.app.userdata.UserDataStore
+import com.readinghisword.core.content.ContentEvents
 import com.readinghisword.core.ref.RefParser
 import kotlinx.coroutines.launch
 
@@ -224,7 +228,17 @@ fun ChapterGridScreen(bookId: String, onBack: () -> Unit, onChapter: (Int) -> Un
     }
 }
 
-/** One chapter of the KJV. Tap a verse for bookmark, highlight, note, copy and share. */
+/**
+ * The versions to show: the reader's choice, less any no longer on the device; until they choose (or if none of
+ * theirs is left), their language's default Bible when it's on the device, else the KJV.
+ */
+fun chosenVersions(stored: List<String>, available: List<BibleInfo>, languageDefault: String?): List<String> {
+    val dirs = available.map { it.dir }.toSet()
+    stored.filter { it in dirs }.takeIf { it.isNotEmpty() }?.let { return it.take(MAX_BIBLE_VERSIONS) }
+    return listOfNotNull(languageDefault?.takeIf { it in dirs } ?: "kjv")
+}
+
+/** One chapter in the reader's Bible versions (1 to 4 side by side). Tap a verse for bookmark, highlight, note, copy and share. */
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
 fun ChapterScreen(
@@ -243,11 +257,15 @@ fun ChapterScreen(
     val names = rememberBookNames()
     val user = userDataState()
     val scope = rememberCoroutineScope()
-    val chosen by app.settings.bibleVersions.collectAsState(initial = listOf("kjv"))
-    val texts = remember(bookId, chapter, chosen) { chosen.mapNotNull { d -> content.chapter(d, bookId, chapter)?.let { d to it.toMap() } } }
+    val stored by app.settings.bibleVersions.collectAsState(initial = emptyList())
+    val generation by ContentEvents.generation.collectAsState()
+    // Every Bible on the device: the bundled KJV and BSB and any the reader downloaded (Downloads, or their language's default).
+    val available = remember(generation) { content.availableBibles() }
+    val chosen = remember(stored, available) { chosenVersions(stored, available, content.languageDefaultBible(Languages.current(context).code)) }
+    val texts = remember(bookId, chapter, chosen, generation) { chosen.mapNotNull { d -> content.chapter(d, bookId, chapter)?.let { d to it.toMap() } } }
     // Verse numbers follow the first version that has the chapter (all are aligned to KJV numbering).
     val verses = remember(texts) { texts.firstOrNull()?.second?.let { m -> m.keys.sorted().map { it to m.getValue(it) } } }
-    val abbr = { d: String -> BUNDLED_VERSIONS.firstOrNull { it.dir == d }?.abbr ?: d.uppercase() }
+    val abbr = { d: String -> content.bibleInfo(d).short }
     val bookName = names[bookId] ?: book?.name ?: bookId
     val enName = book?.name ?: bookId
     val listState = rememberLazyListState()
@@ -269,16 +287,22 @@ fun ChapterScreen(
                 Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = stringResource(R.string.site_next_ch))
             }
         }
-        Row(Modifier.padding(horizontal = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            BUNDLED_VERSIONS.forEach { ver ->
+        // 1 to 4 versions side by side, as on the site: the chosen ones first, in their order, then the rest on the device.
+        Row(
+            Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()).padding(horizontal = 12.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+        ) {
+            val ordered = chosen.mapNotNull { d -> available.firstOrNull { it.dir == d } } + available.filter { it.dir !in chosen }
+            ordered.forEach { ver ->
                 val on = ver.dir in chosen
                 FilterChip(
                     selected = on,
+                    enabled = on || chosen.size < MAX_BIBLE_VERSIONS,
                     onClick = {
-                        val next = if (on) chosen - ver.dir else BUNDLED_VERSIONS.map { it.dir }.filter { it in chosen || it == ver.dir }
+                        val next = if (on) chosen - ver.dir else chosen + ver.dir
                         if (next.isNotEmpty()) scope.launch { app.settings.setBibleVersions(next) }
                     },
-                    label = { Text(ver.abbr) },
+                    label = { Text(ver.short) },
                     modifier = Modifier.semantics { contentDescription = ver.name },
                 )
             }
@@ -344,6 +368,17 @@ fun ChapterScreen(
                     }
                     if (!m?.note.isNullOrBlank()) {
                         Text(m!!.note, style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 2.dp, start = 16.dp))
+                    }
+                }
+            }
+            // A version that isn't public domain (CC BY-SA and the like) carries its notice wherever its text is shown.
+            val notices = texts.map { content.bibleInfo(it.first) }.filter { !it.publicDomain && it.notice.isNotEmpty() }
+            if (notices.isNotEmpty()) {
+                item(key = "notices") {
+                    Column(Modifier.padding(horizontal = 20.dp, vertical = 8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                        notices.forEach { b ->
+                            Text(b.notice, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        }
                     }
                 }
             }
