@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sync.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sync_h">المزامنة بين أجهزتك</string>
+    <string name="sync_p">اجعل ملاحظاتك وتظليلاتك والدروس المقروءة والخطط متطابقة على هواتفك وأجهزتك اللوحية عبر مجلد تختاره: في Google Drive أو Dropbox أو OneDrive أو Nextcloud أو مجلد Syncthing أو بطاقة ذاكرة. يحتفظ كل جهاز هناك بملفه الخاص. لا يذهب شيء إلى أي مكان آخر.</string>
+    <string name="sync_choose">اختر مجلد المزامنة</string>
+    <string name="sync_change">تغيير المجلد</string>
+    <string name="sync_folder">المجلد: %1$s</string>
+    <string name="sync_folder_unnamed">المجلد الذي اخترته</string>
+    <string name="sync_now">زامِن الآن</string>
+    <string name="sync_running">جارٍ المزامنة…</string>
+    <string name="sync_last">آخر مزامنة: %1$s</string>
+    <string name="sync_never">لم تتم المزامنة بعد.</string>
+    <string name="sync_changes">من أجهزتك الأخرى: جديد: %1$d · محدَّث: %2$d · محذوف: %3$d</string>
+    <string name="sync_stop">إيقاف المزامنة</string>
+    <string name="sync_stop_q">إيقاف المزامنة مع هذا المجلد؟ تبقى الملفات في المجلد، وتبقى بياناتك على هذا الجهاز.</string>
+    <string name="sync_protect">حماية ملفات المزامنة بعبارة مرور</string>
+    <string name="sync_protect_p">استخدم عبارة المرور نفسها على كل جهاز. تبقى على هذا الجهاز ولا تُكتب أبدًا في المجلد. بدونها لا يمكن قراءة الملفات.</string>
+    <string name="sync_protected">ملفات المزامنة محمية بعبارة مرور.</string>
+    <string name="sync_change_pass">تغيير عبارة المرور</string>
+    <string name="sync_remove_pass">إزالة عبارة المرور</string>
+    <string name="sync_save_pass">حفظ</string>
+    <string name="sync_err_access">لم يعد التطبيق قادرًا على فتح مجلد المزامنة. اختره مرة أخرى.</string>
+    <string name="sync_err_unreachable">تعذّر الوصول إلى مجلد المزامنة الآن. بياناتك آمنة على هذا الجهاز؛ سيحاول التطبيق مرة أخرى.</string>
+    <string name="sync_err_need_pass">بعض الملفات في المجلد محمية بعبارة مرور. أدخلها هنا لجلبها.</string>
+    <string name="sync_err_wrong_pass">ملف من جهاز آخر محمي بعبارة مرور مختلفة. استخدم عبارة المرور نفسها على كل جهاز.</string>
+    <string name="sync_err_damaged">تعذّرت قراءة ملف في المجلد فتم تخطيه. ستعيد المزامنة على ذلك الجهاز كتابته.</string>
+    <string name="pack_export_many">حفظ الحزم في ملف واحد…</string>
+    <string name="pack_export_many_p">اختر الحزم التي تضعها في ملف ‎.rhwpack واحد. على جهاز آخر، افتحه عبر «استيراد ملف حزمة» — دون الحاجة إلى الإنترنت.</string>
+    <string name="pack_export_many_btn">حفظ</string>
+</resources>

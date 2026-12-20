@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_passage.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="passage_study_x">Kẹ́kọ̀ọ́ %1$s</string>
+    <string name="passage_tab_dick">Dick Clark</string>
+    <string name="passage_tab_dict">Ìwé ìtumọ̀</string>
+    <string name="passage_tab_topics">Àwọn kókó</string>
+    <string name="passage_tab_images">Àwọn àwòrán</string>
+    <string name="passage_chapter">Orí</string>
+    <string name="passage_this_verse">Ẹsẹ yìí</string>
+    <string name="passage_pick_verse">Yan ẹsẹ kan lókè.</string>
+    <string name="passage_download_study">Gba àpò ìkẹ́kọ̀ọ́ fún %1$s sílẹ̀ (%2$s)</string>
+    <string name="passage_download_study_nosize">Gba àpò ìkẹ́kọ̀ọ́ fún %1$s sílẹ̀</string>
+    <string name="passage_download_dict">Gba àwọn ìwé ìtumọ̀ Bíbélì sílẹ̀ (%1$s)</string>
+    <string name="passage_download_dict_nosize">Gba àwọn ìwé ìtumọ̀ Bíbélì sílẹ̀</string>
+    <string name="passage_download_topics">Gba àwọn kókó Nave àti ìbámu sílẹ̀ (%1$s)</string>
+    <string name="passage_download_topics_nosize">Gba àwọn kókó Nave àti ìbámu sílẹ̀</string>
+    <string name="passage_download_images">Gba àwọn àwòrán fún %1$s sílẹ̀ (%2$s)</string>
+    <string name="passage_download_images_nosize">Gba àwọn àwòrán fún %1$s sílẹ̀</string>
+    <string name="passage_needs_study">Àlàyé àti ìtọ́kasí fún %1$s wà nínú àpò ìkẹ́kọ̀ọ́ rẹ̀, èyí tí kò tíì sí lórí ẹ̀rọ yìí.</string>
+    <string name="passage_needs_dict">Àwọn ìwé ìtumọ̀ Easton, Smith àti ISBE wà nínú ìgbàsílẹ̀ kan, èyí tí kò tíì sí lórí ẹ̀rọ yìí.</string>
+    <string name="passage_needs_topics">Àwọn kókó Nave àti Ìbámu àwọn Ìyìnrere wà nínú ìgbàsílẹ̀ kan, èyí tí kò tíì sí lórí ẹ̀rọ yìí.</string>
+    <string name="passage_needs_images">Àwọn àwòrán ìkọ́ni fún %1$s kò tíì sí lórí ẹ̀rọ yìí.</string>
+    <string name="passage_queued">Ó wà nínú ìlà. Àwọn ìgbàsílẹ̀ ńlá ń dúró de Wi‑Fi àyàfi tí a bá gba dátà alágbèéká láàyè nínú Ìgbàsílẹ̀.</string>
+    <string name="passage_downloading">Ó ń gbà sílẹ̀… %1$d%%</string>
+    <string name="passage_download_failed">Ìgbàsílẹ̀ náà kò parí. Ẹ tún gbìyànjú.</string>
+    <string name="passage_no_dict_words">Kò sí àkọsílẹ̀ ìwé ìtumọ̀ fún àwọn ọ̀rọ̀ ẹsẹ yìí.</string>
+    <string name="passage_no_topics">Kò sí kókó fún ẹsẹ yìí.</string>
+    <string name="passage_no_images">Kò sí àwòrán fún àwọn ẹsẹ wọ̀nyí.</string>
+    <string name="passage_all_words">Gbogbo ọ̀rọ̀</string>
+    <string name="passage_all_topics">Gbogbo kókó</string>
+    <string name="passage_open_lesson">Ṣí ẹ̀kọ́ náà</string>
+    <string name="passage_public_domain">Ohun ìní gbogbo ènìyàn</string>
+    <string name="passage_nave_license">Nave’s Topical Bible (1896) · Ohun ìní gbogbo ènìyàn</string>
+    <string name="passage_harmony_section">§%1$s %2$s</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_words.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="words_study_needed">%1$s의 원어 대역(각 절 아래의 히브리어 또는 헬라어 단어와 그 뜻 및 문법 분석)은 공부 데이터에 들어 있습니다.</string>
+    <string name="words_download_study">%1$s 공부 데이터 내려받기(%2$s)</string>
+    <string name="words_download_study_nosize">%1$s 공부 데이터 내려받기</string>
+    <string name="words_words_needed">각 단어의 원어 사전, 성구 색인, 용법은 단어 연구에 들어 있습니다.</string>
+    <string name="words_download_words">단어 연구 내려받기(%1$s)</string>
+    <string name="words_download_words_nosize">단어 연구 내려받기</string>
+    <string name="words_audio_needed">각 단어의 녹음된 발음은 따로 내려받습니다. 그전까지는 기기의 음성이 단어를 읽어 줍니다.</string>
+    <string name="words_download_audio">발음 내려받기(%1$s)</string>
+    <string name="words_download_audio_nosize">발음 내려받기</string>
+    <string name="words_hide_interlinear">원어 대역 끄기</string>
+    <string name="words_pick">단어를 누르면 원어 사전, 성구 색인, 용법을 볼 수 있습니다.</string>
+</resources>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_passage.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="passage_study_x">Pag-aralan ang %1$s</string>
+    <string name="passage_tab_dick">Dick Clark</string>
+    <string name="passage_tab_dict">Diksiyonaryo</string>
+    <string name="passage_tab_topics">Mga paksa</string>
+    <string name="passage_tab_images">Mga larawan</string>
+    <string name="passage_chapter">Kabanata</string>
+    <string name="passage_this_verse">Ang talatang ito</string>
+    <string name="passage_pick_verse">Pumili ng talata sa itaas.</string>
+    <string name="passage_download_study">I-download ang study pack para sa %1$s (%2$s)</string>
+    <string name="passage_download_study_nosize">I-download ang study pack para sa %1$s</string>
+    <string name="passage_download_dict">I-download ang mga diksiyonaryo ng Bibliya (%1$s)</string>
+    <string name="passage_download_dict_nosize">I-download ang mga diksiyonaryo ng Bibliya</string>
+    <string name="passage_download_topics">I-download ang mga paksa ni Nave at ang harmony (%1$s)</string>
+    <string name="passage_download_topics_nosize">I-download ang mga paksa ni Nave at ang harmony</string>
+    <string name="passage_download_images">I-download ang mga larawan para sa %1$s (%2$s)</string>
+    <string name="passage_download_images_nosize">I-download ang mga larawan para sa %1$s</string>
+    <string name="passage_needs_study">Ang mga komentaryo at cross-reference para sa %1$s ay nasa study pack nito, na wala pa sa device na ito.</string>
+    <string name="passage_needs_dict">Ang mga diksiyonaryo nina Easton at Smith at ang ISBE ay nasa iisang download, na wala pa sa device na ito.</string>
+    <string name="passage_needs_topics">Ang mga paksa ni Nave at ang Pagkakatugma ng mga Ebanghelyo ay nasa iisang download, na wala pa sa device na ito.</string>
+    <string name="passage_needs_images">Wala pa sa device na ito ang mga larawang pantulong sa pagtuturo para sa %1$s.</string>
+    <string name="passage_queued">Nakapila. Naghihintay ng Wi‑Fi ang malalaking download maliban kung pinapayagan ang mobile data sa Mga download.</string>
+    <string name="passage_downloading">Dina-download… %1$d%%</string>
+    <string name="passage_download_failed">Hindi natapos ang download. Subukan ulit.</string>
+    <string name="passage_no_dict_words">Walang entry sa diksiyonaryo para sa mga salita ng talatang ito.</string>
+    <string name="passage_no_topics">Walang paksa para sa talatang ito.</string>
+    <string name="passage_no_images">Walang larawan para sa mga talatang ito.</string>
+    <string name="passage_all_words">Lahat ng salita</string>
+    <string name="passage_all_topics">Lahat ng paksa</string>
+    <string name="passage_open_lesson">Buksan ang aralin</string>
+    <string name="passage_public_domain">Pampublikong domain</string>
+    <string name="passage_nave_license">Nave’s Topical Bible (1896) · Pampublikong domain</string>
+    <string name="passage_harmony_section">§%1$s %2$s</string>
+</resources>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_passage.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="passage_study_x">%1$s అధ్యయనం</string>
+    <string name="passage_tab_dick">డిక్ క్లార్క్</string>
+    <string name="passage_tab_dict">నిఘంటువు</string>
+    <string name="passage_tab_topics">అంశాలు</string>
+    <string name="passage_tab_images">చిత్రాలు</string>
+    <string name="passage_chapter">అధ్యాయం</string>
+    <string name="passage_this_verse">ఈ వచనం</string>
+    <string name="passage_pick_verse">పైన ఒక వచనాన్ని ఎంచుకోండి.</string>
+    <string name="passage_download_study">%1$s అధ్యయన ప్యాక్‌ను డౌన్‌లోడ్ చేయి (%2$s)</string>
+    <string name="passage_download_study_nosize">%1$s అధ్యయన ప్యాక్‌ను డౌన్‌లోడ్ చేయి</string>
+    <string name="passage_download_dict">బైబిల్ నిఘంటువులను డౌన్‌లోడ్ చేయి (%1$s)</string>
+    <string name="passage_download_dict_nosize">బైబిల్ నిఘంటువులను డౌన్‌లోడ్ చేయి</string>
+    <string name="passage_download_topics">నేవ్ అంశాలను, సమన్వయాన్ని డౌన్‌లోడ్ చేయి (%1$s)</string>
+    <string name="passage_download_topics_nosize">నేవ్ అంశాలను, సమన్వయాన్ని డౌన్‌లోడ్ చేయి</string>
+    <string name="passage_download_images">%1$s చిత్రాలను డౌన్‌లోడ్ చేయి (%2$s)</string>
+    <string name="passage_download_images_nosize">%1$s చిత్రాలను డౌన్‌లోడ్ చేయి</string>
+    <string name="passage_needs_study">%1$s వ్యాఖ్యానాలు, అడ్డ సూచికలు దాని అధ్యయన ప్యాక్‌లో వస్తాయి; అది ఇంకా ఈ పరికరంలో లేదు.</string>
+    <string name="passage_needs_dict">ఈస్టన్, స్మిత్, ISBE నిఘంటువులు ఒకే డౌన్‌లోడ్‌లో వస్తాయి; అది ఇంకా ఈ పరికరంలో లేదు.</string>
+    <string name="passage_needs_topics">నేవ్ అంశాలు, సువార్తల సమన్వయం ఒకే డౌన్‌లోడ్‌లో వస్తాయి; అది ఇంకా ఈ పరికరంలో లేదు.</string>
+    <string name="passage_needs_images">%1$s బోధనా చిత్రాలు ఇంకా ఈ పరికరంలో లేవు.</string>
+    <string name="passage_queued">వరుసలో ఉంది. డౌన్‌లోడ్‌లలో మొబైల్ డేటా అనుమతించకపోతే, పెద్ద డౌన్‌లోడ్‌లు Wi‑Fi కోసం వేచి ఉంటాయి.</string>
+    <string name="passage_downloading">డౌన్‌లోడ్ చేస్తోంది… %1$d%%</string>
+    <string name="passage_download_failed">డౌన్‌లోడ్ పూర్తి కాలేదు. మళ్లీ ప్రయత్నించండి.</string>
+    <string name="passage_no_dict_words">ఈ వచనంలోని పదాలకు నిఘంటువు నమోదులు లేవు.</string>
+    <string name="passage_no_topics">ఈ వచనానికి అంశాలు లేవు.</string>
+    <string name="passage_no_images">ఈ వచనాలకు చిత్రాలు లేవు.</string>
+    <string name="passage_all_words">అన్ని పదాలు</string>
+    <string name="passage_all_topics">అన్ని అంశాలు</string>
+    <string name="passage_open_lesson">పాఠాన్ని తెరువు</string>
+    <string name="passage_public_domain">పబ్లిక్ డొమైన్</string>
+    <string name="passage_nave_license">Nave’s Topical Bible (1896) · పబ్లిక్ డొమైన్</string>
+    <string name="passage_harmony_section">§%1$s %2$s</string>
+</resources>

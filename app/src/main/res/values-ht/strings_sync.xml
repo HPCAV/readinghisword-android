@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sync.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sync_h">Senkronize ant aparèy ou yo</string>
+    <string name="sync_p">Kenbe nòt ou yo, souliyaj, leson ou li ak plan ou yo menm jan sou telefòn ak tablèt ou yo atravè yon dosye ou chwazi: nan Google Drive, Dropbox, OneDrive, Nextcloud, yon dosye Syncthing oswa yon kat memwa. Chak aparèy kenbe pwòp fichye pa l la. Anyen pa ale okenn lòt kote.</string>
+    <string name="sync_choose">Chwazi yon dosye senkronizasyon</string>
+    <string name="sync_change">Chanje dosye</string>
+    <string name="sync_folder">Dosye: %1$s</string>
+    <string name="sync_folder_unnamed">dosye ou te chwazi a</string>
+    <string name="sync_now">Senkronize kounye a</string>
+    <string name="sync_running">N ap senkronize…</string>
+    <string name="sync_last">Dènye senkronizasyon %1$s</string>
+    <string name="sync_never">Poko senkronize.</string>
+    <string name="sync_changes">Soti nan lòt aparèy ou yo: Nouvo: %1$d · Mete ajou: %2$d · Efase: %3$d</string>
+    <string name="sync_stop">Sispann senkronize</string>
+    <string name="sync_stop_q">Sispann senkronize ak dosye sa a? Fichye yo rete nan dosye a, epi done ou yo rete sou aparèy sa a.</string>
+    <string name="sync_protect">Pwoteje fichye senkronizasyon yo ak yon fraz sekrè</string>
+    <string name="sync_protect_p">Sèvi ak menm fraz sekrè a sou chak aparèy. Li rete sou aparèy sa a, li pa janm ekri nan dosye a. San li, pèsonn pa ka li fichye yo.</string>
+    <string name="sync_protected">Fichye senkronizasyon yo pwoteje ak yon fraz sekrè.</string>
+    <string name="sync_change_pass">Chanje fraz sekrè a</string>
+    <string name="sync_remove_pass">Retire fraz sekrè a</string>
+    <string name="sync_save_pass">Sere</string>
+    <string name="sync_err_access">App la pa ka louvri dosye senkronizasyon an ankò. Chwazi l ankò.</string>
+    <string name="sync_err_unreachable">Nou pa t ka rive nan dosye senkronizasyon an kounye a. Done ou yo an sekirite sou aparèy sa a; app la ap eseye ankò.</string>
+    <string name="sync_err_need_pass">Gen kèk fichye nan dosye a ki pwoteje ak yon fraz sekrè. Antre l isit la pou pote yo.</string>
+    <string name="sync_err_wrong_pass">Yon fichye ki soti nan yon lòt aparèy pwoteje ak yon lòt fraz sekrè. Sèvi ak menm fraz sekrè a sou chak aparèy.</string>
+    <string name="sync_err_damaged">Yon fichye nan dosye a pa t ka li, kidonk li sote. Si ou senkronize ankò sou aparèy sa a, l ap ekri l ankò.</string>
+    <string name="pack_export_many">Sere plizyè pake nan yon sèl fichye…</string>
+    <string name="pack_export_many_p">Chwazi pake pou mete nan yon fichye .rhwpack. Sou yon lòt aparèy, louvri l ak “Enpòte yon fichye pake”; pa bezwen entènèt.</string>
+    <string name="pack_export_many_btn">Sere</string>
+</resources>

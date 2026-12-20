@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sync.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sync_h">Sincronizza tra i tuoi dispositivi</string>
+    <string name="sync_p">Mantieni uguali note, evidenziazioni, lezioni lette e piani sui tuoi telefoni e tablet tramite una cartella che scegli tu: in Google Drive, Dropbox, OneDrive, Nextcloud, una cartella di Syncthing o una scheda di memoria. Ogni dispositivo vi tiene il proprio file. Nulla va da nessun’altra parte.</string>
+    <string name="sync_choose">Scegli una cartella di sincronizzazione</string>
+    <string name="sync_change">Cambia cartella</string>
+    <string name="sync_folder">Cartella: %1$s</string>
+    <string name="sync_folder_unnamed">la cartella che hai scelto</string>
+    <string name="sync_now">Sincronizza ora</string>
+    <string name="sync_running">Sincronizzazione…</string>
+    <string name="sync_last">Ultima sincronizzazione: %1$s</string>
+    <string name="sync_never">Non ancora sincronizzato.</string>
+    <string name="sync_changes">Dagli altri tuoi dispositivi: Nuovi: %1$d · Aggiornati: %2$d · Eliminati: %3$d</string>
+    <string name="sync_stop">Interrompi la sincronizzazione</string>
+    <string name="sync_stop_q">Interrompere la sincronizzazione con questa cartella? I file restano nella cartella e i tuoi dati restano su questo dispositivo.</string>
+    <string name="sync_protect">Proteggi i file di sincronizzazione con una passphrase</string>
+    <string name="sync_protect_p">Usa la stessa passphrase su ogni dispositivo. Resta su questo dispositivo e non viene mai scritta nella cartella. Senza di essa i file non si possono leggere.</string>
+    <string name="sync_protected">I file di sincronizzazione sono protetti con una passphrase.</string>
+    <string name="sync_change_pass">Cambia passphrase</string>
+    <string name="sync_remove_pass">Rimuovi passphrase</string>
+    <string name="sync_save_pass">Salva</string>
+    <string name="sync_err_access">L’app non riesce più ad aprire la cartella di sincronizzazione. Sceglila di nuovo.</string>
+    <string name="sync_err_unreachable">Al momento non è stato possibile raggiungere la cartella di sincronizzazione. I tuoi dati sono al sicuro su questo dispositivo; l’app riproverà.</string>
+    <string name="sync_err_need_pass">Alcuni file nella cartella sono protetti con una passphrase. Inseriscila qui per importarli.</string>
+    <string name="sync_err_wrong_pass">Un file di un altro dispositivo è protetto con una passphrase diversa. Usa la stessa passphrase su ogni dispositivo.</string>
+    <string name="sync_err_damaged">Un file nella cartella non si è potuto leggere ed è stato saltato. Sincronizzando di nuovo su quel dispositivo verrà riscritto.</string>
+    <string name="pack_export_many">Salva più pacchetti in un file…</string>
+    <string name="pack_export_many_p">Scegli i pacchetti da mettere in un file .rhwpack. Su un altro dispositivo aprilo con “Importa un file di pacchetto”: non serve internet.</string>
+    <string name="pack_export_many_btn">Salva</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_words.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="words_study_needed">Міжрядковий переклад для %1$s (єврейські або грецькі слова під кожним віршем, з їхнім значенням і граматичним розбором) входить до даних для вивчення.</string>
+    <string name="words_download_study">Завантажити дані для вивчення: %1$s (%2$s)</string>
+    <string name="words_download_study_nosize">Завантажити дані для вивчення: %1$s</string>
+    <string name="words_words_needed">Словники, конкорданс і вжиток кожного слова входять до вивчення слів.</string>
+    <string name="words_download_words">Завантажити вивчення слів (%1$s)</string>
+    <string name="words_download_words_nosize">Завантажити вивчення слів</string>
+    <string name="words_audio_needed">Записи вимови кожного слова завантажуються окремо; доти слово читає голос пристрою.</string>
+    <string name="words_download_audio">Завантажити вимову (%1$s)</string>
+    <string name="words_download_audio_nosize">Завантажити вимову</string>
+    <string name="words_hide_interlinear">Вимкнути міжрядковий переклад</string>
+    <string name="words_pick">Торкніться слова, щоб побачити словники, конкорданс і вжиток.</string>
+</resources>

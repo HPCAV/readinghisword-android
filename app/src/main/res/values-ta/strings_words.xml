@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_words.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="words_study_needed">%1$s-க்கான இடைவரி மொழிபெயர்ப்பு (ஒவ்வொரு வசனத்தின் கீழும் எபிரெய அல்லது கிரேக்கச் சொற்கள், அவற்றின் பொருளும் இலக்கணப் பகுப்பும்) அதன் ஆய்வுத் தரவுடன் வருகிறது.</string>
+    <string name="words_download_study">%1$s-க்கான ஆய்வுத் தரவைப் பதிவிறக்கு (%2$s)</string>
+    <string name="words_download_study_nosize">%1$s-க்கான ஆய்வுத் தரவைப் பதிவிறக்கு</string>
+    <string name="words_words_needed">ஒவ்வொரு சொல்லின் அகராதிகள், சொல்லடைவு, பயன்பாடு ஆகியவை சொல் ஆய்வுகளுடன் வருகின்றன.</string>
+    <string name="words_download_words">சொல் ஆய்வுகளைப் பதிவிறக்கு (%1$s)</string>
+    <string name="words_download_words_nosize">சொல் ஆய்வுகளைப் பதிவிறக்கு</string>
+    <string name="words_audio_needed">ஒவ்வொரு சொல்லின் பதிவுசெய்த உச்சரிப்பு தனிப் பதிவிறக்கம்; அதுவரை சாதனத்தின் குரல் சொல்லை வாசிக்கும்.</string>
+    <string name="words_download_audio">உச்சரிப்புகளைப் பதிவிறக்கு (%1$s)</string>
+    <string name="words_download_audio_nosize">உச்சரிப்புகளைப் பதிவிறக்கு</string>
+    <string name="words_hide_interlinear">இடைவரி மொழிபெயர்ப்பை முடக்கு</string>
+    <string name="words_pick">ஒரு சொல்லின் அகராதிகள், சொல்லடைவு, பயன்பாட்டைக் காண அதைத் தட்டுங்கள்.</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sermons.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sermons_summary">बाइबल की हर पुस्तक पर क्लासिक उपदेश, और उपदेशकों के जीवन</string>
+    <string name="sermons_intro">सदियों से बाइबल पर दिए और लिखे गए उपदेश और पत्र। एक पुस्तक चुनें, फिर एक अध्याय।</string>
+    <string name="sermons_index_missing">अंश के अनुसार उपदेशों की सूचियाँ अभी इस डिवाइस पर नहीं हैं।</string>
+    <string name="sermons_index_download">उपदेश सूचियाँ डाउनलोड करें</string>
+    <string name="sermons_pack_download">%1$s के उपदेश डाउनलोड करें</string>
+    <string name="sermons_lang_download">%1$s में उपदेश डाउनलोड करें</string>
+    <string name="sermons_bios_download">उपदेशकों और टीकाकारों की जीवनियाँ डाउनलोड करें</string>
+    <string name="sermons_with_size">%1$s (%2$s)</string>
+    <string name="sermons_queued">कतार में है। नेटवर्क अनुमति देगा तब डाउनलोड होगा; डाउनलोड और स्टोरेज देखें।</string>
+    <string name="sermons_feed_offline">डाउनलोड की सूची तक नहीं पहुँचा जा सका। इंटरनेट से जुड़ें और फिर से कोशिश करें।</string>
+    <string name="sermons_not_here">यह उपदेश अभी इस डिवाइस पर नहीं है।</string>
+    <string name="sermons_not_downloaded">डाउनलोड नहीं हुआ</string>
+    <string name="sermons_ccel_note">यह उपदेश Christian Classics Ethereal Library (CCEL) की वेबसाइट पर पढ़ा जाता है; यह ऐप में सहेजा नहीं जाता।</string>
+    <string name="sermons_open_ccel">CCEL पर पढ़ें</string>
+    <string name="sermons_none">%1$s पर अभी कोई उपदेश नहीं है।</string>
+    <string name="sermons_none_lang">%1$s पर आपकी भाषा में अभी कोई उपदेश नहीं है। बाकी देखने के लिए “दूसरी भाषाओं में उपदेश” चालू करें।</string>
+    <string name="sermons_all_langs">दूसरी भाषाओं में उपदेश</string>
+    <string name="sermons_all_langs_hint">वे उपदेश भी दिखाएँ जो आपकी भाषा में नहीं हैं</string>
+    <string name="sermons_no">क्र. %1$s</string>
+    <string name="sermons_read_english">अंग्रेज़ी में पढ़ें</string>
+    <string name="sermons_read_translation">अनुवाद पढ़ें</string>
+    <string name="sermons_also_in">इनमें भी</string>
+    <string name="sermons_preachers">उपदेशक</string>
+    <string name="sermons_preachers_summary">वे कौन थे, उनके चित्रों के साथ</string>
+    <string name="sermons_commentators_summary">बाइबल टैब की टीकाएँ और उनके लेखक</string>
+    <string name="sermons_packs">उपदेश डाउनलोड</string>
+    <string name="sermons_packs_summary">हर उपदेशक के उपदेश, और अनूदित उपदेश, ऑफ़लाइन पढ़ने के लिए</string>
+    <string name="sermons_packs_intro">पहले उपदेश सूचियाँ आती हैं; फिर वे उपदेश डाउनलोड करें जिन्हें आप ऑफ़लाइन पढ़ना चाहते हैं। बड़े डाउनलोड Wi‑Fi का इंतज़ार करते हैं, जब तक आप डाउनलोड और स्टोरेज में मोबाइल डेटा की अनुमति न दें।</string>
+    <string name="sermons_packs_none">उपदेश डाउनलोड की सूची अभी इस डिवाइस पर नहीं है। इंटरनेट से जुड़ें और यह पेज फिर से खोलें।</string>
+    <string name="sermons_installed">इस डिवाइस पर</string>
+    <string name="sermons_bio_missing">इस पेज के लिए अभी कोई जीवनी नहीं है।</string>
+    <plurals name="sermons_count">
+        <item quantity="one">%d उपदेश</item>
+        <item quantity="other">%d उपदेश</item>
+    </plurals>
+</resources>

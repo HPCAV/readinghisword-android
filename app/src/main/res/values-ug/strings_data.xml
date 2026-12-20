@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_data.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="data_title">سانلىق مەلۇماتىڭىز</string>
+    <string name="data_summary">چىقىرىش، كىرگۈزۈش، يېقىندا ئۆچۈرۈلگەنلەر</string>
+    <string name="data_open">سانلىق مەلۇماتىڭىز…</string>
+    <string name="data_export_h">چىقىرىش</string>
+    <string name="data_export_p">بۇ ئەپتە قىلغانلىرىڭىزنىڭ ھەممىسىنى (خەتكۈچ، بەلگە، خاتىرە، ئوقۇغانلىرىڭىز ۋە ئوقۇش پىلانىڭىز) ئۆزىڭىز تاللىغان جايدىكى بىر ھۆججەتكە ساقلاڭ: تېلېفونىڭىز، SD كارتا ياكى Google Drive غا ئوخشاش بۇلۇت قىسقۇچى. تور بېكەتمۇ بۇ ھۆججەتنى كىرگۈزەلەيدۇ.</string>
+    <string name="data_export_md">خاتىرىلىرىمنى Markdown ھۆججىتى قىلىپمۇ ساقلاش، ئوقۇش ياكى بېسىش ئۈچۈن</string>
+    <string name="data_export_protect">ئىم جۈملىسى بىلەن قوغداش</string>
+    <string name="data_passphrase">ئىم جۈملىسى</string>
+    <string name="data_passphrase_again">ئىم جۈملىسىنى قايتا كىرگۈزۈڭ</string>
+    <string name="data_passphrase_warn">ئۇنتۇلغان ئىم جۈملىسىنى ئەسلىگە كەلتۈرگىلى بولمايدۇ. ئۇ بولمىسا ھېچكىم (ھەتتا سىزمۇ) ھۆججەتنى ئاچالمايدۇ.</string>
+    <string name="data_passphrase_mismatch">ئىككى ئىم جۈملىسى ئوخشاش ئەمەس.</string>
+    <string name="data_passphrase_short">كەم دېگەندە 8 ھەرپ ئىشلىتىڭ.</string>
+    <string name="data_export_btn">چىقىرىش…</string>
+    <string name="data_exporting">چىقىرىۋاتىدۇ…</string>
+    <string name="data_export_md_next">ئەمدى Markdown ھۆججىتىنى قەيەرگە ساقلاشنى تاللاڭ.</string>
+    <string name="data_import_h">كىرگۈزۈش</string>
+    <string name="data_import_p">تور بېكەت ياكى باشقا تېلېفوندىن چىقىرىلغان ھۆججەتنى كىرگۈزۈڭ. يېڭىراق ئۆزگەرتىشلىرىڭىز ساقلىنىدۇ؛ ھېچنەرسە يوقالمايدۇ، كىرگۈزۈشنى ئەمەلدىن قالدۇرالايسىز.</string>
+    <string name="data_import_btn">كىرگۈزۈش…</string>
+    <string name="data_importing">كىرگۈزۈۋاتىدۇ…</string>
+    <string name="data_import_protected">بۇ ھۆججەت قوغدالغان. ئۇنىڭ ئىم جۈملىسىنى كىرگۈزۈڭ.</string>
+    <string name="data_wrong_passphrase">بۇ ئىم جۈملىسى بۇ ھۆججەتنى ئاچالمايدۇ.</string>
+    <string name="data_open_btn">ئېچىش</string>
+    <string name="data_import_summary">يېڭى: %1$d · يېڭىلانغان: %2$d · ئۆچۈرۈلگەن: %3$d · توقۇنۇش: %4$d</string>
+    <string name="data_import_conflicts_note">ئىككى نۇسخا ئوخشاش تۈرنى ئۆزگەرتكەن يەردە، يېڭىراق ئۆزگەرتىش ساقلاندى.</string>
+    <string name="data_import_nothing">بۇ ھۆججەتتە يېڭى نەرسە يوق.</string>
+    <string name="data_undo">ئەمەلدىن قالدۇرۇش</string>
+    <string name="data_undone">كىرگۈزۈش ئەمەلدىن قالدۇرۇلدى.</string>
+    <string name="data_deleted_h">يېقىندا ئۆچۈرۈلگەنلەر</string>
+    <string name="data_deleted_p">ئۆچۈرۈلگەن خەتكۈچ، بەلگە ۋە خاتىرىلەر بۇ يەردە 30 كۈن تۇرىدۇ.</string>
+    <string name="data_deleted_empty">يېقىنقى 30 كۈندە ھېچنەرسە ئۆچۈرۈلمىدى.</string>
+    <string name="data_deleted_on">%1$s دە ئۆچۈرۈلگەن</string>
+    <string name="data_restore">ئەسلىگە كەلتۈرۈش</string>
+    <string name="data_restored">ئەسلىگە كەلتۈرۈلدى.</string>
+    <string name="data_delete_forever">مەڭگۈلۈك ئۆچۈرۈش</string>
+    <string name="data_delete_forever_q">بۇنى مەڭگۈلۈك ئۆچۈرەمسىز؟ ئەسلىگە كەلتۈرگىلى بولمايدۇ.</string>
+    <string name="data_empty_deleted">يېقىندا ئۆچۈرۈلگەنلەرنى تازىلاش</string>
+    <string name="data_empty_deleted_q">بۇلارنىڭ ھەممىسىنى مەڭگۈلۈك ئۆچۈرەمسىز؟ ئەسلىگە كەلتۈرگىلى بولمايدۇ.</string>
+    <string name="data_deleted_count">يېقىندا ئۆچۈرۈلگەنلەر (%1$d)</string>
+</resources>

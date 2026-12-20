@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sync.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sync_h">Синхронізація між вашими пристроями</string>
+    <string name="sync_p">Нехай нотатки, виділення, прочитані уроки й плани будуть однаковими на ваших телефонах і планшетах — через вибрану вами папку: у Google Drive, Dropbox, OneDrive, Nextcloud, папці Syncthing або на картці пам’яті. Кожен пристрій зберігає там свій файл. Більше нічого нікуди не надсилається.</string>
+    <string name="sync_choose">Вибрати папку синхронізації</string>
+    <string name="sync_change">Змінити папку</string>
+    <string name="sync_folder">Папка: %1$s</string>
+    <string name="sync_folder_unnamed">вибрана папка</string>
+    <string name="sync_now">Синхронізувати</string>
+    <string name="sync_running">Синхронізація…</string>
+    <string name="sync_last">Остання синхронізація: %1$s</string>
+    <string name="sync_never">Синхронізації ще не було.</string>
+    <string name="sync_changes">З інших ваших пристроїв: нових: %1$d · оновлено: %2$d · видалено: %3$d</string>
+    <string name="sync_stop">Зупинити синхронізацію</string>
+    <string name="sync_stop_q">Зупинити синхронізацію з цією папкою? Файли залишаться в папці, а ваші дані — на цьому пристрої.</string>
+    <string name="sync_protect">Захистити файли синхронізації парольною фразою</string>
+    <string name="sync_protect_p">Використовуйте ту саму парольну фразу на всіх пристроях. Вона зберігається на цьому пристрої і ніколи не записується в папку. Без неї файли неможливо прочитати.</string>
+    <string name="sync_protected">Файли синхронізації захищено парольною фразою.</string>
+    <string name="sync_change_pass">Змінити парольну фразу</string>
+    <string name="sync_remove_pass">Прибрати парольну фразу</string>
+    <string name="sync_save_pass">Зберегти</string>
+    <string name="sync_err_access">Застосунок більше не може відкрити папку синхронізації. Виберіть її знову.</string>
+    <string name="sync_err_unreachable">Папка синхронізації зараз недоступна. Ваші дані в безпеці на цьому пристрої; застосунок спробує знову.</string>
+    <string name="sync_err_need_pass">Деякі файли в папці захищено парольною фразою. Введіть її тут, щоб завантажити їх.</string>
+    <string name="sync_err_wrong_pass">Файл з іншого пристрою захищено іншою парольною фразою. Використовуйте ту саму парольну фразу на всіх пристроях.</string>
+    <string name="sync_err_damaged">Файл у папці не вдалося прочитати, тож його пропущено. Повторна синхронізація на тому пристрої перезапише його.</string>
+    <string name="pack_export_many">Зберегти пакети в один файл…</string>
+    <string name="pack_export_many_p">Виберіть пакети для одного файлу .rhwpack. На іншому пристрої відкрийте його через «Імпортувати файл пакета» — інтернет не потрібен.</string>
+    <string name="pack_export_many_btn">Зберегти</string>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_data.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="data_title">I tuoi dati</string>
+    <string name="data_summary">Esporta, importa, eliminati di recente</string>
+    <string name="data_open">I tuoi dati…</string>
+    <string name="data_export_h">Esporta</string>
+    <string name="data_export_p">Salva tutto ciò che hai creato in questa app (segnalibri, evidenziazioni, note, ciò che hai letto e il tuo piano di lettura) in un file nel posto che scegli: il telefono, una scheda SD o una cartella nel cloud come Google Drive. Anche il sito web può importare questo file.</string>
+    <string name="data_export_md">Salva anche le mie note come file Markdown, da leggere o stampare</string>
+    <string name="data_export_protect">Proteggi con una passphrase</string>
+    <string name="data_passphrase">Passphrase</string>
+    <string name="data_passphrase_again">Ripeti la passphrase</string>
+    <string name="data_passphrase_warn">Una passphrase dimenticata non si può recuperare. Senza di essa nessuno (nemmeno tu) può aprire il file.</string>
+    <string name="data_passphrase_mismatch">Le due passphrase non coincidono.</string>
+    <string name="data_passphrase_short">Usa almeno 8 caratteri.</string>
+    <string name="data_export_btn">Esporta…</string>
+    <string name="data_exporting">Esportazione…</string>
+    <string name="data_export_md_next">Ora scegli dove salvare il file Markdown.</string>
+    <string name="data_import_h">Importa</string>
+    <string name="data_import_p">Importa un’esportazione dal sito web o da un altro telefono. Le tue modifiche più recenti vengono mantenute; non si perde nulla e puoi annullare l’importazione.</string>
+    <string name="data_import_btn">Importa…</string>
+    <string name="data_importing">Importazione…</string>
+    <string name="data_import_protected">Questo file è protetto. Inserisci la sua passphrase.</string>
+    <string name="data_wrong_passphrase">Questa passphrase non apre il file.</string>
+    <string name="data_open_btn">Apri</string>
+    <string name="data_import_summary">Nuovi: %1$d · Aggiornati: %2$d · Eliminati: %3$d · Conflitti: %4$d</string>
+    <string name="data_import_conflicts_note">Dove entrambe le copie avevano modificato lo stesso elemento, è stata mantenuta la modifica più recente.</string>
+    <string name="data_import_nothing">Niente di nuovo in quel file.</string>
+    <string name="data_undo">Annulla</string>
+    <string name="data_undone">L’importazione è stata annullata.</string>
+    <string name="data_deleted_h">Eliminati di recente</string>
+    <string name="data_deleted_p">Segnalibri, evidenziazioni e note eliminati restano qui per 30 giorni.</string>
+    <string name="data_deleted_empty">Nulla è stato eliminato negli ultimi 30 giorni.</string>
+    <string name="data_deleted_on">Eliminato il %1$s</string>
+    <string name="data_restore">Ripristina</string>
+    <string name="data_restored">Ripristinato.</string>
+    <string name="data_delete_forever">Elimina per sempre</string>
+    <string name="data_delete_forever_q">Eliminare definitivamente? Non si potrà ripristinare.</string>
+    <string name="data_empty_deleted">Svuota Eliminati di recente</string>
+    <string name="data_empty_deleted_q">Eliminare definitivamente tutti questi elementi? Non si potranno ripristinare.</string>
+    <string name="data_deleted_count">Eliminati di recente (%1$d)</string>
+</resources>

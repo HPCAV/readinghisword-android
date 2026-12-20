@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sermons.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sermons_summary">عظات كلاسيكية على كل سفر من أسفار الكتاب المقدس، وسِيَر الوعّاظ</string>
+    <string name="sermons_intro">عظات ورسائل أُلقيت وكُتبت عن الكتاب المقدس عبر القرون. اختر سفرًا ثم أصحاحًا.</string>
+    <string name="sermons_index_missing">قوائم العظات حسب المقطع غير موجودة على هذا الجهاز بعد.</string>
+    <string name="sermons_index_download">تنزيل قوائم العظات</string>
+    <string name="sermons_pack_download">تنزيل عظات %1$s</string>
+    <string name="sermons_lang_download">تنزيل العظات بـ%1$s</string>
+    <string name="sermons_bios_download">تنزيل سِيَر الوعّاظ والمفسرين</string>
+    <string name="sermons_with_size">%1$s (%2$s)</string>
+    <string name="sermons_queued">في قائمة الانتظار. يبدأ التنزيل عندما تسمح الشبكة؛ راجع التنزيلات والتخزين.</string>
+    <string name="sermons_feed_offline">تعذّر الوصول إلى قائمة التنزيلات. اتصل بالإنترنت وحاول مرة أخرى.</string>
+    <string name="sermons_not_here">هذه العظة غير موجودة على هذا الجهاز بعد.</string>
+    <string name="sermons_not_downloaded">غير منزَّلة</string>
+    <string name="sermons_ccel_note">تُقرأ هذه العظة على موقع Christian Classics Ethereal Library (CCEL)؛ وهي غير محفوظة في التطبيق.</string>
+    <string name="sermons_open_ccel">القراءة على CCEL</string>
+    <string name="sermons_none">لا توجد عظات على %1$s بعد.</string>
+    <string name="sermons_none_lang">لا توجد عظات على %1$s بلغتك بعد. فعّل «عظات بلغات أخرى» لترى البقية.</string>
+    <string name="sermons_all_langs">عظات بلغات أخرى</string>
+    <string name="sermons_all_langs_hint">اعرض أيضًا العظات التي ليست بلغتك</string>
+    <string name="sermons_no">رقم %1$s</string>
+    <string name="sermons_read_english">القراءة بالإنجليزية</string>
+    <string name="sermons_read_translation">قراءة الترجمة</string>
+    <string name="sermons_also_in">متوفرة أيضًا بـ</string>
+    <string name="sermons_preachers">الوعّاظ</string>
+    <string name="sermons_preachers_summary">من كانوا، مع صورهم</string>
+    <string name="sermons_commentators_summary">التفاسير في تبويب الكتاب المقدس ومؤلفوها</string>
+    <string name="sermons_packs">تنزيلات العظات</string>
+    <string name="sermons_packs_summary">عظات كل واعظ، والعظات المترجمة، للقراءة دون اتصال</string>
+    <string name="sermons_packs_intro">تأتي قوائم العظات أولًا؛ ثم نزّل العظات التي تريد قراءتها دون اتصال. تنتظر التنزيلات الكبيرة شبكة Wi‑Fi ما لم تسمح ببيانات الجوال في التنزيلات والتخزين.</string>
+    <string name="sermons_packs_none">قائمة تنزيلات العظات غير موجودة على هذا الجهاز بعد. اتصل بالإنترنت وافتح هذه الصفحة مرة أخرى.</string>
+    <string name="sermons_installed">على هذا الجهاز</string>
+    <string name="sermons_bio_missing">لا توجد سيرة لهذه الصفحة بعد.</string>
+    <plurals name="sermons_count">
+        <item quantity="zero">%d عظة</item>
+        <item quantity="one">عظة واحدة</item>
+        <item quantity="two">عظتان</item>
+        <item quantity="few">%d عظات</item>
+        <item quantity="many">%d عظة</item>
+        <item quantity="other">%d عظة</item>
+    </plurals>
+</resources>

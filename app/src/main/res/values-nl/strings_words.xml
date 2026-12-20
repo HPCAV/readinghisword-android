@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_words.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="words_study_needed">De interlineaire tekst van %1$s (Hebreeuwse of Griekse woorden onder elk vers, met betekenis en grammatica) komt met de studiegegevens.</string>
+    <string name="words_download_study">Studiegegevens voor %1$s downloaden (%2$s)</string>
+    <string name="words_download_study_nosize">Studiegegevens voor %1$s downloaden</string>
+    <string name="words_words_needed">De woordenboeken, concordantie en het gebruik van elk woord komen met de woordstudies.</string>
+    <string name="words_download_words">Woordstudies downloaden (%1$s)</string>
+    <string name="words_download_words_nosize">Woordstudies downloaden</string>
+    <string name="words_audio_needed">Opgenomen uitspraken van elk woord zijn een aparte download; tot dan leest de stem van het apparaat het woord voor.</string>
+    <string name="words_download_audio">Uitspraken downloaden (%1$s)</string>
+    <string name="words_download_audio_nosize">Uitspraken downloaden</string>
+    <string name="words_hide_interlinear">Interlineair uitzetten</string>
+    <string name="words_pick">Tik op een woord voor woordenboeken, concordantie en gebruik.</string>
+</resources>

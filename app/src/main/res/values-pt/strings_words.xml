@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_words.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="words_study_needed">O interlinear de %1$s (as palavras hebraicas ou gregas sob cada versículo, com significado e análise) vem com os dados de estudo.</string>
+    <string name="words_download_study">Baixar os dados de estudo de %1$s (%2$s)</string>
+    <string name="words_download_study_nosize">Baixar os dados de estudo de %1$s</string>
+    <string name="words_words_needed">Os léxicos, a concordância e o uso de cada palavra vêm com os estudos de palavras.</string>
+    <string name="words_download_words">Baixar os estudos de palavras (%1$s)</string>
+    <string name="words_download_words_nosize">Baixar os estudos de palavras</string>
+    <string name="words_audio_needed">As pronúncias gravadas de cada palavra são um download à parte; até lá, a voz do aparelho lê a palavra.</string>
+    <string name="words_download_audio">Baixar as pronúncias (%1$s)</string>
+    <string name="words_download_audio_nosize">Baixar as pronúncias</string>
+    <string name="words_hide_interlinear">Desativar o interlinear</string>
+    <string name="words_pick">Toque numa palavra para ver léxicos, concordância e uso.</string>
+</resources>

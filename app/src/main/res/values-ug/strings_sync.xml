@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sync.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sync_h">ئۈسكۈنىلىرىڭىز ئارىسىدا ماسقەدەملەش</string>
+    <string name="sync_p">ئۆزىڭىز تاللىغان قىسقۇچ ئارقىلىق تېلېفون ۋە تاختا كومپيۇتېرلىرىڭىزدىكى خاتىرە، بەلگە، ئوقۇلغان دەرس ۋە پىلانلارنى ئوخشاش ساقلاڭ: Google Drive، Dropbox، OneDrive، Nextcloud، Syncthing قىسقۇچى ياكى ساقلىغۇچ كارتا. ھەر بىر ئۈسكۈنە ئۇ يەردە ئۆز ھۆججىتىنى ساقلايدۇ. ھېچنەرسە باشقا يەرگە كەتمەيدۇ.</string>
+    <string name="sync_choose">ماسقەدەملەش قىسقۇچىنى تاللاش</string>
+    <string name="sync_change">قىسقۇچنى ئۆزگەرتىش</string>
+    <string name="sync_folder">قىسقۇچ: %1$s</string>
+    <string name="sync_folder_unnamed">سىز تاللىغان قىسقۇچ</string>
+    <string name="sync_now">ھازىر ماسقەدەملەش</string>
+    <string name="sync_running">ماسقەدەملەۋاتىدۇ…</string>
+    <string name="sync_last">ئاخىرقى ماسقەدەملەش: %1$s</string>
+    <string name="sync_never">تېخى ماسقەدەملەنمىدى.</string>
+    <string name="sync_changes">باشقا ئۈسكۈنىلىرىڭىزدىن: يېڭى: %1$d · يېڭىلانغان: %2$d · ئۆچۈرۈلگەن: %3$d</string>
+    <string name="sync_stop">ماسقەدەملەشنى توختىتىش</string>
+    <string name="sync_stop_q">بۇ قىسقۇچ بىلەن ماسقەدەملەشنى توختىتامسىز؟ ھۆججەتلەر قىسقۇچتا، سانلىق مەلۇماتىڭىز بۇ ئۈسكۈنىدە قالىدۇ.</string>
+    <string name="sync_protect">ماسقەدەملەش ھۆججەتلىرىنى ئىم جۈملىسى بىلەن قوغداش</string>
+    <string name="sync_protect_p">ھەر بىر ئۈسكۈنىدە ئوخشاش ئىم جۈملىسىنى ئىشلىتىڭ. ئۇ بۇ ئۈسكۈنىدە قالىدۇ، قىسقۇچقا ھەرگىز يېزىلمايدۇ. ئۇ بولمىسا ھۆججەتلەرنى ئوقۇغىلى بولمايدۇ.</string>
+    <string name="sync_protected">ماسقەدەملەش ھۆججەتلىرى ئىم جۈملىسى بىلەن قوغدالغان.</string>
+    <string name="sync_change_pass">ئىم جۈملىسىنى ئۆزگەرتىش</string>
+    <string name="sync_remove_pass">ئىم جۈملىسىنى ئېلىۋېتىش</string>
+    <string name="sync_save_pass">ساقلاش</string>
+    <string name="sync_err_access">ئەپ ماسقەدەملەش قىسقۇچىنى ئەمدى ئاچالمايدۇ. ئۇنى قايتا تاللاڭ.</string>
+    <string name="sync_err_unreachable">ماسقەدەملەش قىسقۇچىغا ھازىر يەتكىلى بولمىدى. سانلىق مەلۇماتىڭىز بۇ ئۈسكۈنىدە بىخەتەر؛ ئەپ قايتا سىنايدۇ.</string>
+    <string name="sync_err_need_pass">قىسقۇچتىكى بەزى ھۆججەتلەر ئىم جۈملىسى بىلەن قوغدالغان. ئۇلارنى ئەكىرىش ئۈچۈن ئىم جۈملىسىنى بۇ يەرگە كىرگۈزۈڭ.</string>
+    <string name="sync_err_wrong_pass">باشقا ئۈسكۈنىدىن كەلگەن ھۆججەت باشقا ئىم جۈملىسى بىلەن قوغدالغان. ھەر بىر ئۈسكۈنىدە ئوخشاش ئىم جۈملىسىنى ئىشلىتىڭ.</string>
+    <string name="sync_err_damaged">قىسقۇچتىكى بىر ھۆججەتنى ئوقۇغىلى بولمىدى، ئاتلاپ ئۆتۈلدى. ئۇ ئۈسكۈنىدە قايتا ماسقەدەملىسە قايتا يېزىلىدۇ.</string>
+    <string name="pack_export_many">بوغچىلارنى بىر ھۆججەتكە ساقلاش…</string>
+    <string name="pack_export_many_p">بىر .rhwpack ھۆججىتىگە سالىدىغان بوغچىلارنى تاللاڭ. باشقا ئۈسكۈنىدە ئۇنى «بوغچا ھۆججىتىنى كىرگۈزۈش» ئارقىلىق ئېچىڭ — تور كېرەك ئەمەس.</string>
+    <string name="pack_export_many_btn">ساقلاش</string>
+</resources>

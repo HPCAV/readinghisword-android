@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_data.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="data_title">Uw gegevens</string>
+    <string name="data_summary">Exporteren, importeren, recent verwijderd</string>
+    <string name="data_open">Uw gegevens…</string>
+    <string name="data_export_h">Exporteren</string>
+    <string name="data_export_p">Bewaar alles wat u in deze app hebt gemaakt (bladwijzers, markeringen, aantekeningen, wat u gelezen hebt en uw leesrooster) in een bestand op een plek naar keuze: uw telefoon, een SD-kaart of een cloudmap zoals Google Drive. De website kan dit bestand ook importeren.</string>
+    <string name="data_export_md">Mijn aantekeningen ook als Markdown-bestand bewaren, om te lezen of af te drukken</string>
+    <string name="data_export_protect">Beveiligen met een wachtwoordzin</string>
+    <string name="data_passphrase">Wachtwoordzin</string>
+    <string name="data_passphrase_again">Wachtwoordzin nogmaals</string>
+    <string name="data_passphrase_warn">Een vergeten wachtwoordzin kan niet worden hersteld. Zonder die zin kan niemand (ook u niet) het bestand openen.</string>
+    <string name="data_passphrase_mismatch">De twee wachtwoordzinnen zijn niet gelijk.</string>
+    <string name="data_passphrase_short">Gebruik minstens 8 tekens.</string>
+    <string name="data_export_btn">Exporteren…</string>
+    <string name="data_exporting">Exporteren…</string>
+    <string name="data_export_md_next">Kies nu waar het Markdown-bestand moet worden bewaard.</string>
+    <string name="data_import_h">Importeren</string>
+    <string name="data_import_p">Haal een export binnen van de website of van een andere telefoon. Uw nieuwere wijzigingen blijven behouden; er gaat niets verloren en u kunt de import ongedaan maken.</string>
+    <string name="data_import_btn">Importeren…</string>
+    <string name="data_importing">Importeren…</string>
+    <string name="data_import_protected">Dit bestand is beveiligd. Voer de wachtwoordzin in.</string>
+    <string name="data_wrong_passphrase">Met die wachtwoordzin gaat dit bestand niet open.</string>
+    <string name="data_open_btn">Openen</string>
+    <string name="data_import_summary">Nieuw: %1$d · Bijgewerkt: %2$d · Verwijderd: %3$d · Conflicten: %4$d</string>
+    <string name="data_import_conflicts_note">Waar beide kopieën hetzelfde item hadden gewijzigd, is de nieuwste wijziging behouden.</string>
+    <string name="data_import_nothing">Niets nieuws in dat bestand.</string>
+    <string name="data_undo">Ongedaan maken</string>
+    <string name="data_undone">De import is ongedaan gemaakt.</string>
+    <string name="data_deleted_h">Recent verwijderd</string>
+    <string name="data_deleted_p">Verwijderde bladwijzers, markeringen en aantekeningen blijven hier 30 dagen staan.</string>
+    <string name="data_deleted_empty">Niets verwijderd in de afgelopen 30 dagen.</string>
+    <string name="data_deleted_on">Verwijderd op %1$s</string>
+    <string name="data_restore">Herstellen</string>
+    <string name="data_restored">Hersteld.</string>
+    <string name="data_delete_forever">Definitief verwijderen</string>
+    <string name="data_delete_forever_q">Dit definitief verwijderen? Het kan niet worden hersteld.</string>
+    <string name="data_empty_deleted">Recent verwijderd leegmaken</string>
+    <string name="data_empty_deleted_q">Al deze items definitief verwijderen? Ze kunnen niet worden hersteld.</string>
+    <string name="data_deleted_count">Recent verwijderd (%1$d)</string>
+</resources>

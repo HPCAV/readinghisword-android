@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_data.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="data_title">Ваші дані</string>
+    <string name="data_summary">Експорт, імпорт, нещодавно видалене</string>
+    <string name="data_open">Ваші дані…</string>
+    <string name="data_export_h">Експорт</string>
+    <string name="data_export_p">Збережіть усе, що ви створили в цьому застосунку (закладки, виділення, нотатки, прочитане і ваш план читання), у файл у вибраному місці: на телефоні, на SD-картці або в хмарній папці, наприклад у Google Drive. Сайт теж може імпортувати цей файл.</string>
+    <string name="data_export_md">Також зберегти мої нотатки у файл Markdown, щоб читати або друкувати</string>
+    <string name="data_export_protect">Захистити парольною фразою</string>
+    <string name="data_passphrase">Парольна фраза</string>
+    <string name="data_passphrase_again">Повторіть парольну фразу</string>
+    <string name="data_passphrase_warn">Забуту парольну фразу відновити неможливо. Без неї ніхто (навіть ви) не зможе відкрити файл.</string>
+    <string name="data_passphrase_mismatch">Парольні фрази не збігаються.</string>
+    <string name="data_passphrase_short">Використайте щонайменше 8 символів.</string>
+    <string name="data_export_btn">Експорт…</string>
+    <string name="data_exporting">Експорт…</string>
+    <string name="data_export_md_next">Тепер виберіть, куди зберегти файл Markdown.</string>
+    <string name="data_import_h">Імпорт</string>
+    <string name="data_import_p">Завантажте експорт із сайту або з іншого телефона. Ваші новіші зміни збережуться; нічого не втрачається, а імпорт можна скасувати.</string>
+    <string name="data_import_btn">Імпорт…</string>
+    <string name="data_importing">Імпорт…</string>
+    <string name="data_import_protected">Цей файл захищено. Введіть його парольну фразу.</string>
+    <string name="data_wrong_passphrase">Ця парольна фраза не відкриває файл.</string>
+    <string name="data_open_btn">Відкрити</string>
+    <string name="data_import_summary">Нових: %1$d · Оновлено: %2$d · Видалено: %3$d · Конфліктів: %4$d</string>
+    <string name="data_import_conflicts_note">Якщо обидві копії змінили той самий елемент, збережено новішу зміну.</string>
+    <string name="data_import_nothing">У цьому файлі нічого нового.</string>
+    <string name="data_undo">Скасувати</string>
+    <string name="data_undone">Імпорт скасовано.</string>
+    <string name="data_deleted_h">Нещодавно видалене</string>
+    <string name="data_deleted_p">Видалені закладки, виділення й нотатки зберігаються тут 30 днів.</string>
+    <string name="data_deleted_empty">За останні 30 днів нічого не видалено.</string>
+    <string name="data_deleted_on">Видалено %1$s</string>
+    <string name="data_restore">Відновити</string>
+    <string name="data_restored">Відновлено.</string>
+    <string name="data_delete_forever">Видалити назавжди</string>
+    <string name="data_delete_forever_q">Видалити назавжди? Відновити буде неможливо.</string>
+    <string name="data_empty_deleted">Очистити «Нещодавно видалене»</string>
+    <string name="data_empty_deleted_q">Видалити все це назавжди? Відновити буде неможливо.</string>
+    <string name="data_deleted_count">Нещодавно видалене (%1$d)</string>
+</resources>

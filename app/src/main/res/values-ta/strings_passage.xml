@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_passage.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="passage_study_x">%1$s ஆய்வு</string>
+    <string name="passage_tab_dick">டிக் கிளார்க்</string>
+    <string name="passage_tab_dict">அகராதி</string>
+    <string name="passage_tab_topics">தலைப்புகள்</string>
+    <string name="passage_tab_images">படங்கள்</string>
+    <string name="passage_chapter">அதிகாரம்</string>
+    <string name="passage_this_verse">இந்த வசனம்</string>
+    <string name="passage_pick_verse">மேலே ஒரு வசனத்தைத் தேர்ந்தெடுங்கள்.</string>
+    <string name="passage_download_study">%1$s-க்கான ஆய்வுத் தொகுப்பைப் பதிவிறக்கு (%2$s)</string>
+    <string name="passage_download_study_nosize">%1$s-க்கான ஆய்வுத் தொகுப்பைப் பதிவிறக்கு</string>
+    <string name="passage_download_dict">வேதாகம அகராதிகளைப் பதிவிறக்கு (%1$s)</string>
+    <string name="passage_download_dict_nosize">வேதாகம அகராதிகளைப் பதிவிறக்கு</string>
+    <string name="passage_download_topics">நேவின் தலைப்புகளையும் ஒத்திசைவையும் பதிவிறக்கு (%1$s)</string>
+    <string name="passage_download_topics_nosize">நேவின் தலைப்புகளையும் ஒத்திசைவையும் பதிவிறக்கு</string>
+    <string name="passage_download_images">%1$s-க்கான படங்களைப் பதிவிறக்கு (%2$s)</string>
+    <string name="passage_download_images_nosize">%1$s-க்கான படங்களைப் பதிவிறக்கு</string>
+    <string name="passage_needs_study">%1$s-க்கான விளக்கவுரைகளும் குறுக்குக் குறிப்புகளும் அதன் ஆய்வுத் தொகுப்பில் வருகின்றன; அது இன்னும் இந்தச் சாதனத்தில் இல்லை.</string>
+    <string name="passage_needs_dict">ஈஸ்டன், ஸ்மித், ISBE அகராதிகள் ஒரே பதிவிறக்கத்தில் வருகின்றன; அது இன்னும் இந்தச் சாதனத்தில் இல்லை.</string>
+    <string name="passage_needs_topics">நேவின் தலைப்புகளும் சுவிசேஷங்களின் ஒத்திசைவும் ஒரே பதிவிறக்கத்தில் வருகின்றன; அது இன்னும் இந்தச் சாதனத்தில் இல்லை.</string>
+    <string name="passage_needs_images">%1$s-க்கான கற்பித்தல் படங்கள் இன்னும் இந்தச் சாதனத்தில் இல்லை.</string>
+    <string name="passage_queued">வரிசையில் உள்ளது. பதிவிறக்கங்களில் மொபைல் டேட்டா அனுமதிக்கப்படாவிட்டால், பெரிய பதிவிறக்கங்கள் Wi‑Fi-க்காகக் காத்திருக்கும்.</string>
+    <string name="passage_downloading">பதிவிறக்குகிறது… %1$d%%</string>
+    <string name="passage_download_failed">பதிவிறக்கம் முடியவில்லை. மீண்டும் முயலுங்கள்.</string>
+    <string name="passage_no_dict_words">இந்த வசனத்தின் சொற்களுக்கு அகராதிப் பதிவுகள் இல்லை.</string>
+    <string name="passage_no_topics">இந்த வசனத்துக்குத் தலைப்புகள் இல்லை.</string>
+    <string name="passage_no_images">இந்த வசனங்களுக்குப் படங்கள் இல்லை.</string>
+    <string name="passage_all_words">எல்லாச் சொற்களும்</string>
+    <string name="passage_all_topics">எல்லாத் தலைப்புகளும்</string>
+    <string name="passage_open_lesson">பாடத்தைத் திற</string>
+    <string name="passage_public_domain">பொதுக் களம்</string>
+    <string name="passage_nave_license">Nave’s Topical Bible (1896) · பொதுக் களம்</string>
+    <string name="passage_harmony_section">§%1$s %2$s</string>
+</resources>

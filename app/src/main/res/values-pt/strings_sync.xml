@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sync.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sync_h">Sincronizar entre seus aparelhos</string>
+    <string name="sync_p">Mantenha suas anotações, destaques, lições lidas e planos iguais nos seus celulares e tablets por meio de uma pasta que você escolher: no Google Drive, Dropbox, OneDrive, Nextcloud, uma pasta do Syncthing ou um cartão de memória. Cada aparelho guarda ali o próprio arquivo. Nada vai para nenhum outro lugar.</string>
+    <string name="sync_choose">Escolher uma pasta de sincronização</string>
+    <string name="sync_change">Trocar de pasta</string>
+    <string name="sync_folder">Pasta: %1$s</string>
+    <string name="sync_folder_unnamed">a pasta que você escolheu</string>
+    <string name="sync_now">Sincronizar agora</string>
+    <string name="sync_running">Sincronizando…</string>
+    <string name="sync_last">Última sincronização: %1$s</string>
+    <string name="sync_never">Ainda não sincronizado.</string>
+    <string name="sync_changes">Dos seus outros aparelhos: Novos: %1$d · Atualizados: %2$d · Excluídos: %3$d</string>
+    <string name="sync_stop">Parar de sincronizar</string>
+    <string name="sync_stop_q">Parar de sincronizar com esta pasta? Os arquivos ficam na pasta, e seus dados ficam neste aparelho.</string>
+    <string name="sync_protect">Proteger os arquivos de sincronização com uma frase secreta</string>
+    <string name="sync_protect_p">Use a mesma frase secreta em todos os aparelhos. Ela fica neste aparelho e nunca é gravada na pasta. Sem ela, os arquivos não podem ser lidos.</string>
+    <string name="sync_protected">Os arquivos de sincronização estão protegidos com uma frase secreta.</string>
+    <string name="sync_change_pass">Alterar a frase secreta</string>
+    <string name="sync_remove_pass">Remover a frase secreta</string>
+    <string name="sync_save_pass">Salvar</string>
+    <string name="sync_err_access">O app não consegue mais abrir a pasta de sincronização. Escolha-a novamente.</string>
+    <string name="sync_err_unreachable">Não foi possível acessar a pasta de sincronização agora. Seus dados estão seguros neste aparelho; o app tentará de novo.</string>
+    <string name="sync_err_need_pass">Alguns arquivos da pasta estão protegidos com uma frase secreta. Digite-a aqui para trazê-los.</string>
+    <string name="sync_err_wrong_pass">Um arquivo de outro aparelho está protegido com outra frase secreta. Use a mesma frase secreta em todos os aparelhos.</string>
+    <string name="sync_err_damaged">Um arquivo da pasta não pôde ser lido e foi ignorado. Sincronizar de novo naquele aparelho vai regravá-lo.</string>
+    <string name="pack_export_many">Salvar pacotes em um arquivo…</string>
+    <string name="pack_export_many_p">Escolha os pacotes para colocar em um arquivo .rhwpack. Em outro aparelho, abra-o com “Importar um arquivo de pacote”; não precisa de internet.</string>
+    <string name="pack_export_many_btn">Salvar</string>
+</resources>

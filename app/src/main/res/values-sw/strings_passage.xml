@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_passage.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="passage_study_x">Jifunze %1$s</string>
+    <string name="passage_tab_dick">Dick Clark</string>
+    <string name="passage_tab_dict">Kamusi</string>
+    <string name="passage_tab_topics">Mada</string>
+    <string name="passage_tab_images">Picha</string>
+    <string name="passage_chapter">Sura</string>
+    <string name="passage_this_verse">Mstari huu</string>
+    <string name="passage_pick_verse">Chagua mstari hapo juu.</string>
+    <string name="passage_download_study">Pakua kifurushi cha mafunzo cha %1$s (%2$s)</string>
+    <string name="passage_download_study_nosize">Pakua kifurushi cha mafunzo cha %1$s</string>
+    <string name="passage_download_dict">Pakua kamusi za Biblia (%1$s)</string>
+    <string name="passage_download_dict_nosize">Pakua kamusi za Biblia</string>
+    <string name="passage_download_topics">Pakua mada za Nave na ulinganifu (%1$s)</string>
+    <string name="passage_download_topics_nosize">Pakua mada za Nave na ulinganifu</string>
+    <string name="passage_download_images">Pakua picha za %1$s (%2$s)</string>
+    <string name="passage_download_images_nosize">Pakua picha za %1$s</string>
+    <string name="passage_needs_study">Maelezo na marejeo mtambuka ya %1$s yanakuja katika kifurushi chake cha mafunzo, ambacho bado hakipo kwenye kifaa hiki.</string>
+    <string name="passage_needs_dict">Kamusi za Easton, Smith na ISBE zinakuja katika upakuaji mmoja, ambao bado haupo kwenye kifaa hiki.</string>
+    <string name="passage_needs_topics">Mada za Nave na Ulinganifu wa Injili vinakuja katika upakuaji mmoja, ambao bado haupo kwenye kifaa hiki.</string>
+    <string name="passage_needs_images">Picha za kufundishia za %1$s bado hazipo kwenye kifaa hiki.</string>
+    <string name="passage_queued">Kwenye foleni. Vipakuliwa vikubwa vinasubiri Wi‑Fi isipokuwa data ya simu imeruhusiwa katika Vipakuliwa.</string>
+    <string name="passage_downloading">Inapakua… %1$d%%</string>
+    <string name="passage_download_failed">Upakuaji haukukamilika. Jaribu tena.</string>
+    <string name="passage_no_dict_words">Hakuna maingizo ya kamusi kwa maneno ya mstari huu.</string>
+    <string name="passage_no_topics">Hakuna mada za mstari huu.</string>
+    <string name="passage_no_images">Hakuna picha za mistari hii.</string>
+    <string name="passage_all_words">Maneno yote</string>
+    <string name="passage_all_topics">Mada zote</string>
+    <string name="passage_open_lesson">Fungua somo</string>
+    <string name="passage_public_domain">Kikoa cha umma</string>
+    <string name="passage_nave_license">Nave’s Topical Bible (1896) · Kikoa cha umma</string>
+    <string name="passage_harmony_section">§%1$s %2$s</string>
+</resources>

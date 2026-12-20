@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_data.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="data_title">Dữ liệu của bạn</string>
+    <string name="data_summary">Xuất, nhập, mới xóa gần đây</string>
+    <string name="data_open">Dữ liệu của bạn…</string>
+    <string name="data_export_h">Xuất</string>
+    <string name="data_export_p">Lưu mọi thứ bạn đã tạo trong ứng dụng này (dấu trang, tô sáng, ghi chú, những gì bạn đã đọc và kế hoạch đọc) vào một tệp ở nơi bạn chọn: điện thoại, thẻ SD hoặc thư mục đám mây như Google Drive. Trang web cũng có thể nhập tệp này.</string>
+    <string name="data_export_md">Lưu thêm ghi chú của tôi thành tệp Markdown để đọc hoặc in</string>
+    <string name="data_export_protect">Bảo vệ bằng cụm mật khẩu</string>
+    <string name="data_passphrase">Cụm mật khẩu</string>
+    <string name="data_passphrase_again">Nhập lại cụm mật khẩu</string>
+    <string name="data_passphrase_warn">Không có cách nào lấy lại cụm mật khẩu đã quên. Không có nó, không ai (kể cả bạn) mở được tệp.</string>
+    <string name="data_passphrase_mismatch">Hai cụm mật khẩu không giống nhau.</string>
+    <string name="data_passphrase_short">Dùng ít nhất 8 ký tự.</string>
+    <string name="data_export_btn">Xuất…</string>
+    <string name="data_exporting">Đang xuất…</string>
+    <string name="data_export_md_next">Bây giờ hãy chọn nơi lưu tệp Markdown.</string>
+    <string name="data_import_h">Nhập</string>
+    <string name="data_import_p">Nhập một bản xuất từ trang web hoặc từ điện thoại khác. Các thay đổi mới hơn của bạn được giữ; không mất gì cả, và bạn có thể hoàn tác việc nhập.</string>
+    <string name="data_import_btn">Nhập…</string>
+    <string name="data_importing">Đang nhập…</string>
+    <string name="data_import_protected">Tệp này được bảo vệ. Hãy nhập cụm mật khẩu của nó.</string>
+    <string name="data_wrong_passphrase">Cụm mật khẩu đó không mở được tệp này.</string>
+    <string name="data_open_btn">Mở</string>
+    <string name="data_import_summary">Mới: %1$d · Đã cập nhật: %2$d · Đã xóa: %3$d · Xung đột: %4$d</string>
+    <string name="data_import_conflicts_note">Nơi cả hai bản đều đổi cùng một mục, thay đổi mới hơn được giữ.</string>
+    <string name="data_import_nothing">Không có gì mới trong tệp đó.</string>
+    <string name="data_undo">Hoàn tác</string>
+    <string name="data_undone">Đã hoàn tác việc nhập.</string>
+    <string name="data_deleted_h">Mới xóa gần đây</string>
+    <string name="data_deleted_p">Dấu trang, tô sáng và ghi chú đã xóa được giữ ở đây 30 ngày.</string>
+    <string name="data_deleted_empty">Không có gì bị xóa trong 30 ngày qua.</string>
+    <string name="data_deleted_on">Đã xóa %1$s</string>
+    <string name="data_restore">Khôi phục</string>
+    <string name="data_restored">Đã khôi phục.</string>
+    <string name="data_delete_forever">Xóa vĩnh viễn</string>
+    <string name="data_delete_forever_q">Xóa vĩnh viễn mục này? Không thể khôi phục.</string>
+    <string name="data_empty_deleted">Dọn sạch Mới xóa gần đây</string>
+    <string name="data_empty_deleted_q">Xóa vĩnh viễn tất cả các mục này? Không thể khôi phục.</string>
+    <string name="data_deleted_count">Mới xóa gần đây (%1$d)</string>
+</resources>

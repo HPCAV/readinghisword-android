@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_passage.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="passage_study_x">研讀 %1$s</string>
+    <string name="passage_tab_dick">Dick Clark</string>
+    <string name="passage_tab_dict">詞典</string>
+    <string name="passage_tab_topics">主題</string>
+    <string name="passage_tab_images">圖片</string>
+    <string name="passage_chapter">本章</string>
+    <string name="passage_this_verse">本節</string>
+    <string name="passage_pick_verse">請在上方選擇一節經文。</string>
+    <string name="passage_download_study">下載 %1$s 的研經資源包（%2$s）</string>
+    <string name="passage_download_study_nosize">下載 %1$s 的研經資源包</string>
+    <string name="passage_download_dict">下載聖經詞典（%1$s）</string>
+    <string name="passage_download_dict_nosize">下載聖經詞典</string>
+    <string name="passage_download_topics">下載 Nave 主題和四福音合參（%1$s）</string>
+    <string name="passage_download_topics_nosize">下載 Nave 主題和四福音合參</string>
+    <string name="passage_download_images">下載 %1$s 的圖片（%2$s）</string>
+    <string name="passage_download_images_nosize">下載 %1$s 的圖片</string>
+    <string name="passage_needs_study">%1$s 的註釋和串珠經文在它的研經資源包中，這部裝置上還沒有。</string>
+    <string name="passage_needs_dict">Easton、Smith 和 ISBE 詞典在同一個下載中，這部裝置上還沒有。</string>
+    <string name="passage_needs_topics">Nave 主題和四福音合參在同一個下載中，這部裝置上還沒有。</string>
+    <string name="passage_needs_images">這部裝置上還沒有 %1$s 的教學圖片。</string>
+    <string name="passage_queued">已排隊。大型下載會等待 Wi‑Fi，除非在「下載」中允許使用行動數據。</string>
+    <string name="passage_downloading">正在下載… %1$d%%</string>
+    <string name="passage_download_failed">下載未完成。請重試。</string>
+    <string name="passage_no_dict_words">本節經文中的詞沒有詞典條目。</string>
+    <string name="passage_no_topics">本節沒有主題。</string>
+    <string name="passage_no_images">這些經文沒有圖片。</string>
+    <string name="passage_all_words">所有詞彙</string>
+    <string name="passage_all_topics">所有主題</string>
+    <string name="passage_open_lesson">開啟課程</string>
+    <string name="passage_public_domain">公有領域</string>
+    <string name="passage_nave_license">Nave’s Topical Bible（1896）· 公有領域</string>
+    <string name="passage_harmony_section">§%1$s %2$s</string>
+</resources>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sermons.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sermons_summary">Klasyczne kazania do każdej księgi Biblii i życiorysy kaznodziejów</string>
+    <string name="sermons_intro">Kazania i listy wygłoszone i napisane o Biblii na przestrzeni wieków. Wybierz księgę, a potem rozdział.</string>
+    <string name="sermons_index_missing">Listy kazań według fragmentów nie ma jeszcze na tym urządzeniu.</string>
+    <string name="sermons_index_download">Pobierz listy kazań</string>
+    <string name="sermons_pack_download">Pobierz kazania: %1$s</string>
+    <string name="sermons_lang_download">Pobierz kazania w języku: %1$s</string>
+    <string name="sermons_bios_download">Pobierz biografie kaznodziejów i komentatorów</string>
+    <string name="sermons_with_size">%1$s (%2$s)</string>
+    <string name="sermons_queued">W kolejce. Pobierze się, gdy pozwoli na to sieć; zobacz Pobrane i pamięć.</string>
+    <string name="sermons_feed_offline">Nie udało się wczytać listy pobrań. Połącz się z internetem i spróbuj ponownie.</string>
+    <string name="sermons_not_here">Tego kazania nie ma jeszcze na tym urządzeniu.</string>
+    <string name="sermons_not_downloaded">Nie pobrano</string>
+    <string name="sermons_ccel_note">To kazanie czyta się na stronie Christian Classics Ethereal Library (CCEL); nie jest przechowywane w aplikacji.</string>
+    <string name="sermons_open_ccel">Czytaj w CCEL</string>
+    <string name="sermons_none">Nie ma jeszcze kazań do %1$s.</string>
+    <string name="sermons_none_lang">Nie ma jeszcze kazań do %1$s w Twoim języku. Włącz „Kazania w innych językach”, aby zobaczyć pozostałe.</string>
+    <string name="sermons_all_langs">Kazania w innych językach</string>
+    <string name="sermons_all_langs_hint">Pokazuj też kazania, które nie są w Twoim języku</string>
+    <string name="sermons_no">Nr %1$s</string>
+    <string name="sermons_read_english">Czytaj po angielsku</string>
+    <string name="sermons_read_translation">Czytaj tłumaczenie</string>
+    <string name="sermons_also_in">Także w językach</string>
+    <string name="sermons_preachers">Kaznodzieje</string>
+    <string name="sermons_preachers_summary">Kim byli, z ich portretami</string>
+    <string name="sermons_commentators_summary">Komentarze z karty Biblia i ich autorzy</string>
+    <string name="sermons_packs">Pobieranie kazań</string>
+    <string name="sermons_packs_summary">Kazania każdego kaznodziei oraz kazania przetłumaczone, do czytania offline</string>
+    <string name="sermons_packs_intro">Najpierw listy kazań; potem pobierz kazania, które chcesz czytać offline. Duże pobrania czekają na Wi‑Fi, chyba że zezwolisz na dane komórkowe w Pobranych i pamięci.</string>
+    <string name="sermons_packs_none">Listy pobrań kazań nie ma jeszcze na tym urządzeniu. Połącz się z internetem i otwórz tę stronę ponownie.</string>
+    <string name="sermons_installed">Na tym urządzeniu</string>
+    <string name="sermons_bio_missing">Dla tej strony nie ma jeszcze biografii.</string>
+    <plurals name="sermons_count">
+        <item quantity="one">%d kazanie</item>
+        <item quantity="few">%d kazania</item>
+        <item quantity="many">%d kazań</item>
+        <item quantity="other">%d kazania</item>
+    </plurals>
+</resources>

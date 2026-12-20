@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sermons.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sermons_summary">مۇقەددەس كىتابنىڭ ھەر بىر قىسمى ھەققىدىكى كلاسسىك ۋەزلەر ۋە ۋەز ئېيتقۇچىلارنىڭ ھاياتى</string>
+    <string name="sermons_intro">ئەسىرلەر بويى مۇقەددەس كىتاب ھەققىدە ئېيتىلغان ۋە يېزىلغان ۋەز ۋە خەتلەر. بىر قىسىمنى، ئاندىن بىر بابنى تاللاڭ.</string>
+    <string name="sermons_index_missing">بۆلەك بويىچە ۋەز تىزىملىكلىرى تېخى بۇ ئۈسكۈنىدە يوق.</string>
+    <string name="sermons_index_download">ۋەز تىزىملىكلىرىنى چۈشۈرۈش</string>
+    <string name="sermons_pack_download">%1$s نىڭ ۋەزلىرىنى چۈشۈرۈش</string>
+    <string name="sermons_lang_download">%1$s ۋەزلەرنى چۈشۈرۈش</string>
+    <string name="sermons_bios_download">ۋەز ئېيتقۇچى ۋە تەپسىرچىلەرنىڭ تەرجىمىھاللىرىنى چۈشۈرۈش</string>
+    <string name="sermons_with_size">%1$s (%2$s)</string>
+    <string name="sermons_queued">ئۆچرەتتە. تور يول قويغاندا چۈشۈرۈلىدۇ؛ «چۈشۈرۈلگەنلەر ۋە ساقلىغۇچ»نى كۆرۈڭ.</string>
+    <string name="sermons_feed_offline">چۈشۈرۈش تىزىملىكىگە يەتكىلى بولمىدى. تورغا ئۇلىنىپ قايتا سىناڭ.</string>
+    <string name="sermons_not_here">بۇ ۋەز تېخى بۇ ئۈسكۈنىدە يوق.</string>
+    <string name="sermons_not_downloaded">چۈشۈرۈلمىگەن</string>
+    <string name="sermons_ccel_note">بۇ ۋەز Christian Classics Ethereal Library (CCEL) تور بېكىتىدە ئوقۇلىدۇ؛ ئەپتە ساقلانمايدۇ.</string>
+    <string name="sermons_open_ccel">CCEL دا ئوقۇش</string>
+    <string name="sermons_none">%1$s ھەققىدە تېخى ۋەز يوق.</string>
+    <string name="sermons_none_lang">%1$s ھەققىدە تىلىڭىزدا تېخى ۋەز يوق. قالغانلىرىنى كۆرۈش ئۈچۈن «باشقا تىللاردىكى ۋەزلەر»نى قوزغىتىڭ.</string>
+    <string name="sermons_all_langs">باشقا تىللاردىكى ۋەزلەر</string>
+    <string name="sermons_all_langs_hint">تىلىڭىزدا بولمىغان ۋەزلەرنىمۇ تىزىش</string>
+    <string name="sermons_no">%1$s-نومۇر</string>
+    <string name="sermons_read_english">ئىنگلىزچە ئوقۇش</string>
+    <string name="sermons_read_translation">تەرجىمىسىنى ئوقۇش</string>
+    <string name="sermons_also_in">بۇ تىللاردىمۇ بار</string>
+    <string name="sermons_preachers">ۋەز ئېيتقۇچىلار</string>
+    <string name="sermons_preachers_summary">ئۇلار كىملەر ئىدى، سۈرەتلىرى بىلەن</string>
+    <string name="sermons_commentators_summary">مۇقەددەس كىتاب بەتكۈچىدىكى تەپسىرلەر ۋە ئۇلارنىڭ ئاپتورلىرى</string>
+    <string name="sermons_packs">ۋەز چۈشۈرۈشلىرى</string>
+    <string name="sermons_packs_summary">ھەر بىر ۋەز ئېيتقۇچىنىڭ ۋەزلىرى ۋە تەرجىمە قىلىنغان ۋەزلەر، تورسىز ئوقۇش ئۈچۈن</string>
+    <string name="sermons_packs_intro">ئالدى بىلەن ۋەز تىزىملىكلىرى كېلىدۇ؛ ئاندىن تورسىز ئوقۇماقچى بولغان ۋەزلەرنى چۈشۈرۈڭ. «چۈشۈرۈلگەنلەر ۋە ساقلىغۇچ»تا كۆچمە سانلىق مەلۇماتقا يول قويمىسىڭىز، چوڭ چۈشۈرۈشلەر Wi‑Fi نى كۈتىدۇ.</string>
+    <string name="sermons_packs_none">ۋەز چۈشۈرۈش تىزىملىكى تېخى بۇ ئۈسكۈنىدە يوق. تورغا ئۇلىنىپ بۇ بەتنى قايتا ئېچىڭ.</string>
+    <string name="sermons_installed">بۇ ئۈسكۈنىدە</string>
+    <string name="sermons_bio_missing">بۇ بەتكە تېخى تەرجىمىھال يوق.</string>
+    <plurals name="sermons_count">
+        <item quantity="one">%d ۋەز</item>
+        <item quantity="other">%d ۋەز</item>
+    </plurals>
+</resources>

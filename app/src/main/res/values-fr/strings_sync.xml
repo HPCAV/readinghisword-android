@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sync.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sync_h">Synchroniser entre vos appareils</string>
+    <string name="sync_p">Gardez vos notes, surlignages, leçons lues et plans identiques sur vos téléphones et tablettes grâce à un dossier de votre choix : dans Google Drive, Dropbox, OneDrive, Nextcloud, un dossier Syncthing ou une carte mémoire. Chaque appareil y garde son propre fichier. Rien ne va ailleurs.</string>
+    <string name="sync_choose">Choisir un dossier de synchronisation</string>
+    <string name="sync_change">Changer de dossier</string>
+    <string name="sync_folder">Dossier : %1$s</string>
+    <string name="sync_folder_unnamed">le dossier choisi</string>
+    <string name="sync_now">Synchroniser maintenant</string>
+    <string name="sync_running">Synchronisation…</string>
+    <string name="sync_last">Dernière synchronisation : %1$s</string>
+    <string name="sync_never">Pas encore synchronisé.</string>
+    <string name="sync_changes">De vos autres appareils : Nouveaux : %1$d · Mis à jour : %2$d · Supprimés : %3$d</string>
+    <string name="sync_stop">Arrêter la synchronisation</string>
+    <string name="sync_stop_q">Arrêter la synchronisation avec ce dossier ? Les fichiers restent dans le dossier, et vos données restent sur cet appareil.</string>
+    <string name="sync_protect">Protéger les fichiers de synchronisation par une phrase secrète</string>
+    <string name="sync_protect_p">Utilisez la même phrase secrète sur chaque appareil. Elle reste sur cet appareil et n’est jamais écrite dans le dossier. Sans elle, les fichiers sont illisibles.</string>
+    <string name="sync_protected">Les fichiers de synchronisation sont protégés par une phrase secrète.</string>
+    <string name="sync_change_pass">Changer la phrase secrète</string>
+    <string name="sync_remove_pass">Retirer la phrase secrète</string>
+    <string name="sync_save_pass">Enregistrer</string>
+    <string name="sync_err_access">L’app ne peut plus ouvrir le dossier de synchronisation. Choisissez-le à nouveau.</string>
+    <string name="sync_err_unreachable">Le dossier de synchronisation est injoignable pour le moment. Vos données sont en sécurité sur cet appareil ; l’app réessaiera.</string>
+    <string name="sync_err_need_pass">Certains fichiers du dossier sont protégés par une phrase secrète. Saisissez-la ici pour les importer.</string>
+    <string name="sync_err_wrong_pass">Un fichier d’un autre appareil est protégé par une autre phrase secrète. Utilisez la même phrase secrète sur chaque appareil.</string>
+    <string name="sync_err_damaged">Un fichier du dossier n’a pas pu être lu et a été ignoré. Une nouvelle synchronisation sur cet appareil-là le réécrira.</string>
+    <string name="pack_export_many">Enregistrer des packs dans un fichier…</string>
+    <string name="pack_export_many_p">Choisissez les packs à mettre dans un fichier .rhwpack. Sur un autre appareil, ouvrez-le avec « Importer un fichier de pack » ; aucune connexion Internet nécessaire.</string>
+    <string name="pack_export_many_btn">Enregistrer</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_words.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="words_study_needed">النص بين السطور لـ%1$s (الكلمات العبرية أو اليونانية تحت كل آية مع معناها وتحليلها) يأتي مع بيانات الدراسة الخاصة به.</string>
+    <string name="words_download_study">تنزيل بيانات الدراسة لـ%1$s (%2$s)</string>
+    <string name="words_download_study_nosize">تنزيل بيانات الدراسة لـ%1$s</string>
+    <string name="words_words_needed">المعاجم والفهرس واستعمال كل كلمة تأتي مع دراسات الكلمات.</string>
+    <string name="words_download_words">تنزيل دراسات الكلمات (%1$s)</string>
+    <string name="words_download_words_nosize">تنزيل دراسات الكلمات</string>
+    <string name="words_audio_needed">النطق المسجَّل لكل كلمة تنزيل منفصل؛ وإلى ذلك الحين يقرأ صوت الجهاز الكلمة.</string>
+    <string name="words_download_audio">تنزيل النطق (%1$s)</string>
+    <string name="words_download_audio_nosize">تنزيل النطق</string>
+    <string name="words_hide_interlinear">إيقاف النص بين السطور</string>
+    <string name="words_pick">انقر على كلمة لعرض معاجمها وفهرسها واستعمالها.</string>
+</resources>

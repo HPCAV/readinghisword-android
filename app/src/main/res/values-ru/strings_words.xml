@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_words.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="words_study_needed">Подстрочник для %1$s (еврейские или греческие слова под каждым стихом, с их значением и грамматическим разбором) входит в данные для изучения.</string>
+    <string name="words_download_study">Загрузить данные для изучения: %1$s (%2$s)</string>
+    <string name="words_download_study_nosize">Загрузить данные для изучения: %1$s</string>
+    <string name="words_words_needed">Словари, симфония и употребление каждого слова входят в изучение слов.</string>
+    <string name="words_download_words">Загрузить изучение слов (%1$s)</string>
+    <string name="words_download_words_nosize">Загрузить изучение слов</string>
+    <string name="words_audio_needed">Записи произношения каждого слова загружаются отдельно; пока их нет, слово читает голос устройства.</string>
+    <string name="words_download_audio">Загрузить произношение (%1$s)</string>
+    <string name="words_download_audio_nosize">Загрузить произношение</string>
+    <string name="words_hide_interlinear">Выключить подстрочник</string>
+    <string name="words_pick">Нажмите на слово, чтобы увидеть словари, симфонию и употребление.</string>
+</resources>

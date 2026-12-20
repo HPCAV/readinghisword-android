@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sermons.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sermons_summary">关于圣经每一卷书的经典讲道，以及讲道者的生平</string>
+    <string name="sermons_intro">历代以来关于圣经的讲道和书信。先选择一卷书，再选择一章。</string>
+    <string name="sermons_index_missing">按经文排列的讲道列表还不在本设备上。</string>
+    <string name="sermons_index_download">下载讲道列表</string>
+    <string name="sermons_pack_download">下载 %1$s 的讲道</string>
+    <string name="sermons_lang_download">下载%1$s讲道</string>
+    <string name="sermons_bios_download">下载讲道者和注释作者的传记</string>
+    <string name="sermons_with_size">%1$s（%2$s）</string>
+    <string name="sermons_queued">已排队。网络允许时会下载；请查看“下载与存储”。</string>
+    <string name="sermons_feed_offline">无法获取下载列表。请连接互联网后重试。</string>
+    <string name="sermons_not_here">这篇讲道还不在本设备上。</string>
+    <string name="sermons_not_downloaded">未下载</string>
+    <string name="sermons_ccel_note">这篇讲道在 Christian Classics Ethereal Library（CCEL）网站上阅读；它不保存在应用中。</string>
+    <string name="sermons_open_ccel">在 CCEL 阅读</string>
+    <string name="sermons_none">还没有关于%1$s的讲道。</string>
+    <string name="sermons_none_lang">还没有以您的语言写成的关于%1$s的讲道。打开“其他语言的讲道”即可查看其余讲道。</string>
+    <string name="sermons_all_langs">其他语言的讲道</string>
+    <string name="sermons_all_langs_hint">同时列出不是您所用语言的讲道</string>
+    <string name="sermons_no">第 %1$s 篇</string>
+    <string name="sermons_read_english">阅读英文</string>
+    <string name="sermons_read_translation">阅读译文</string>
+    <string name="sermons_also_in">其他语言版本</string>
+    <string name="sermons_preachers">讲道者</string>
+    <string name="sermons_preachers_summary">他们的生平和肖像</string>
+    <string name="sermons_commentators_summary">“圣经”标签页中的注释及其作者</string>
+    <string name="sermons_packs">讲道下载</string>
+    <string name="sermons_packs_summary">每位讲道者的讲道，以及已翻译的讲道，可离线阅读</string>
+    <string name="sermons_packs_intro">先下载讲道列表；然后下载您想离线阅读的讲道。大型下载会等待 Wi‑Fi，除非您在“下载与存储”中允许使用移动数据。</string>
+    <string name="sermons_packs_none">讲道下载列表还不在本设备上。请连接互联网后再次打开此页面。</string>
+    <string name="sermons_installed">在本设备上</string>
+    <string name="sermons_bio_missing">此页面还没有传记。</string>
+    <plurals name="sermons_count">
+        <item quantity="other">%d 篇讲道</item>
+    </plurals>
+</resources>

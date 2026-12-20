@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_passage.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="passage_study_x">Etidye %1$s</string>
+    <string name="passage_tab_dick">Dick Clark</string>
+    <string name="passage_tab_dict">Diksyonè</string>
+    <string name="passage_tab_topics">Sijè</string>
+    <string name="passage_tab_images">Imaj</string>
+    <string name="passage_chapter">Chapit</string>
+    <string name="passage_this_verse">Vèsè sa a</string>
+    <string name="passage_pick_verse">Chwazi yon vèsè anlè a.</string>
+    <string name="passage_download_study">Telechaje pake etid pou %1$s (%2$s)</string>
+    <string name="passage_download_study_nosize">Telechaje pake etid pou %1$s</string>
+    <string name="passage_download_dict">Telechaje diksyonè biblik yo (%1$s)</string>
+    <string name="passage_download_dict_nosize">Telechaje diksyonè biblik yo</string>
+    <string name="passage_download_topics">Telechaje sijè Nave yo ak amoni an (%1$s)</string>
+    <string name="passage_download_topics_nosize">Telechaje sijè Nave yo ak amoni an</string>
+    <string name="passage_download_images">Telechaje imaj pou %1$s (%2$s)</string>
+    <string name="passage_download_images_nosize">Telechaje imaj pou %1$s</string>
+    <string name="passage_needs_study">Kòmantè ak referans kwaze pou %1$s vini nan pake etid li, ki poko sou aparèy sa a.</string>
+    <string name="passage_needs_dict">Diksyonè Easton, Smith ak ISBE yo vini nan yon sèl telechajman, ki poko sou aparèy sa a.</string>
+    <string name="passage_needs_topics">Sijè Nave yo ak Amoni Levanjil yo vini nan yon sèl telechajman, ki poko sou aparèy sa a.</string>
+    <string name="passage_needs_images">Imaj pou anseye %1$s yo poko sou aparèy sa a.</string>
+    <string name="passage_queued">Nan file datant. Gwo telechajman tann Wi‑Fi, sof si done mobil pèmèt nan Telechajman.</string>
+    <string name="passage_downloading">N ap telechaje… %1$d%%</string>
+    <string name="passage_download_failed">Telechajman an pa t fini. Eseye ankò.</string>
+    <string name="passage_no_dict_words">Pa gen atik diksyonè pou mo vèsè sa a.</string>
+    <string name="passage_no_topics">Pa gen sijè pou vèsè sa a.</string>
+    <string name="passage_no_images">Pa gen imaj pou vèsè sa yo.</string>
+    <string name="passage_all_words">Tout mo yo</string>
+    <string name="passage_all_topics">Tout sijè yo</string>
+    <string name="passage_open_lesson">Louvri leson an</string>
+    <string name="passage_public_domain">Domèn piblik</string>
+    <string name="passage_nave_license">Nave’s Topical Bible (1896) · Domèn piblik</string>
+    <string name="passage_harmony_section">§%1$s %2$s</string>
+</resources>

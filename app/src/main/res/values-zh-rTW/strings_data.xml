@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_data.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="data_title">您的資料</string>
+    <string name="data_summary">匯出、匯入、最近刪除</string>
+    <string name="data_open">您的資料…</string>
+    <string name="data_export_h">匯出</string>
+    <string name="data_export_p">把您在這個 App 中建立的一切（書籤、標記、筆記、讀過的內容和讀經計畫）儲存到您選擇的位置的檔案中：手機、SD 卡或 Google Drive 等雲端資料夾。網站也可以匯入這個檔案。</string>
+    <string name="data_export_md">同時把我的筆記儲存為 Markdown 檔案，便於閱讀或列印</string>
+    <string name="data_export_protect">用密碼短語保護</string>
+    <string name="data_passphrase">密碼短語</string>
+    <string name="data_passphrase_again">再次輸入密碼短語</string>
+    <string name="data_passphrase_warn">忘記的密碼短語無法找回。沒有它，任何人（包括您自己）都無法開啟檔案。</string>
+    <string name="data_passphrase_mismatch">兩次輸入的密碼短語不一致。</string>
+    <string name="data_passphrase_short">請至少使用 8 個字元。</string>
+    <string name="data_export_btn">匯出…</string>
+    <string name="data_exporting">正在匯出…</string>
+    <string name="data_export_md_next">現在選擇 Markdown 檔案的儲存位置。</string>
+    <string name="data_import_h">匯入</string>
+    <string name="data_import_p">匯入來自網站或另一部手機的匯出檔案。您較新的更改會保留；不會丟失任何內容，並且可以復原匯入。</string>
+    <string name="data_import_btn">匯入…</string>
+    <string name="data_importing">正在匯入…</string>
+    <string name="data_import_protected">此檔案受保護。請輸入它的密碼短語。</string>
+    <string name="data_wrong_passphrase">該密碼短語無法開啟此檔案。</string>
+    <string name="data_open_btn">開啟</string>
+    <string name="data_import_summary">新增：%1$d · 更新：%2$d · 刪除：%3$d · 衝突：%4$d</string>
+    <string name="data_import_conflicts_note">兩份副本都更改了同一項時，保留了較新的更改。</string>
+    <string name="data_import_nothing">該檔案中沒有新內容。</string>
+    <string name="data_undo">復原</string>
+    <string name="data_undone">已復原匯入。</string>
+    <string name="data_deleted_h">最近刪除</string>
+    <string name="data_deleted_p">刪除的書籤、標記和筆記會在這裡保留 30 天。</string>
+    <string name="data_deleted_empty">最近 30 天內沒有刪除任何內容。</string>
+    <string name="data_deleted_on">刪除於 %1$s</string>
+    <string name="data_restore">恢復</string>
+    <string name="data_restored">已恢復。</string>
+    <string name="data_delete_forever">永久刪除</string>
+    <string name="data_delete_forever_q">永久刪除此項？刪除後無法恢復。</string>
+    <string name="data_empty_deleted">清空最近刪除</string>
+    <string name="data_empty_deleted_q">永久刪除所有這些專案？刪除後無法恢復。</string>
+    <string name="data_deleted_count">最近刪除（%1$d）</string>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_data.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="data_title">Vos données</string>
+    <string name="data_summary">Exporter, importer, récemment supprimés</string>
+    <string name="data_open">Vos données…</string>
+    <string name="data_export_h">Exporter</string>
+    <string name="data_export_p">Enregistrez tout ce que vous avez créé dans cette app (signets, surlignages, notes, ce que vous avez lu et votre plan de lecture) dans un fichier, à l’endroit de votre choix : votre téléphone, une carte SD ou un dossier dans le cloud comme Google Drive. Le site web peut aussi importer ce fichier.</string>
+    <string name="data_export_md">Enregistrer aussi mes notes dans un fichier Markdown, pour les lire ou les imprimer</string>
+    <string name="data_export_protect">Protéger par une phrase secrète</string>
+    <string name="data_passphrase">Phrase secrète</string>
+    <string name="data_passphrase_again">Phrase secrète (à nouveau)</string>
+    <string name="data_passphrase_warn">Une phrase secrète oubliée ne peut pas être récupérée. Sans elle, personne (pas même vous) ne peut ouvrir le fichier.</string>
+    <string name="data_passphrase_mismatch">Les deux phrases secrètes ne sont pas identiques.</string>
+    <string name="data_passphrase_short">Utilisez au moins 8 caractères.</string>
+    <string name="data_export_btn">Exporter…</string>
+    <string name="data_exporting">Exportation…</string>
+    <string name="data_export_md_next">Choisissez maintenant où enregistrer le fichier Markdown.</string>
+    <string name="data_import_h">Importer</string>
+    <string name="data_import_p">Importez une exportation du site web ou d’un autre téléphone. Vos modifications les plus récentes sont gardées ; rien n’est perdu, et vous pouvez annuler l’importation.</string>
+    <string name="data_import_btn">Importer…</string>
+    <string name="data_importing">Importation…</string>
+    <string name="data_import_protected">Ce fichier est protégé. Saisissez sa phrase secrète.</string>
+    <string name="data_wrong_passphrase">Cette phrase secrète n’ouvre pas ce fichier.</string>
+    <string name="data_open_btn">Ouvrir</string>
+    <string name="data_import_summary">Nouveaux : %1$d · Mis à jour : %2$d · Supprimés : %3$d · Conflits : %4$d</string>
+    <string name="data_import_conflicts_note">Quand les deux copies avaient modifié le même élément, la modification la plus récente a été gardée.</string>
+    <string name="data_import_nothing">Rien de nouveau dans ce fichier.</string>
+    <string name="data_undo">Annuler</string>
+    <string name="data_undone">L’importation a été annulée.</string>
+    <string name="data_deleted_h">Récemment supprimés</string>
+    <string name="data_deleted_p">Les signets, surlignages et notes supprimés restent ici pendant 30 jours.</string>
+    <string name="data_deleted_empty">Rien n’a été supprimé ces 30 derniers jours.</string>
+    <string name="data_deleted_on">Supprimé le %1$s</string>
+    <string name="data_restore">Restaurer</string>
+    <string name="data_restored">Restauré.</string>
+    <string name="data_delete_forever">Supprimer définitivement</string>
+    <string name="data_delete_forever_q">Supprimer ceci définitivement ? Impossible de le restaurer.</string>
+    <string name="data_empty_deleted">Vider Récemment supprimés</string>
+    <string name="data_empty_deleted_q">Supprimer définitivement tous ces éléments ? Impossible de les restaurer.</string>
+    <string name="data_deleted_count">Récemment supprimés (%1$d)</string>
+</resources>

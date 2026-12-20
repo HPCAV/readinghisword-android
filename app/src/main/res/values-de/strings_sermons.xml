@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sermons.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sermons_summary">Klassische Predigten zu jedem Buch der Bibel und das Leben der Prediger</string>
+    <string name="sermons_intro">Predigten und Briefe über die Bibel, gehalten und geschrieben durch die Jahrhunderte. Wählen Sie ein Buch, dann ein Kapitel.</string>
+    <string name="sermons_index_missing">Die Predigtlisten nach Bibelstelle sind noch nicht auf diesem Gerät.</string>
+    <string name="sermons_index_download">Predigtlisten herunterladen</string>
+    <string name="sermons_pack_download">Predigten von %1$s herunterladen</string>
+    <string name="sermons_lang_download">Predigten auf %1$s herunterladen</string>
+    <string name="sermons_bios_download">Biografien der Prediger und Kommentatoren herunterladen</string>
+    <string name="sermons_with_size">%1$s (%2$s)</string>
+    <string name="sermons_queued">In der Warteschlange. Der Download startet, sobald das Netz es zulässt; siehe „Downloads und Speicher“.</string>
+    <string name="sermons_feed_offline">Die Download-Liste war nicht erreichbar. Verbinden Sie sich mit dem Internet und versuchen Sie es erneut.</string>
+    <string name="sermons_not_here">Diese Predigt ist noch nicht auf diesem Gerät.</string>
+    <string name="sermons_not_downloaded">Nicht heruntergeladen</string>
+    <string name="sermons_ccel_note">Diese Predigt wird auf der Website der Christian Classics Ethereal Library (CCEL) gelesen; sie ist nicht in der App gespeichert.</string>
+    <string name="sermons_open_ccel">Bei CCEL lesen</string>
+    <string name="sermons_none">Noch keine Predigten zu %1$s.</string>
+    <string name="sermons_none_lang">Noch keine Predigten zu %1$s in Ihrer Sprache. Schalten Sie „Predigten in anderen Sprachen“ ein, um die übrigen zu sehen.</string>
+    <string name="sermons_all_langs">Predigten in anderen Sprachen</string>
+    <string name="sermons_all_langs_hint">Auch Predigten auflisten, die nicht in Ihrer Sprache sind</string>
+    <string name="sermons_no">Nr. %1$s</string>
+    <string name="sermons_read_english">Auf Englisch lesen</string>
+    <string name="sermons_read_translation">Übersetzung lesen</string>
+    <string name="sermons_also_in">Auch auf</string>
+    <string name="sermons_preachers">Prediger</string>
+    <string name="sermons_preachers_summary">Wer sie waren, mit ihren Porträts</string>
+    <string name="sermons_commentators_summary">Die Kommentare im Bibel-Tab und ihre Verfasser</string>
+    <string name="sermons_packs">Predigt-Downloads</string>
+    <string name="sermons_packs_summary">Die Predigten jedes Predigers und die übersetzten Predigten, zum Offline-Lesen</string>
+    <string name="sermons_packs_intro">Zuerst kommen die Predigtlisten; dann laden Sie die Predigten herunter, die Sie offline lesen möchten. Große Downloads warten auf WLAN, sofern Sie mobile Daten unter „Downloads und Speicher“ nicht erlauben.</string>
+    <string name="sermons_packs_none">Die Liste der Predigt-Downloads ist noch nicht auf diesem Gerät. Verbinden Sie sich mit dem Internet und öffnen Sie diese Seite erneut.</string>
+    <string name="sermons_installed">Auf diesem Gerät</string>
+    <string name="sermons_bio_missing">Für diese Seite gibt es noch keine Biografie.</string>
+    <plurals name="sermons_count">
+        <item quantity="one">%d Predigt</item>
+        <item quantity="other">%d Predigten</item>
+    </plurals>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_words.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="words_study_needed">%1$s का अंतर्रेखीय पाठ (हर पद के नीचे इब्रानी या यूनानी शब्द, उनके अर्थ और व्याकरण के साथ) उसके अध्ययन डेटा के साथ आता है।</string>
+    <string name="words_download_study">%1$s का अध्ययन डेटा डाउनलोड करें (%2$s)</string>
+    <string name="words_download_study_nosize">%1$s का अध्ययन डेटा डाउनलोड करें</string>
+    <string name="words_words_needed">हर शब्द के शब्दकोश, अनुक्रमणिका और प्रयोग शब्द अध्ययन के साथ आते हैं।</string>
+    <string name="words_download_words">शब्द अध्ययन डाउनलोड करें (%1$s)</string>
+    <string name="words_download_words_nosize">शब्द अध्ययन डाउनलोड करें</string>
+    <string name="words_audio_needed">हर शब्द का रिकॉर्ड किया गया उच्चारण अलग डाउनलोड है; तब तक डिवाइस की आवाज़ शब्द पढ़ती है।</string>
+    <string name="words_download_audio">उच्चारण डाउनलोड करें (%1$s)</string>
+    <string name="words_download_audio_nosize">उच्चारण डाउनलोड करें</string>
+    <string name="words_hide_interlinear">अंतर्रेखीय पाठ बंद करें</string>
+    <string name="words_pick">किसी शब्द के शब्दकोश, अनुक्रमणिका और प्रयोग के लिए उस पर टैप करें।</string>
+</resources>

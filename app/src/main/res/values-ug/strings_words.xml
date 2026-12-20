@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_words.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="words_study_needed">%1$s نىڭ سەپ ئارىلىق تەرجىمىسى (ھەر ئايەت ئاستىدىكى ئىبرانىيچە ياكى گرېكچە سۆزلەر، مەنىسى ۋە گرامماتىكىلىق تەھلىلى بىلەن) ئۇنىڭ ئۆگىنىش سانلىق مەلۇماتى بىلەن كېلىدۇ.</string>
+    <string name="words_download_study">%1$s نىڭ ئۆگىنىش سانلىق مەلۇماتىنى چۈشۈرۈش (%2$s)</string>
+    <string name="words_download_study_nosize">%1$s نىڭ ئۆگىنىش سانلىق مەلۇماتىنى چۈشۈرۈش</string>
+    <string name="words_words_needed">ھەر بىر سۆزنىڭ لۇغىتى، كونكوردانسى ۋە ئىشلىتىلىشى سۆز تەتقىقاتلىرى بىلەن كېلىدۇ.</string>
+    <string name="words_download_words">سۆز تەتقىقاتلىرىنى چۈشۈرۈش (%1$s)</string>
+    <string name="words_download_words_nosize">سۆز تەتقىقاتلىرىنى چۈشۈرۈش</string>
+    <string name="words_audio_needed">ھەر بىر سۆزنىڭ ئۈنگە ئېلىنغان تەلەپپۇزى ئايرىم چۈشۈرۈلىدۇ؛ ئۇنىڭغىچە ئۈسكۈنىنىڭ ئاۋازى سۆزنى ئوقۇيدۇ.</string>
+    <string name="words_download_audio">تەلەپپۇزلارنى چۈشۈرۈش (%1$s)</string>
+    <string name="words_download_audio_nosize">تەلەپپۇزلارنى چۈشۈرۈش</string>
+    <string name="words_hide_interlinear">سەپ ئارىلىق تەرجىمىنى تاقاش</string>
+    <string name="words_pick">بىر سۆزنىڭ لۇغىتى، كونكوردانسى ۋە ئىشلىتىلىشىنى كۆرۈش ئۈچۈن ئۇنى بېسىڭ.</string>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sermons.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sermons_summary">Mga klasikong sermon sa bawat aklat ng Bibliya, at ang buhay ng mga mangangaral</string>
+    <string name="sermons_intro">Mga sermon at liham na ipinangaral at isinulat tungkol sa Bibliya sa paglipas ng mga siglo. Pumili ng aklat, pagkatapos ay kabanata.</string>
+    <string name="sermons_index_missing">Wala pa sa device na ito ang mga listahan ng sermon ayon sa sipi.</string>
+    <string name="sermons_index_download">I-download ang mga listahan ng sermon</string>
+    <string name="sermons_pack_download">I-download ang mga sermon ni %1$s</string>
+    <string name="sermons_lang_download">I-download ang mga sermon sa %1$s</string>
+    <string name="sermons_bios_download">I-download ang mga talambuhay ng mga mangangaral at komentarista</string>
+    <string name="sermons_with_size">%1$s (%2$s)</string>
+    <string name="sermons_queued">Nakapila. Ida-download ito kapag pinahintulutan ng network; tingnan ang Mga download at storage.</string>
+    <string name="sermons_feed_offline">Hindi maabot ang listahan ng mga download. Kumonekta sa internet at subukan ulit.</string>
+    <string name="sermons_not_here">Wala pa sa device na ito ang sermong ito.</string>
+    <string name="sermons_not_downloaded">Hindi pa na-download</string>
+    <string name="sermons_ccel_note">Binabasa ang sermong ito sa website ng Christian Classics Ethereal Library (CCEL); hindi ito nakatago sa app.</string>
+    <string name="sermons_open_ccel">Basahin sa CCEL</string>
+    <string name="sermons_none">Wala pang sermon tungkol sa %1$s.</string>
+    <string name="sermons_none_lang">Wala pang sermon tungkol sa %1$s sa inyong wika. I-on ang “Mga sermon sa ibang wika” para makita ang iba.</string>
+    <string name="sermons_all_langs">Mga sermon sa ibang wika</string>
+    <string name="sermons_all_langs_hint">Ilista rin ang mga sermon na wala sa inyong wika</string>
+    <string name="sermons_no">Blg. %1$s</string>
+    <string name="sermons_read_english">Basahin sa Ingles</string>
+    <string name="sermons_read_translation">Basahin ang salin</string>
+    <string name="sermons_also_in">Mayroon din sa</string>
+    <string name="sermons_preachers">Mga mangangaral</string>
+    <string name="sermons_preachers_summary">Kung sino sila, kasama ang kanilang mga larawan</string>
+    <string name="sermons_commentators_summary">Ang mga komentaryo sa tab na Bibliya at ang mga sumulat nito</string>
+    <string name="sermons_packs">Mga download ng sermon</string>
+    <string name="sermons_packs_summary">Ang mga sermon ng bawat mangangaral, at ang mga isinaling sermon, para basahin nang offline</string>
+    <string name="sermons_packs_intro">Nauuna ang mga listahan ng sermon; pagkatapos, i-download ang mga sermon na gusto ninyong basahin nang offline. Naghihintay ng Wi‑Fi ang malalaking download maliban kung payagan ninyo ang mobile data sa Mga download at storage.</string>
+    <string name="sermons_packs_none">Wala pa sa device na ito ang listahan ng mga download ng sermon. Kumonekta sa internet at buksan ulit ang pahinang ito.</string>
+    <string name="sermons_installed">Nasa device na ito</string>
+    <string name="sermons_bio_missing">Wala pang talambuhay para sa pahinang ito.</string>
+    <plurals name="sermons_count">
+        <item quantity="one">%d sermon</item>
+        <item quantity="other">%d sermon</item>
+    </plurals>
+</resources>

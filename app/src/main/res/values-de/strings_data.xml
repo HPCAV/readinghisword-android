@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_data.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="data_title">Ihre Daten</string>
+    <string name="data_summary">Exportieren, importieren, kürzlich gelöscht</string>
+    <string name="data_open">Ihre Daten …</string>
+    <string name="data_export_h">Exportieren</string>
+    <string name="data_export_p">Speichern Sie alles, was Sie in dieser App angelegt haben (Lesezeichen, Markierungen, Notizen, Gelesenes und Ihren Leseplan), in einer Datei an einem Ort Ihrer Wahl: auf dem Telefon, auf einer SD-Karte oder in einem Cloud-Ordner wie Google Drive. Auch die Website kann diese Datei importieren.</string>
+    <string name="data_export_md">Meine Notizen zusätzlich als Markdown-Datei speichern, zum Lesen oder Drucken</string>
+    <string name="data_export_protect">Mit einer Passphrase schützen</string>
+    <string name="data_passphrase">Passphrase</string>
+    <string name="data_passphrase_again">Passphrase wiederholen</string>
+    <string name="data_passphrase_warn">Eine vergessene Passphrase lässt sich nicht wiederherstellen. Ohne sie kann niemand (auch Sie nicht) die Datei öffnen.</string>
+    <string name="data_passphrase_mismatch">Die beiden Passphrasen stimmen nicht überein.</string>
+    <string name="data_passphrase_short">Verwenden Sie mindestens 8 Zeichen.</string>
+    <string name="data_export_btn">Exportieren …</string>
+    <string name="data_exporting">Wird exportiert …</string>
+    <string name="data_export_md_next">Wählen Sie jetzt, wo die Markdown-Datei gespeichert werden soll.</string>
+    <string name="data_import_h">Importieren</string>
+    <string name="data_import_p">Holen Sie einen Export von der Website oder von einem anderen Telefon herein. Ihre neueren Änderungen bleiben erhalten; nichts geht verloren, und Sie können den Import rückgängig machen.</string>
+    <string name="data_import_btn">Importieren …</string>
+    <string name="data_importing">Wird importiert …</string>
+    <string name="data_import_protected">Diese Datei ist geschützt. Geben Sie ihre Passphrase ein.</string>
+    <string name="data_wrong_passphrase">Mit dieser Passphrase lässt sich die Datei nicht öffnen.</string>
+    <string name="data_open_btn">Öffnen</string>
+    <string name="data_import_summary">Neu: %1$d · Aktualisiert: %2$d · Gelöscht: %3$d · Konflikte: %4$d</string>
+    <string name="data_import_conflicts_note">Wo beide Kopien dasselbe Element geändert hatten, wurde die neuere Änderung behalten.</string>
+    <string name="data_import_nothing">Nichts Neues in dieser Datei.</string>
+    <string name="data_undo">Rückgängig</string>
+    <string name="data_undone">Der Import wurde rückgängig gemacht.</string>
+    <string name="data_deleted_h">Kürzlich gelöscht</string>
+    <string name="data_deleted_p">Gelöschte Lesezeichen, Markierungen und Notizen bleiben 30 Tage lang hier.</string>
+    <string name="data_deleted_empty">In den letzten 30 Tagen wurde nichts gelöscht.</string>
+    <string name="data_deleted_on">Gelöscht am %1$s</string>
+    <string name="data_restore">Wiederherstellen</string>
+    <string name="data_restored">Wiederhergestellt.</string>
+    <string name="data_delete_forever">Endgültig löschen</string>
+    <string name="data_delete_forever_q">Endgültig löschen? Das lässt sich nicht wiederherstellen.</string>
+    <string name="data_empty_deleted">„Kürzlich gelöscht“ leeren</string>
+    <string name="data_empty_deleted_q">Alle diese Einträge endgültig löschen? Sie lassen sich nicht wiederherstellen.</string>
+    <string name="data_deleted_count">Kürzlich gelöscht (%1$d)</string>
+</resources>

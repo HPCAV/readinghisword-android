@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_passage.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="passage_study_x">Вивчати %1$s</string>
+    <string name="passage_tab_dick">Dick Clark</string>
+    <string name="passage_tab_dict">Словник</string>
+    <string name="passage_tab_topics">Теми</string>
+    <string name="passage_tab_images">Зображення</string>
+    <string name="passage_chapter">Розділ</string>
+    <string name="passage_this_verse">Цей вірш</string>
+    <string name="passage_pick_verse">Виберіть вірш вище.</string>
+    <string name="passage_download_study">Завантажити пакет для вивчення: %1$s (%2$s)</string>
+    <string name="passage_download_study_nosize">Завантажити пакет для вивчення: %1$s</string>
+    <string name="passage_download_dict">Завантажити біблійні словники (%1$s)</string>
+    <string name="passage_download_dict_nosize">Завантажити біблійні словники</string>
+    <string name="passage_download_topics">Завантажити теми Нейва і гармонію (%1$s)</string>
+    <string name="passage_download_topics_nosize">Завантажити теми Нейва і гармонію</string>
+    <string name="passage_download_images">Завантажити зображення: %1$s (%2$s)</string>
+    <string name="passage_download_images_nosize">Завантажити зображення: %1$s</string>
+    <string name="passage_needs_study">Коментарі й перехресні посилання для %1$s входять до пакета для вивчення, якого ще немає на цьому пристрої.</string>
+    <string name="passage_needs_dict">Словники Істона, Сміта та ISBE завантажуються одним пакетом, якого ще немає на цьому пристрої.</string>
+    <string name="passage_needs_topics">Теми Нейва і Гармонія Євангелій завантажуються одним пакетом, якого ще немає на цьому пристрої.</string>
+    <string name="passage_needs_images">Навчальних зображень для %1$s ще немає на цьому пристрої.</string>
+    <string name="passage_queued">У черзі. Великі завантаження чекають на Wi‑Fi, якщо в «Завантаженнях» не дозволено мобільні дані.</string>
+    <string name="passage_downloading">Завантаження… %1$d%%</string>
+    <string name="passage_download_failed">Завантаження не завершилося. Спробуйте знову.</string>
+    <string name="passage_no_dict_words">Для слів цього вірша немає словникових статей.</string>
+    <string name="passage_no_topics">Для цього вірша немає тем.</string>
+    <string name="passage_no_images">Для цих віршів немає зображень.</string>
+    <string name="passage_all_words">Усі слова</string>
+    <string name="passage_all_topics">Усі теми</string>
+    <string name="passage_open_lesson">Відкрити урок</string>
+    <string name="passage_public_domain">Суспільне надбання</string>
+    <string name="passage_nave_license">Nave’s Topical Bible (1896) · Суспільне надбання</string>
+    <string name="passage_harmony_section">§%1$s %2$s</string>
+</resources>

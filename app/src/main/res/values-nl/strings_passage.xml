@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_passage.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="passage_study_x">%1$s bestuderen</string>
+    <string name="passage_tab_dick">Dick Clark</string>
+    <string name="passage_tab_dict">Woordenboek</string>
+    <string name="passage_tab_topics">Onderwerpen</string>
+    <string name="passage_tab_images">Afbeeldingen</string>
+    <string name="passage_chapter">Hoofdstuk</string>
+    <string name="passage_this_verse">Dit vers</string>
+    <string name="passage_pick_verse">Kies hierboven een vers.</string>
+    <string name="passage_download_study">Studiepakket voor %1$s downloaden (%2$s)</string>
+    <string name="passage_download_study_nosize">Studiepakket voor %1$s downloaden</string>
+    <string name="passage_download_dict">De bijbelwoordenboeken downloaden (%1$s)</string>
+    <string name="passage_download_dict_nosize">De bijbelwoordenboeken downloaden</string>
+    <string name="passage_download_topics">Naves onderwerpen en de harmonie downloaden (%1$s)</string>
+    <string name="passage_download_topics_nosize">Naves onderwerpen en de harmonie downloaden</string>
+    <string name="passage_download_images">De afbeeldingen voor %1$s downloaden (%2$s)</string>
+    <string name="passage_download_images_nosize">De afbeeldingen voor %1$s downloaden</string>
+    <string name="passage_needs_study">Commentaren en kruisverwijzingen voor %1$s zitten in het studiepakket, dat nog niet op dit apparaat staat.</string>
+    <string name="passage_needs_dict">De woordenboeken van Easton en Smith en de ISBE komen in één download, die nog niet op dit apparaat staat.</string>
+    <string name="passage_needs_topics">Naves onderwerpen en de Harmonie van de Evangeliën komen in één download, die nog niet op dit apparaat staat.</string>
+    <string name="passage_needs_images">De lesafbeeldingen voor %1$s staan nog niet op dit apparaat.</string>
+    <string name="passage_queued">In de wachtrij. Grote downloads wachten op wifi, tenzij mobiele data zijn toegestaan bij Downloads.</string>
+    <string name="passage_downloading">Downloaden… %1$d%%</string>
+    <string name="passage_download_failed">De download is niet voltooid. Probeer het opnieuw.</string>
+    <string name="passage_no_dict_words">Geen woordenboekartikelen voor de woorden van dit vers.</string>
+    <string name="passage_no_topics">Geen onderwerpen bij dit vers.</string>
+    <string name="passage_no_images">Geen afbeeldingen bij deze verzen.</string>
+    <string name="passage_all_words">Alle woorden</string>
+    <string name="passage_all_topics">Alle onderwerpen</string>
+    <string name="passage_open_lesson">De les openen</string>
+    <string name="passage_public_domain">Publiek domein</string>
+    <string name="passage_nave_license">Nave’s Topical Bible (1896) · Publiek domein</string>
+    <string name="passage_harmony_section">§%1$s %2$s</string>
+</resources>

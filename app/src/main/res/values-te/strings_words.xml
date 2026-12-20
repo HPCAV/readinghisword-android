@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_words.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="words_study_needed">%1$s కోసం పదానుపద అనువాదం (ప్రతి వచనం క్రింద హెబ్రీ లేదా గ్రీకు పదాలు, వాటి అర్థం, వ్యాకరణ విశ్లేషణతో) దాని అధ్యయన డేటాతో వస్తుంది.</string>
+    <string name="words_download_study">%1$s అధ్యయన డేటాను డౌన్‌లోడ్ చేయి (%2$s)</string>
+    <string name="words_download_study_nosize">%1$s అధ్యయన డేటాను డౌన్‌లోడ్ చేయి</string>
+    <string name="words_words_needed">ప్రతి పదానికి నిఘంటువులు, పదసూచిక, వాడుక పద అధ్యయనాలతో వస్తాయి.</string>
+    <string name="words_download_words">పద అధ్యయనాలను డౌన్‌లోడ్ చేయి (%1$s)</string>
+    <string name="words_download_words_nosize">పద అధ్యయనాలను డౌన్‌లోడ్ చేయి</string>
+    <string name="words_audio_needed">ప్రతి పదం రికార్డ్ చేసిన ఉచ్చారణ వేరే డౌన్‌లోడ్; అప్పటివరకు పరికరపు స్వరం పదాన్ని చదువుతుంది.</string>
+    <string name="words_download_audio">ఉచ్చారణలను డౌన్‌లోడ్ చేయి (%1$s)</string>
+    <string name="words_download_audio_nosize">ఉచ్చారణలను డౌన్‌లోడ్ చేయి</string>
+    <string name="words_hide_interlinear">పదానుపద అనువాదాన్ని ఆఫ్ చేయి</string>
+    <string name="words_pick">ఒక పదం నిఘంటువులు, పదసూచిక, వాడుక కోసం దాన్ని తాకండి.</string>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sync.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sync_h">మీ పరికరాల మధ్య సింక్ చేయండి</string>
+    <string name="sync_p">మీరు ఎంచుకునే ఫోల్డర్ ద్వారా మీ ఫోన్‌లు, టాబ్లెట్‌లలో గమనికలు, హైలైట్‌లు, చదివిన పాఠాలు, ప్రణాళికలను ఒకేలా ఉంచండి: Google Drive, Dropbox, OneDrive, Nextcloud, Syncthing ఫోల్డర్ లేదా మెమరీ కార్డ్. ప్రతి పరికరం అక్కడ తన సొంత ఫైల్‌ను ఉంచుతుంది. మరెక్కడికీ ఏదీ వెళ్లదు.</string>
+    <string name="sync_choose">సింక్ ఫోల్డర్‌ను ఎంచుకోండి</string>
+    <string name="sync_change">ఫోల్డర్ మార్చు</string>
+    <string name="sync_folder">ఫోల్డర్: %1$s</string>
+    <string name="sync_folder_unnamed">మీరు ఎంచుకున్న ఫోల్డర్</string>
+    <string name="sync_now">ఇప్పుడే సింక్ చేయి</string>
+    <string name="sync_running">సింక్ చేస్తోంది…</string>
+    <string name="sync_last">చివరి సింక్ %1$s</string>
+    <string name="sync_never">ఇంకా సింక్ కాలేదు.</string>
+    <string name="sync_changes">మీ ఇతర పరికరాల నుండి: కొత్తవి: %1$d · నవీకరించినవి: %2$d · తొలగించినవి: %3$d</string>
+    <string name="sync_stop">సింక్ ఆపు</string>
+    <string name="sync_stop_q">ఈ ఫోల్డర్‌తో సింక్ ఆపాలా? ఫైల్‌లు ఫోల్డర్‌లోనే ఉంటాయి, మీ డేటా ఈ పరికరంలోనే ఉంటుంది.</string>
+    <string name="sync_protect">సింక్ ఫైల్‌లను పాస్‌ఫ్రేజ్‌తో రక్షించు</string>
+    <string name="sync_protect_p">ప్రతి పరికరంలో ఒకే పాస్‌ఫ్రేజ్ వాడండి. అది ఈ పరికరంలోనే ఉంటుంది, ఫోల్డర్‌లో ఎప్పుడూ రాయబడదు. అది లేకుండా ఫైల్‌లను చదవలేరు.</string>
+    <string name="sync_protected">సింక్ ఫైల్‌లు పాస్‌ఫ్రేజ్‌తో రక్షించబడ్డాయి.</string>
+    <string name="sync_change_pass">పాస్‌ఫ్రేజ్ మార్చు</string>
+    <string name="sync_remove_pass">పాస్‌ఫ్రేజ్ తీసివేయి</string>
+    <string name="sync_save_pass">సేవ్ చేయి</string>
+    <string name="sync_err_access">యాప్ ఇకపై సింక్ ఫోల్డర్‌ను తెరవలేకపోతోంది. దాన్ని మళ్లీ ఎంచుకోండి.</string>
+    <string name="sync_err_unreachable">ప్రస్తుతం సింక్ ఫోల్డర్‌ను చేరుకోలేకపోయాము. మీ డేటా ఈ పరికరంలో సురక్షితంగా ఉంది; యాప్ మళ్లీ ప్రయత్నిస్తుంది.</string>
+    <string name="sync_err_need_pass">ఫోల్డర్‌లోని కొన్ని ఫైల్‌లు పాస్‌ఫ్రేజ్‌తో రక్షించబడ్డాయి. వాటిని తీసుకురావడానికి దాన్ని ఇక్కడ నమోదు చేయండి.</string>
+    <string name="sync_err_wrong_pass">మరో పరికరం నుండి వచ్చిన ఫైల్ వేరే పాస్‌ఫ్రేజ్‌తో రక్షించబడింది. ప్రతి పరికరంలో ఒకే పాస్‌ఫ్రేజ్ వాడండి.</string>
+    <string name="sync_err_damaged">ఫోల్డర్‌లోని ఒక ఫైల్‌ను చదవలేకపోయాము, దాన్ని దాటవేశాము. ఆ పరికరంలో మళ్లీ సింక్ చేస్తే అది మళ్లీ రాయబడుతుంది.</string>
+    <string name="pack_export_many">ప్యాక్‌లను ఒకే ఫైల్‌లో సేవ్ చేయి…</string>
+    <string name="pack_export_many_p">ఒక .rhwpack ఫైల్‌లో పెట్టాల్సిన ప్యాక్‌లను ఎంచుకోండి. మరో పరికరంలో దాన్ని “ప్యాక్ ఫైల్‌ను దిగుమతి చేయి”తో తెరవండి — ఇంటర్నెట్ అవసరం లేదు.</string>
+    <string name="pack_export_many_btn">సేవ్ చేయి</string>
+</resources>

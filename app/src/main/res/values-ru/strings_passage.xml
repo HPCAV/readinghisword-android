@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_passage.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="passage_study_x">Изучать %1$s</string>
+    <string name="passage_tab_dick">Дик Кларк</string>
+    <string name="passage_tab_dict">Словарь</string>
+    <string name="passage_tab_topics">Темы</string>
+    <string name="passage_tab_images">Иллюстрации</string>
+    <string name="passage_chapter">Глава</string>
+    <string name="passage_this_verse">Этот стих</string>
+    <string name="passage_pick_verse">Выберите стих выше.</string>
+    <string name="passage_download_study">Загрузить пакет для изучения: %1$s (%2$s)</string>
+    <string name="passage_download_study_nosize">Загрузить пакет для изучения: %1$s</string>
+    <string name="passage_download_dict">Загрузить библейские словари (%1$s)</string>
+    <string name="passage_download_dict_nosize">Загрузить библейские словари</string>
+    <string name="passage_download_topics">Загрузить темы Нейва и гармонию (%1$s)</string>
+    <string name="passage_download_topics_nosize">Загрузить темы Нейва и гармонию</string>
+    <string name="passage_download_images">Загрузить иллюстрации: %1$s (%2$s)</string>
+    <string name="passage_download_images_nosize">Загрузить иллюстрации: %1$s</string>
+    <string name="passage_needs_study">Комментарии и перекрёстные ссылки для %1$s входят в пакет для изучения, которого ещё нет на этом устройстве.</string>
+    <string name="passage_needs_dict">Словари Истона, Смита и ISBE загружаются одним пакетом, которого ещё нет на этом устройстве.</string>
+    <string name="passage_needs_topics">Темы Нейва и Гармония Евангелий загружаются одним пакетом, которого ещё нет на этом устройстве.</string>
+    <string name="passage_needs_images">Учебных иллюстраций для %1$s ещё нет на этом устройстве.</string>
+    <string name="passage_queued">В очереди. Большие загрузки ждут Wi‑Fi, если в «Загрузках» не разрешены мобильные данные.</string>
+    <string name="passage_downloading">Загрузка… %1$d%%</string>
+    <string name="passage_download_failed">Загрузка не завершилась. Попробуйте снова.</string>
+    <string name="passage_no_dict_words">Для слов этого стиха нет словарных статей.</string>
+    <string name="passage_no_topics">Для этого стиха нет тем.</string>
+    <string name="passage_no_images">Для этих стихов нет иллюстраций.</string>
+    <string name="passage_all_words">Все слова</string>
+    <string name="passage_all_topics">Все темы</string>
+    <string name="passage_open_lesson">Открыть урок</string>
+    <string name="passage_public_domain">Общественное достояние</string>
+    <string name="passage_nave_license">Nave’s Topical Bible (1896) · Общественное достояние</string>
+    <string name="passage_harmony_section">§%1$s %2$s</string>
+</resources>

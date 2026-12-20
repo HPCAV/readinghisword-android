@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Word study and interlinear (Phase 6). English only for now; other languages fall back to English. -->
+<!-- Word study and interlinear (Phase 6). Translations in values-*/strings_words.xml (docs/i18n-review.md). -->
 <resources>
     <string name="words_study_needed">The interlinear for %1$s (Hebrew or Greek words under each verse, with their meaning and parsing) comes with its study data.</string>
     <string name="words_download_study">Download study data for %1$s (%2$s)</string>

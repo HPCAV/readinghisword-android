@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_data.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="data_title">Ваши данные</string>
+    <string name="data_summary">Экспорт, импорт, недавно удалённое</string>
+    <string name="data_open">Ваши данные…</string>
+    <string name="data_export_h">Экспорт</string>
+    <string name="data_export_p">Сохраните всё, что вы создали в этом приложении (закладки, выделения, заметки, прочитанное и ваш план чтения), в файл в выбранном вами месте: на телефоне, на SD-карте или в облачной папке, например в Google Drive. Сайт тоже может импортировать этот файл.</string>
+    <string name="data_export_md">Также сохранить мои заметки в файл Markdown, чтобы читать или печатать</string>
+    <string name="data_export_protect">Защитить парольной фразой</string>
+    <string name="data_passphrase">Парольная фраза</string>
+    <string name="data_passphrase_again">Повторите парольную фразу</string>
+    <string name="data_passphrase_warn">Забытую парольную фразу восстановить нельзя. Без неё никто (даже вы) не сможет открыть файл.</string>
+    <string name="data_passphrase_mismatch">Парольные фразы не совпадают.</string>
+    <string name="data_passphrase_short">Используйте не меньше 8 символов.</string>
+    <string name="data_export_btn">Экспорт…</string>
+    <string name="data_exporting">Экспорт…</string>
+    <string name="data_export_md_next">Теперь выберите, куда сохранить файл Markdown.</string>
+    <string name="data_import_h">Импорт</string>
+    <string name="data_import_p">Загрузите экспорт с сайта или с другого телефона. Ваши более новые изменения сохранятся; ничего не потеряется, а импорт можно отменить.</string>
+    <string name="data_import_btn">Импорт…</string>
+    <string name="data_importing">Импорт…</string>
+    <string name="data_import_protected">Этот файл защищён. Введите его парольную фразу.</string>
+    <string name="data_wrong_passphrase">Эта парольная фраза не открывает файл.</string>
+    <string name="data_open_btn">Открыть</string>
+    <string name="data_import_summary">Новых: %1$d · Обновлено: %2$d · Удалено: %3$d · Конфликтов: %4$d</string>
+    <string name="data_import_conflicts_note">Если обе копии изменили один и тот же элемент, сохранено более новое изменение.</string>
+    <string name="data_import_nothing">В этом файле нет ничего нового.</string>
+    <string name="data_undo">Отменить</string>
+    <string name="data_undone">Импорт отменён.</string>
+    <string name="data_deleted_h">Недавно удалённое</string>
+    <string name="data_deleted_p">Удалённые закладки, выделения и заметки хранятся здесь 30 дней.</string>
+    <string name="data_deleted_empty">За последние 30 дней ничего не удалено.</string>
+    <string name="data_deleted_on">Удалено %1$s</string>
+    <string name="data_restore">Восстановить</string>
+    <string name="data_restored">Восстановлено.</string>
+    <string name="data_delete_forever">Удалить навсегда</string>
+    <string name="data_delete_forever_q">Удалить навсегда? Восстановить будет нельзя.</string>
+    <string name="data_empty_deleted">Очистить «Недавно удалённое»</string>
+    <string name="data_empty_deleted_q">Удалить всё это навсегда? Восстановить будет нельзя.</string>
+    <string name="data_deleted_count">Недавно удалённое (%1$d)</string>
+</resources>

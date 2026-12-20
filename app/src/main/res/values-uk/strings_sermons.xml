@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sermons.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sermons_summary">Класичні проповіді на кожну книгу Біблії та життя проповідників</string>
+    <string name="sermons_intro">Проповіді й листи про Біблію, виголошені й написані впродовж століть. Виберіть книгу, потім розділ.</string>
+    <string name="sermons_index_missing">Списків проповідей за уривками ще немає на цьому пристрої.</string>
+    <string name="sermons_index_download">Завантажити списки проповідей</string>
+    <string name="sermons_pack_download">Завантажити проповіді: %1$s</string>
+    <string name="sermons_lang_download">Завантажити проповіді мовою: %1$s</string>
+    <string name="sermons_bios_download">Завантажити біографії проповідників і коментаторів</string>
+    <string name="sermons_with_size">%1$s (%2$s)</string>
+    <string name="sermons_queued">У черзі. Завантажиться, коли дозволить мережа; див. «Завантаження і пам’ять».</string>
+    <string name="sermons_feed_offline">Не вдалося отримати список завантажень. Підключіться до інтернету і спробуйте знову.</string>
+    <string name="sermons_not_here">Цієї проповіді ще немає на цьому пристрої.</string>
+    <string name="sermons_not_downloaded">Не завантажено</string>
+    <string name="sermons_ccel_note">Ця проповідь читається на сайті Christian Classics Ethereal Library (CCEL); у застосунку вона не зберігається.</string>
+    <string name="sermons_open_ccel">Читати на CCEL</string>
+    <string name="sermons_none">Проповідей на %1$s поки немає.</string>
+    <string name="sermons_none_lang">Проповідей на %1$s вашою мовою поки немає. Увімкніть «Проповіді іншими мовами», щоб побачити решту.</string>
+    <string name="sermons_all_langs">Проповіді іншими мовами</string>
+    <string name="sermons_all_langs_hint">Показувати також проповіді не вашою мовою</string>
+    <string name="sermons_no">№ %1$s</string>
+    <string name="sermons_read_english">Читати англійською</string>
+    <string name="sermons_read_translation">Читати переклад</string>
+    <string name="sermons_also_in">Також мовами</string>
+    <string name="sermons_preachers">Проповідники</string>
+    <string name="sermons_preachers_summary">Ким вони були, з портретами</string>
+    <string name="sermons_commentators_summary">Коментарі у вкладці «Біблія» та їхні автори</string>
+    <string name="sermons_packs">Завантаження проповідей</string>
+    <string name="sermons_packs_summary">Проповіді кожного проповідника і перекладені проповіді — для читання офлайн</string>
+    <string name="sermons_packs_intro">Спершу завантажуються списки проповідей; потім завантажте проповіді, які хочете читати офлайн. Великі завантаження чекають на Wi‑Fi, якщо ви не дозволили мобільні дані в розділі «Завантаження і пам’ять».</string>
+    <string name="sermons_packs_none">Списку завантажень проповідей ще немає на цьому пристрої. Підключіться до інтернету і відкрийте цю сторінку знову.</string>
+    <string name="sermons_installed">На цьому пристрої</string>
+    <string name="sermons_bio_missing">Для цієї сторінки ще немає біографії.</string>
+    <plurals name="sermons_count">
+        <item quantity="one">%d проповідь</item>
+        <item quantity="few">%d проповіді</item>
+        <item quantity="many">%d проповідей</item>
+        <item quantity="other">%d проповіді</item>
+    </plurals>
+</resources>

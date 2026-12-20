@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_passage.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="passage_study_x">Studiuj %1$s</string>
+    <string name="passage_tab_dick">Dick Clark</string>
+    <string name="passage_tab_dict">Słownik</string>
+    <string name="passage_tab_topics">Tematy</string>
+    <string name="passage_tab_images">Ilustracje</string>
+    <string name="passage_chapter">Rozdział</string>
+    <string name="passage_this_verse">Ten werset</string>
+    <string name="passage_pick_verse">Wybierz werset powyżej.</string>
+    <string name="passage_download_study">Pobierz pakiet do studium dla %1$s (%2$s)</string>
+    <string name="passage_download_study_nosize">Pobierz pakiet do studium dla %1$s</string>
+    <string name="passage_download_dict">Pobierz słowniki biblijne (%1$s)</string>
+    <string name="passage_download_dict_nosize">Pobierz słowniki biblijne</string>
+    <string name="passage_download_topics">Pobierz tematy Nave’a i harmonię (%1$s)</string>
+    <string name="passage_download_topics_nosize">Pobierz tematy Nave’a i harmonię</string>
+    <string name="passage_download_images">Pobierz ilustracje do %1$s (%2$s)</string>
+    <string name="passage_download_images_nosize">Pobierz ilustracje do %1$s</string>
+    <string name="passage_needs_study">Komentarze i odnośniki dla %1$s są w pakiecie do studium, którego jeszcze nie ma na tym urządzeniu.</string>
+    <string name="passage_needs_dict">Słowniki Eastona i Smitha oraz ISBE są w jednym pobraniu, którego jeszcze nie ma na tym urządzeniu.</string>
+    <string name="passage_needs_topics">Tematy Nave’a i Harmonia Ewangelii są w jednym pobraniu, którego jeszcze nie ma na tym urządzeniu.</string>
+    <string name="passage_needs_images">Ilustracji do %1$s nie ma jeszcze na tym urządzeniu.</string>
+    <string name="passage_queued">W kolejce. Duże pobrania czekają na Wi‑Fi, chyba że w Pobranych dozwolone są dane komórkowe.</string>
+    <string name="passage_downloading">Pobieranie… %1$d%%</string>
+    <string name="passage_download_failed">Pobieranie się nie zakończyło. Spróbuj ponownie.</string>
+    <string name="passage_no_dict_words">Brak haseł słownikowych dla słów tego wersetu.</string>
+    <string name="passage_no_topics">Brak tematów dla tego wersetu.</string>
+    <string name="passage_no_images">Brak ilustracji do tych wersetów.</string>
+    <string name="passage_all_words">Wszystkie słowa</string>
+    <string name="passage_all_topics">Wszystkie tematy</string>
+    <string name="passage_open_lesson">Otwórz lekcję</string>
+    <string name="passage_public_domain">Domena publiczna</string>
+    <string name="passage_nave_license">Nave’s Topical Bible (1896) · Domena publiczna</string>
+    <string name="passage_harmony_section">§%1$s %2$s</string>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_data.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="data_title">بياناتك</string>
+    <string name="data_summary">تصدير، استيراد، المحذوفة مؤخرًا</string>
+    <string name="data_open">بياناتك…</string>
+    <string name="data_export_h">تصدير</string>
+    <string name="data_export_p">احفظ كل ما أنشأته في هذا التطبيق (الإشارات المرجعية والتظليلات والملاحظات وما قرأته وخطة قراءتك) في ملف في المكان الذي تختاره: هاتفك، أو بطاقة SD، أو مجلد سحابي مثل Google Drive. ويمكن للموقع أيضًا استيراد هذا الملف.</string>
+    <string name="data_export_md">احفظ ملاحظاتي أيضًا في ملف Markdown لقراءتها أو طباعتها</string>
+    <string name="data_export_protect">الحماية بعبارة مرور</string>
+    <string name="data_passphrase">عبارة المرور</string>
+    <string name="data_passphrase_again">عبارة المرور مرة أخرى</string>
+    <string name="data_passphrase_warn">لا توجد طريقة لاستعادة عبارة مرور منسية. بدونها لا يستطيع أحد (ولا حتى أنت) فتح الملف.</string>
+    <string name="data_passphrase_mismatch">عبارتا المرور غير متطابقتين.</string>
+    <string name="data_passphrase_short">استخدم 8 أحرف على الأقل.</string>
+    <string name="data_export_btn">تصدير…</string>
+    <string name="data_exporting">جارٍ التصدير…</string>
+    <string name="data_export_md_next">اختر الآن مكان حفظ ملف Markdown.</string>
+    <string name="data_import_h">استيراد</string>
+    <string name="data_import_p">استورد ملف تصدير من الموقع أو من هاتف آخر. تُحفظ تغييراتك الأحدث؛ لا يضيع شيء، ويمكنك التراجع عن الاستيراد.</string>
+    <string name="data_import_btn">استيراد…</string>
+    <string name="data_importing">جارٍ الاستيراد…</string>
+    <string name="data_import_protected">هذا الملف محمي. أدخل عبارة المرور الخاصة به.</string>
+    <string name="data_wrong_passphrase">عبارة المرور هذه لا تفتح هذا الملف.</string>
+    <string name="data_open_btn">فتح</string>
+    <string name="data_import_summary">جديد: %1$d · محدَّث: %2$d · محذوف: %3$d · تعارضات: %4$d</string>
+    <string name="data_import_conflicts_note">حيث غيّرت النسختان العنصر نفسه، احتُفظ بالتغيير الأحدث.</string>
+    <string name="data_import_nothing">لا جديد في هذا الملف.</string>
+    <string name="data_undo">تراجع</string>
+    <string name="data_undone">تم التراجع عن الاستيراد.</string>
+    <string name="data_deleted_h">المحذوفة مؤخرًا</string>
+    <string name="data_deleted_p">تبقى الإشارات المرجعية والتظليلات والملاحظات المحذوفة هنا 30 يومًا.</string>
+    <string name="data_deleted_empty">لم يُحذف شيء في آخر 30 يومًا.</string>
+    <string name="data_deleted_on">حُذف في %1$s</string>
+    <string name="data_restore">استعادة</string>
+    <string name="data_restored">تمت الاستعادة.</string>
+    <string name="data_delete_forever">حذف نهائي</string>
+    <string name="data_delete_forever_q">حذف هذا نهائيًا؟ لا يمكن استعادته.</string>
+    <string name="data_empty_deleted">إفراغ المحذوفة مؤخرًا</string>
+    <string name="data_empty_deleted_q">حذف كل هذه العناصر نهائيًا؟ لا يمكن استعادتها.</string>
+    <string name="data_deleted_count">المحذوفة مؤخرًا (%1$d)</string>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sermons.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sermons_summary">Àwọn ìwàásù àtijọ́ lórí ìwé kọ̀ọ̀kan nínú Bíbélì, àti ìgbésí ayé àwọn oníwàásù</string>
+    <string name="sermons_intro">Àwọn ìwàásù àti lẹ́tà tí a wàásù tí a sì kọ lórí Bíbélì láti ọ̀rúndún dé ọ̀rúndún. Yan ìwé kan, lẹ́yìn náà orí kan.</string>
+    <string name="sermons_index_missing">Àkójọ ìwàásù gẹ́gẹ́ bí àyọkà kò tíì sí lórí ẹ̀rọ yìí.</string>
+    <string name="sermons_index_download">Gba àkójọ ìwàásù sílẹ̀</string>
+    <string name="sermons_pack_download">Gba ìwàásù %1$s sílẹ̀</string>
+    <string name="sermons_lang_download">Gba ìwàásù ní %1$s sílẹ̀</string>
+    <string name="sermons_bios_download">Gba ìtàn ìgbésí ayé àwọn oníwàásù àti olùṣàlàyé sílẹ̀</string>
+    <string name="sermons_with_size">%1$s (%2$s)</string>
+    <string name="sermons_queued">Ó wà nínú ìlà. Yóò gbà sílẹ̀ nígbà tí nẹ́tíwọ́ọ̀kì bá gbà; ẹ wo Ìgbàsílẹ̀ àti ibi ìpamọ́.</string>
+    <string name="sermons_feed_offline">A kò lè dé àkójọ ìgbàsílẹ̀. Ẹ sopọ̀ mọ́ íńtánẹ́ẹ̀tì kí ẹ sì tún gbìyànjú.</string>
+    <string name="sermons_not_here">Ìwàásù yìí kò tíì sí lórí ẹ̀rọ yìí.</string>
+    <string name="sermons_not_downloaded">A kò tíì gbà á sílẹ̀</string>
+    <string name="sermons_ccel_note">Orí ojú-òpó wẹ́ẹ̀bù Christian Classics Ethereal Library (CCEL) ni a ti ń ka ìwàásù yìí; kò sí nínú áàpù.</string>
+    <string name="sermons_open_ccel">Kà á lórí CCEL</string>
+    <string name="sermons_none">Kò tíì sí ìwàásù lórí %1$s.</string>
+    <string name="sermons_none_lang">Kò tíì sí ìwàásù lórí %1$s ní èdè yín. Ẹ tan “Ìwàásù ní èdè mìíràn” láti rí àwọn yòókù.</string>
+    <string name="sermons_all_langs">Ìwàásù ní èdè mìíràn</string>
+    <string name="sermons_all_langs_hint">Ṣe àkójọ àwọn ìwàásù tí kò sí ní èdè yín pẹ̀lú</string>
+    <string name="sermons_no">Nọ́mbà %1$s</string>
+    <string name="sermons_read_english">Kà á ní Gẹ̀ẹ́sì</string>
+    <string name="sermons_read_translation">Ka ìtumọ̀ náà</string>
+    <string name="sermons_also_in">Ó tún wà ní</string>
+    <string name="sermons_preachers">Àwọn oníwàásù</string>
+    <string name="sermons_preachers_summary">Ta ni wọ́n jẹ́, pẹ̀lú àwòrán wọn</string>
+    <string name="sermons_commentators_summary">Àwọn àlàyé nínú táàbù Bíbélì àti àwọn òǹkọ̀wé wọn</string>
+    <string name="sermons_packs">Ìgbàsílẹ̀ ìwàásù</string>
+    <string name="sermons_packs_summary">Ìwàásù oníwàásù kọ̀ọ̀kan, àti àwọn ìwàásù tí a túmọ̀, láti kà láìsí íńtánẹ́ẹ̀tì</string>
+    <string name="sermons_packs_intro">Àkójọ ìwàásù ni ó máa kọ́kọ́ dé; lẹ́yìn náà, ẹ gba àwọn ìwàásù tí ẹ fẹ́ kà láìsí íńtánẹ́ẹ̀tì sílẹ̀. Àwọn ìgbàsílẹ̀ ńlá ń dúró de Wi‑Fi àyàfi tí ẹ bá gba dátà alágbèéká láàyè nínú Ìgbàsílẹ̀ àti ibi ìpamọ́.</string>
+    <string name="sermons_packs_none">Àkójọ ìgbàsílẹ̀ ìwàásù kò tíì sí lórí ẹ̀rọ yìí. Ẹ sopọ̀ mọ́ íńtánẹ́ẹ̀tì kí ẹ sì tún ojú-ìwé yìí ṣí.</string>
+    <string name="sermons_installed">Lórí ẹ̀rọ yìí</string>
+    <string name="sermons_bio_missing">Kò tíì sí ìtàn ìgbésí ayé fún ojú-ìwé yìí.</string>
+    <plurals name="sermons_count">
+        <item quantity="other">Ìwàásù %d</item>
+    </plurals>
+</resources>

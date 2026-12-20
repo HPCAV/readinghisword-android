@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_data.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="data_title">您的数据</string>
+    <string name="data_summary">导出、导入、最近删除</string>
+    <string name="data_open">您的数据…</string>
+    <string name="data_export_h">导出</string>
+    <string name="data_export_p">把您在本应用中创建的一切（书签、标记、笔记、读过的内容和读经计划）保存到您选择的位置的文件中：手机、SD 卡或 Google Drive 等云端文件夹。网站也可以导入这个文件。</string>
+    <string name="data_export_md">同时把我的笔记保存为 Markdown 文件，便于阅读或打印</string>
+    <string name="data_export_protect">用密码短语保护</string>
+    <string name="data_passphrase">密码短语</string>
+    <string name="data_passphrase_again">再次输入密码短语</string>
+    <string name="data_passphrase_warn">忘记的密码短语无法找回。没有它，任何人（包括您自己）都无法打开文件。</string>
+    <string name="data_passphrase_mismatch">两次输入的密码短语不一致。</string>
+    <string name="data_passphrase_short">请至少使用 8 个字符。</string>
+    <string name="data_export_btn">导出…</string>
+    <string name="data_exporting">正在导出…</string>
+    <string name="data_export_md_next">现在选择 Markdown 文件的保存位置。</string>
+    <string name="data_import_h">导入</string>
+    <string name="data_import_p">导入来自网站或另一部手机的导出文件。您较新的更改会保留；不会丢失任何内容，并且可以撤销导入。</string>
+    <string name="data_import_btn">导入…</string>
+    <string name="data_importing">正在导入…</string>
+    <string name="data_import_protected">此文件受保护。请输入它的密码短语。</string>
+    <string name="data_wrong_passphrase">该密码短语无法打开此文件。</string>
+    <string name="data_open_btn">打开</string>
+    <string name="data_import_summary">新增：%1$d · 更新：%2$d · 删除：%3$d · 冲突：%4$d</string>
+    <string name="data_import_conflicts_note">两份副本都更改了同一项时，保留了较新的更改。</string>
+    <string name="data_import_nothing">该文件中没有新内容。</string>
+    <string name="data_undo">撤销</string>
+    <string name="data_undone">已撤销导入。</string>
+    <string name="data_deleted_h">最近删除</string>
+    <string name="data_deleted_p">删除的书签、标记和笔记会在这里保留 30 天。</string>
+    <string name="data_deleted_empty">最近 30 天内没有删除任何内容。</string>
+    <string name="data_deleted_on">删除于 %1$s</string>
+    <string name="data_restore">恢复</string>
+    <string name="data_restored">已恢复。</string>
+    <string name="data_delete_forever">永久删除</string>
+    <string name="data_delete_forever_q">永久删除此项？删除后无法恢复。</string>
+    <string name="data_empty_deleted">清空最近删除</string>
+    <string name="data_empty_deleted_q">永久删除所有这些项目？删除后无法恢复。</string>
+    <string name="data_deleted_count">最近删除（%1$d）</string>
+</resources>

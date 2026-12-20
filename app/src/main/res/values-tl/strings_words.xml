@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_words.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="words_study_needed">Ang interlinear para sa %1$s (mga salitang Hebreo o Griyego sa ilalim ng bawat talata, kasama ang kahulugan at pagsusuri) ay kasama sa study data nito.</string>
+    <string name="words_download_study">I-download ang study data para sa %1$s (%2$s)</string>
+    <string name="words_download_study_nosize">I-download ang study data para sa %1$s</string>
+    <string name="words_words_needed">Ang mga leksikon, konkordansiya at gamit ng bawat salita ay kasama sa mga pag-aaral ng salita.</string>
+    <string name="words_download_words">I-download ang mga pag-aaral ng salita (%1$s)</string>
+    <string name="words_download_words_nosize">I-download ang mga pag-aaral ng salita</string>
+    <string name="words_audio_needed">Hiwalay na download ang mga naka-record na bigkas ng bawat salita; hanggang doon, ang boses ng device ang bumabasa ng salita.</string>
+    <string name="words_download_audio">I-download ang mga bigkas (%1$s)</string>
+    <string name="words_download_audio_nosize">I-download ang mga bigkas</string>
+    <string name="words_hide_interlinear">I-off ang interlinear</string>
+    <string name="words_pick">I-tap ang isang salita para sa mga leksikon, konkordansiya at gamit nito.</string>
+</resources>

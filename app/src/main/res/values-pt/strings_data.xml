@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_data.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="data_title">Seus dados</string>
+    <string name="data_summary">Exportar, importar, excluídos recentemente</string>
+    <string name="data_open">Seus dados…</string>
+    <string name="data_export_h">Exportar</string>
+    <string name="data_export_p">Salve tudo o que você criou neste app (favoritos, destaques, anotações, o que você leu e seu plano de leitura) em um arquivo no lugar que escolher: seu celular, um cartão SD ou uma pasta na nuvem como o Google Drive. O site também pode importar este arquivo.</string>
+    <string name="data_export_md">Salvar também minhas anotações como arquivo Markdown, para ler ou imprimir</string>
+    <string name="data_export_protect">Proteger com uma frase secreta</string>
+    <string name="data_passphrase">Frase secreta</string>
+    <string name="data_passphrase_again">Repita a frase secreta</string>
+    <string name="data_passphrase_warn">Não há como recuperar uma frase secreta esquecida. Sem ela, ninguém (nem mesmo você) consegue abrir o arquivo.</string>
+    <string name="data_passphrase_mismatch">As duas frases secretas não são iguais.</string>
+    <string name="data_passphrase_short">Use pelo menos 8 caracteres.</string>
+    <string name="data_export_btn">Exportar…</string>
+    <string name="data_exporting">Exportando…</string>
+    <string name="data_export_md_next">Agora escolha onde salvar o arquivo Markdown.</string>
+    <string name="data_import_h">Importar</string>
+    <string name="data_import_p">Traga uma exportação do site ou de outro celular. Suas alterações mais recentes são mantidas; nada se perde, e você pode desfazer a importação.</string>
+    <string name="data_import_btn">Importar…</string>
+    <string name="data_importing">Importando…</string>
+    <string name="data_import_protected">Este arquivo está protegido. Digite a frase secreta dele.</string>
+    <string name="data_wrong_passphrase">Essa frase secreta não abre este arquivo.</string>
+    <string name="data_open_btn">Abrir</string>
+    <string name="data_import_summary">Novos: %1$d · Atualizados: %2$d · Excluídos: %3$d · Conflitos: %4$d</string>
+    <string name="data_import_conflicts_note">Onde as duas cópias alteraram o mesmo item, a alteração mais recente foi mantida.</string>
+    <string name="data_import_nothing">Nada de novo nesse arquivo.</string>
+    <string name="data_undo">Desfazer</string>
+    <string name="data_undone">A importação foi desfeita.</string>
+    <string name="data_deleted_h">Excluídos recentemente</string>
+    <string name="data_deleted_p">Favoritos, destaques e anotações excluídos ficam aqui por 30 dias.</string>
+    <string name="data_deleted_empty">Nada foi excluído nos últimos 30 dias.</string>
+    <string name="data_deleted_on">Excluído em %1$s</string>
+    <string name="data_restore">Restaurar</string>
+    <string name="data_restored">Restaurado.</string>
+    <string name="data_delete_forever">Excluir para sempre</string>
+    <string name="data_delete_forever_q">Excluir isto de vez? Não será possível restaurar.</string>
+    <string name="data_empty_deleted">Esvaziar Excluídos recentemente</string>
+    <string name="data_empty_deleted_q">Excluir todos estes de vez? Não será possível restaurá-los.</string>
+    <string name="data_deleted_count">Excluídos recentemente (%1$d)</string>
+</resources>

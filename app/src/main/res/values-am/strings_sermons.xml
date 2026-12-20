@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sermons.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sermons_summary">በእያንዳንዱ የመጽሐፍ ቅዱስ መጽሐፍ ላይ የተሰጡ ጥንታዊ ስብከቶች እና የሰባኪዎቹ ሕይወት</string>
+    <string name="sermons_intro">በዘመናት ውስጥ በመጽሐፍ ቅዱስ ላይ የተሰበኩና የተጻፉ ስብከቶችና ደብዳቤዎች። መጽሐፍ፣ ከዚያም ምዕራፍ ይምረጡ።</string>
+    <string name="sermons_index_missing">የስብከቶች ዝርዝሮች በምንባብ ገና በዚህ መሣሪያ ላይ የሉም።</string>
+    <string name="sermons_index_download">የስብከት ዝርዝሮችን ያውርዱ</string>
+    <string name="sermons_pack_download">የ%1$sን ስብከቶች ያውርዱ</string>
+    <string name="sermons_lang_download">በ%1$s ያሉ ስብከቶችን ያውርዱ</string>
+    <string name="sermons_bios_download">የሰባኪዎችንና የማብራሪያ ጸሐፊዎችን የሕይወት ታሪክ ያውርዱ</string>
+    <string name="sermons_with_size">%1$s (%2$s)</string>
+    <string name="sermons_queued">በወረፋ ላይ። አውታረ መረቡ ሲፈቅድ ይወርዳል፤ የወረዱ እና ማከማቻን ይመልከቱ።</string>
+    <string name="sermons_feed_offline">የማውረጃዎቹን ዝርዝር መድረስ አልተቻለም። ከኢንተርኔት ጋር ይገናኙና እንደገና ይሞክሩ።</string>
+    <string name="sermons_not_here">ይህ ስብከት ገና በዚህ መሣሪያ ላይ የለም።</string>
+    <string name="sermons_not_downloaded">አልወረደም</string>
+    <string name="sermons_ccel_note">ይህ ስብከት የሚነበበው በChristian Classics Ethereal Library (CCEL) ድረ ገጽ ላይ ነው፤ በመተግበሪያው ውስጥ አልተቀመጠም።</string>
+    <string name="sermons_open_ccel">በCCEL ያንብቡ</string>
+    <string name="sermons_none">በ%1$s ላይ ገና ስብከቶች የሉም።</string>
+    <string name="sermons_none_lang">በ%1$s ላይ በቋንቋዎ ገና ስብከቶች የሉም። የቀሩትን ለማየት «ስብከቶች በሌሎች ቋንቋዎች»ን ያብሩ።</string>
+    <string name="sermons_all_langs">ስብከቶች በሌሎች ቋንቋዎች</string>
+    <string name="sermons_all_langs_hint">በቋንቋዎ ያልሆኑ ስብከቶችንም ዘርዝር</string>
+    <string name="sermons_no">ቁ. %1$s</string>
+    <string name="sermons_read_english">በእንግሊዝኛ ያንብቡ</string>
+    <string name="sermons_read_translation">ትርጉሙን ያንብቡ</string>
+    <string name="sermons_also_in">በእነዚህም ቋንቋዎች</string>
+    <string name="sermons_preachers">ሰባኪዎች</string>
+    <string name="sermons_preachers_summary">እነማን እንደነበሩ፣ ከሥዕሎቻቸው ጋር</string>
+    <string name="sermons_commentators_summary">በመጽሐፍ ቅዱስ ትር ውስጥ ያሉ ማብራሪያዎችና ጸሐፊዎቻቸው</string>
+    <string name="sermons_packs">የስብከት ማውረጃዎች</string>
+    <string name="sermons_packs_summary">የእያንዳንዱ ሰባኪ ስብከቶችና የተተረጎሙ ስብከቶች፣ ያለ ኢንተርኔት ለማንበብ</string>
+    <string name="sermons_packs_intro">መጀመሪያ የስብከት ዝርዝሮቹ ይመጣሉ፤ ከዚያም ያለ ኢንተርኔት ማንበብ የሚፈልጓቸውን ስብከቶች ያውርዱ። በየወረዱ እና ማከማቻ ውስጥ የሞባይል ዳታ ካልፈቀዱ ትልልቅ ማውረዶች Wi‑Fiን ይጠብቃሉ።</string>
+    <string name="sermons_packs_none">የስብከት ማውረጃዎች ዝርዝር ገና በዚህ መሣሪያ ላይ የለም። ከኢንተርኔት ጋር ይገናኙና ይህን ገጽ እንደገና ይክፈቱ።</string>
+    <string name="sermons_installed">በዚህ መሣሪያ ላይ</string>
+    <string name="sermons_bio_missing">ለዚህ ገጽ ገና የሕይወት ታሪክ የለም።</string>
+    <plurals name="sermons_count">
+        <item quantity="one">%d ስብከት</item>
+        <item quantity="other">%d ስብከቶች</item>
+    </plurals>
+</resources>

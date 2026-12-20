@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_data.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="data_title">உங்கள் தரவு</string>
+    <string name="data_summary">ஏற்றுமதி, இறக்குமதி, சமீபத்தில் நீக்கியவை</string>
+    <string name="data_open">உங்கள் தரவு…</string>
+    <string name="data_export_h">ஏற்றுமதி</string>
+    <string name="data_export_p">இந்த ஆப்பில் நீங்கள் உருவாக்கிய அனைத்தையும் (புத்தகக்குறிகள், வண்ணக்குறிகள், குறிப்புகள், வாசித்தவை, உங்கள் வாசிப்புத் திட்டம்) நீங்கள் தேர்ந்தெடுக்கும் இடத்தில் ஒரு கோப்பாகச் சேமியுங்கள்: உங்கள் தொலைபேசி, SD அட்டை அல்லது Google Drive போன்ற கிளவுட் கோப்புறை. இணையதளமும் இந்தக் கோப்பை இறக்குமதி செய்யலாம்.</string>
+    <string name="data_export_md">என் குறிப்புகளை Markdown கோப்பாகவும் சேமி, வாசிக்க அல்லது அச்சிட</string>
+    <string name="data_export_protect">கடவுச்சொற்றொடரால் பாதுகா</string>
+    <string name="data_passphrase">கடவுச்சொற்றொடர்</string>
+    <string name="data_passphrase_again">கடவுச்சொற்றொடர் மீண்டும்</string>
+    <string name="data_passphrase_warn">மறந்த கடவுச்சொற்றொடரை மீட்க வழியில்லை. அது இல்லாமல் யாராலும் (நீங்களும்கூட) கோப்பைத் திறக்க முடியாது.</string>
+    <string name="data_passphrase_mismatch">இரண்டு கடவுச்சொற்றொடர்களும் ஒன்றாக இல்லை.</string>
+    <string name="data_passphrase_short">குறைந்தது 8 எழுத்துகளைப் பயன்படுத்துங்கள்.</string>
+    <string name="data_export_btn">ஏற்றுமதி…</string>
+    <string name="data_exporting">ஏற்றுமதி செய்கிறது…</string>
+    <string name="data_export_md_next">இப்போது Markdown கோப்பை எங்கே சேமிப்பது என்று தேர்ந்தெடுங்கள்.</string>
+    <string name="data_import_h">இறக்குமதி</string>
+    <string name="data_import_p">இணையதளத்திலிருந்தோ வேறொரு தொலைபேசியிலிருந்தோ ஏற்றுமதி செய்ததைக் கொண்டு வாருங்கள். உங்கள் புதிய மாற்றங்கள் வைக்கப்படும்; எதுவும் இழக்கப்படாது, இறக்குமதியைச் செயல்தவிர்க்கலாம்.</string>
+    <string name="data_import_btn">இறக்குமதி…</string>
+    <string name="data_importing">இறக்குமதி செய்கிறது…</string>
+    <string name="data_import_protected">இந்தக் கோப்பு பாதுகாக்கப்பட்டுள்ளது. அதன் கடவுச்சொற்றொடரை உள்ளிடுங்கள்.</string>
+    <string name="data_wrong_passphrase">அந்தக் கடவுச்சொற்றொடரால் இந்தக் கோப்பு திறக்காது.</string>
+    <string name="data_open_btn">திற</string>
+    <string name="data_import_summary">புதியவை: %1$d · புதுப்பித்தவை: %2$d · நீக்கியவை: %3$d · முரண்கள்: %4$d</string>
+    <string name="data_import_conflicts_note">இரண்டு நகல்களும் ஒரே உருப்படியை மாற்றிய இடங்களில், புதிய மாற்றம் வைக்கப்பட்டது.</string>
+    <string name="data_import_nothing">அந்தக் கோப்பில் புதியது எதுவும் இல்லை.</string>
+    <string name="data_undo">செயல்தவிர்</string>
+    <string name="data_undone">இறக்குமதி செயல்தவிர்க்கப்பட்டது.</string>
+    <string name="data_deleted_h">சமீபத்தில் நீக்கியவை</string>
+    <string name="data_deleted_p">நீக்கிய புத்தகக்குறிகள், வண்ணக்குறிகள், குறிப்புகள் 30 நாட்கள் இங்கே இருக்கும்.</string>
+    <string name="data_deleted_empty">கடந்த 30 நாட்களில் எதுவும் நீக்கப்படவில்லை.</string>
+    <string name="data_deleted_on">%1$s அன்று நீக்கப்பட்டது</string>
+    <string name="data_restore">மீட்டமை</string>
+    <string name="data_restored">மீட்டமைக்கப்பட்டது.</string>
+    <string name="data_delete_forever">நிரந்தரமாக நீக்கு</string>
+    <string name="data_delete_forever_q">இதை நிரந்தரமாக நீக்கவா? மீட்டமைக்க முடியாது.</string>
+    <string name="data_empty_deleted">சமீபத்தில் நீக்கியவற்றைக் காலியாக்கு</string>
+    <string name="data_empty_deleted_q">இவை அனைத்தையும் நிரந்தரமாக நீக்கவா? மீட்டமைக்க முடியாது.</string>
+    <string name="data_deleted_count">சமீபத்தில் நீக்கியவை (%1$d)</string>
+</resources>

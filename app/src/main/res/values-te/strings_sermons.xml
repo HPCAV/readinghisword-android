@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sermons.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sermons_summary">బైబిల్‌లోని ప్రతి గ్రంథంపై క్లాసిక్ ప్రసంగాలు, ప్రసంగీకుల జీవితాలు</string>
+    <string name="sermons_intro">శతాబ్దాలుగా బైబిల్‌పై చేసిన, రాసిన ప్రసంగాలు, లేఖలు. ఒక గ్రంథాన్ని, తర్వాత ఒక అధ్యాయాన్ని ఎంచుకోండి.</string>
+    <string name="sermons_index_missing">లేఖనభాగాల వారీ ప్రసంగ జాబితాలు ఇంకా ఈ పరికరంలో లేవు.</string>
+    <string name="sermons_index_download">ప్రసంగ జాబితాలను డౌన్‌లోడ్ చేయి</string>
+    <string name="sermons_pack_download">%1$s ప్రసంగాలను డౌన్‌లోడ్ చేయి</string>
+    <string name="sermons_lang_download">%1$s ప్రసంగాలను డౌన్‌లోడ్ చేయి</string>
+    <string name="sermons_bios_download">ప్రసంగీకుల, వ్యాఖ్యాతల జీవిత చరిత్రలను డౌన్‌లోడ్ చేయి</string>
+    <string name="sermons_with_size">%1$s (%2$s)</string>
+    <string name="sermons_queued">వరుసలో ఉంది. నెట్‌వర్క్ అనుమతించినప్పుడు డౌన్‌లోడ్ అవుతుంది; డౌన్‌లోడ్‌లు, నిల్వ చూడండి.</string>
+    <string name="sermons_feed_offline">డౌన్‌లోడ్‌ల జాబితాను చేరుకోలేకపోయాము. ఇంటర్నెట్‌కు కనెక్ట్ అయి మళ్లీ ప్రయత్నించండి.</string>
+    <string name="sermons_not_here">ఈ ప్రసంగం ఇంకా ఈ పరికరంలో లేదు.</string>
+    <string name="sermons_not_downloaded">డౌన్‌లోడ్ కాలేదు</string>
+    <string name="sermons_ccel_note">ఈ ప్రసంగం Christian Classics Ethereal Library (CCEL) వెబ్‌సైట్‌లో చదవబడుతుంది; ఇది యాప్‌లో నిల్వ చేయబడదు.</string>
+    <string name="sermons_open_ccel">CCELలో చదువు</string>
+    <string name="sermons_none">%1$sపై ఇంకా ప్రసంగాలు లేవు.</string>
+    <string name="sermons_none_lang">%1$sపై మీ భాషలో ఇంకా ప్రసంగాలు లేవు. మిగతావి చూడటానికి “ఇతర భాషల్లో ప్రసంగాలు” ఆన్ చేయండి.</string>
+    <string name="sermons_all_langs">ఇతర భాషల్లో ప్రసంగాలు</string>
+    <string name="sermons_all_langs_hint">మీ భాషలో లేని ప్రసంగాలను కూడా జాబితాలో చూపించు</string>
+    <string name="sermons_no">సంఖ్య %1$s</string>
+    <string name="sermons_read_english">ఇంగ్లీషులో చదువు</string>
+    <string name="sermons_read_translation">అనువాదం చదువు</string>
+    <string name="sermons_also_in">ఈ భాషల్లో కూడా</string>
+    <string name="sermons_preachers">ప్రసంగీకులు</string>
+    <string name="sermons_preachers_summary">వారు ఎవరు, వారి చిత్రపటాలతో</string>
+    <string name="sermons_commentators_summary">బైబిల్ ట్యాబ్‌లోని వ్యాఖ్యానాలు, వాటి రచయితలు</string>
+    <string name="sermons_packs">ప్రసంగ డౌన్‌లోడ్‌లు</string>
+    <string name="sermons_packs_summary">ప్రతి ప్రసంగీకుని ప్రసంగాలు, అనువదించిన ప్రసంగాలు, ఆఫ్‌లైన్‌లో చదవడానికి</string>
+    <string name="sermons_packs_intro">ముందు ప్రసంగ జాబితాలు వస్తాయి; తర్వాత ఆఫ్‌లైన్‌లో చదవాలనుకునే ప్రసంగాలను డౌన్‌లోడ్ చేయండి. డౌన్‌లోడ్‌లు, నిల్వలో మొబైల్ డేటాను అనుమతించకపోతే, పెద్ద డౌన్‌లోడ్‌లు Wi‑Fi కోసం వేచి ఉంటాయి.</string>
+    <string name="sermons_packs_none">ప్రసంగ డౌన్‌లోడ్‌ల జాబితా ఇంకా ఈ పరికరంలో లేదు. ఇంటర్నెట్‌కు కనెక్ట్ అయి ఈ పేజీని మళ్లీ తెరవండి.</string>
+    <string name="sermons_installed">ఈ పరికరంలో</string>
+    <string name="sermons_bio_missing">ఈ పేజీకి ఇంకా జీవిత చరిత్ర లేదు.</string>
+    <plurals name="sermons_count">
+        <item quantity="one">%d ప్రసంగం</item>
+        <item quantity="other">%d ప్రసంగాలు</item>
+    </plurals>
+</resources>

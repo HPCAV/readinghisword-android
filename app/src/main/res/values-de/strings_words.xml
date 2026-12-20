@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_words.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="words_study_needed">Die Interlinearübersetzung für %1$s (hebräische oder griechische Wörter unter jedem Vers, mit Bedeutung und Grammatik) gehört zu den Studiendaten.</string>
+    <string name="words_download_study">Studiendaten für %1$s herunterladen (%2$s)</string>
+    <string name="words_download_study_nosize">Studiendaten für %1$s herunterladen</string>
+    <string name="words_words_needed">Lexika, Konkordanz und Gebrauch jedes Wortes gehören zu den Wortstudien.</string>
+    <string name="words_download_words">Wortstudien herunterladen (%1$s)</string>
+    <string name="words_download_words_nosize">Wortstudien herunterladen</string>
+    <string name="words_audio_needed">Aufgenommene Aussprachen jedes Wortes sind ein eigener Download; bis dahin liest die Stimme des Geräts das Wort vor.</string>
+    <string name="words_download_audio">Aussprachen herunterladen (%1$s)</string>
+    <string name="words_download_audio_nosize">Aussprachen herunterladen</string>
+    <string name="words_hide_interlinear">Interlinear ausschalten</string>
+    <string name="words_pick">Tippen Sie auf ein Wort für Lexika, Konkordanz und Gebrauch.</string>
+</resources>

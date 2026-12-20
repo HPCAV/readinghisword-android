@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_data.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="data_title">Os seus dados</string>
+    <string name="data_summary">Exportar, importar, eliminados recentemente</string>
+    <string name="data_open">Os seus dados…</string>
+    <string name="data_export_h">Exportar</string>
+    <string name="data_export_p">Guarde tudo o que criou nesta app (marcadores, realces, notas, o que leu e o seu plano de leitura) num ficheiro no lugar que escolher: o seu telemóvel, um cartão SD ou uma pasta na nuvem como o Google Drive. O site também pode importar este ficheiro.</string>
+    <string name="data_export_md">Guardar também minhas notas como ficheiro Markdown, para ler ou imprimir</string>
+    <string name="data_export_protect">Proteger com uma frase secreta</string>
+    <string name="data_passphrase">Frase secreta</string>
+    <string name="data_passphrase_again">Repita a frase secreta</string>
+    <string name="data_passphrase_warn">Não é possível recuperar uma frase secreta esquecida. Sem ela, ninguém (nem mesmo o próprio utilizador) consegue abrir o ficheiro.</string>
+    <string name="data_passphrase_mismatch">As duas frases secretas não são iguais.</string>
+    <string name="data_passphrase_short">Use pelo menos 8 caracteres.</string>
+    <string name="data_export_btn">Exportar…</string>
+    <string name="data_exporting">A exportar…</string>
+    <string name="data_export_md_next">Agora escolha onde guardar o ficheiro Markdown.</string>
+    <string name="data_import_h">Importar</string>
+    <string name="data_import_p">Traga uma exportação do site ou de outro telemóvel. As suas alterações mais recentes são mantidas; nada se perde, e pode desfazer a importação.</string>
+    <string name="data_import_btn">Importar…</string>
+    <string name="data_importing">A importar…</string>
+    <string name="data_import_protected">Este ficheiro está protegido. Introduza a respetiva frase secreta.</string>
+    <string name="data_wrong_passphrase">Essa frase secreta não abre este ficheiro.</string>
+    <string name="data_open_btn">Abrir</string>
+    <string name="data_import_summary">Novos: %1$d · Atualizados: %2$d · Eliminados: %3$d · Conflitos: %4$d</string>
+    <string name="data_import_conflicts_note">Onde as duas cópias alteraram o mesmo item, a alteração mais recente foi mantida.</string>
+    <string name="data_import_nothing">Nada de novo nesse ficheiro.</string>
+    <string name="data_undo">Desfazer</string>
+    <string name="data_undone">A importação foi desfeita.</string>
+    <string name="data_deleted_h">Eliminados recentemente</string>
+    <string name="data_deleted_p">Marcadores, realces e notas eliminados ficam aqui por 30 dias.</string>
+    <string name="data_deleted_empty">Nada foi eliminado nos últimos 30 dias.</string>
+    <string name="data_deleted_on">Eliminado em %1$s</string>
+    <string name="data_restore">Restaurar</string>
+    <string name="data_restored">Restaurado.</string>
+    <string name="data_delete_forever">Eliminar para sempre</string>
+    <string name="data_delete_forever_q">Eliminar isto de vez? Não será possível restaurar.</string>
+    <string name="data_empty_deleted">Esvaziar Eliminados recentemente</string>
+    <string name="data_empty_deleted_q">Eliminar todos estes de vez? Não será possível restaurá-los.</string>
+    <string name="data_deleted_count">Eliminados recentemente (%1$d)</string>
+</resources>

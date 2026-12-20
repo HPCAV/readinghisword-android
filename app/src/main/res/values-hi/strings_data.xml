@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_data.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="data_title">आपका डेटा</string>
+    <string name="data_summary">एक्सपोर्ट, इम्पोर्ट, हाल ही में हटाए गए</string>
+    <string name="data_open">आपका डेटा…</string>
+    <string name="data_export_h">एक्सपोर्ट</string>
+    <string name="data_export_p">इस ऐप में आपने जो कुछ बनाया है (बुकमार्क, हाइलाइट, नोट्स, जो आपने पढ़ा और आपकी पठन योजना) उसे अपनी चुनी जगह पर एक फ़ाइल में सहेजें: आपका फ़ोन, SD कार्ड, या Google Drive जैसा क्लाउड फ़ोल्डर। वेबसाइट भी इस फ़ाइल को इम्पोर्ट कर सकती है।</string>
+    <string name="data_export_md">मेरे नोट्स को Markdown फ़ाइल के रूप में भी सहेजें, पढ़ने या प्रिंट करने के लिए</string>
+    <string name="data_export_protect">पासफ़्रेज़ से सुरक्षित करें</string>
+    <string name="data_passphrase">पासफ़्रेज़</string>
+    <string name="data_passphrase_again">पासफ़्रेज़ दोबारा</string>
+    <string name="data_passphrase_warn">भूला हुआ पासफ़्रेज़ वापस पाने का कोई तरीका नहीं है। इसके बिना कोई भी (आप भी नहीं) फ़ाइल नहीं खोल सकता।</string>
+    <string name="data_passphrase_mismatch">दोनों पासफ़्रेज़ एक जैसे नहीं हैं।</string>
+    <string name="data_passphrase_short">कम से कम 8 अक्षर इस्तेमाल करें।</string>
+    <string name="data_export_btn">एक्सपोर्ट करें…</string>
+    <string name="data_exporting">एक्सपोर्ट हो रहा है…</string>
+    <string name="data_export_md_next">अब चुनें कि Markdown फ़ाइल कहाँ सहेजनी है।</string>
+    <string name="data_import_h">इम्पोर्ट</string>
+    <string name="data_import_p">वेबसाइट या किसी दूसरे फ़ोन का एक्सपोर्ट लाएँ। आपके नए बदलाव बने रहते हैं; कुछ भी खोता नहीं, और आप इम्पोर्ट को पूर्ववत कर सकते हैं।</string>
+    <string name="data_import_btn">इम्पोर्ट करें…</string>
+    <string name="data_importing">इम्पोर्ट हो रहा है…</string>
+    <string name="data_import_protected">यह फ़ाइल सुरक्षित है। इसका पासफ़्रेज़ डालें।</string>
+    <string name="data_wrong_passphrase">उस पासफ़्रेज़ से यह फ़ाइल नहीं खुलती।</string>
+    <string name="data_open_btn">खोलें</string>
+    <string name="data_import_summary">नए: %1$d · अपडेट: %2$d · हटाए गए: %3$d · टकराव: %4$d</string>
+    <string name="data_import_conflicts_note">जहाँ दोनों प्रतियों ने एक ही चीज़ बदली थी, वहाँ नया बदलाव रखा गया।</string>
+    <string name="data_import_nothing">उस फ़ाइल में कुछ नया नहीं है।</string>
+    <string name="data_undo">पूर्ववत करें</string>
+    <string name="data_undone">इम्पोर्ट पूर्ववत कर दिया गया।</string>
+    <string name="data_deleted_h">हाल ही में हटाए गए</string>
+    <string name="data_deleted_p">हटाए गए बुकमार्क, हाइलाइट और नोट्स यहाँ 30 दिन तक रहते हैं।</string>
+    <string name="data_deleted_empty">पिछले 30 दिनों में कुछ नहीं हटाया गया।</string>
+    <string name="data_deleted_on">%1$s को हटाया गया</string>
+    <string name="data_restore">वापस लाएँ</string>
+    <string name="data_restored">वापस लाया गया।</string>
+    <string name="data_delete_forever">हमेशा के लिए हटाएँ</string>
+    <string name="data_delete_forever_q">इसे हमेशा के लिए हटाएँ? इसे वापस नहीं लाया जा सकेगा।</string>
+    <string name="data_empty_deleted">हाल ही में हटाए गए खाली करें</string>
+    <string name="data_empty_deleted_q">इन सबको हमेशा के लिए हटाएँ? इन्हें वापस नहीं लाया जा सकेगा।</string>
+    <string name="data_deleted_count">हाल ही में हटाए गए (%1$d)</string>
+</resources>

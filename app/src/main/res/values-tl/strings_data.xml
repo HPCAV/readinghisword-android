@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_data.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="data_title">Ang inyong data</string>
+    <string name="data_summary">I-export, i-import, kamakailang binura</string>
+    <string name="data_open">Ang inyong data…</string>
+    <string name="data_export_h">I-export</string>
+    <string name="data_export_p">I-save ang lahat ng ginawa ninyo sa app na ito (mga bookmark, highlight, tala, ang inyong nabasa at ang inyong plano sa pagbasa) sa isang file sa lugar na pipiliin ninyo: sa inyong telepono, sa SD card, o sa cloud folder gaya ng Google Drive. Maaari ring i-import ng website ang file na ito.</string>
+    <string name="data_export_md">I-save din ang aking mga tala bilang Markdown file, para basahin o i-print</string>
+    <string name="data_export_protect">Protektahan gamit ang passphrase</string>
+    <string name="data_passphrase">Passphrase</string>
+    <string name="data_passphrase_again">Ulitin ang passphrase</string>
+    <string name="data_passphrase_warn">Walang paraan para mabawi ang nakalimutang passphrase. Kung wala ito, walang sinuman (kahit kayo) ang makapagbubukas ng file.</string>
+    <string name="data_passphrase_mismatch">Hindi magkapareho ang dalawang passphrase.</string>
+    <string name="data_passphrase_short">Gumamit ng hindi bababa sa 8 character.</string>
+    <string name="data_export_btn">I-export…</string>
+    <string name="data_exporting">Ine-export…</string>
+    <string name="data_export_md_next">Ngayon, piliin kung saan ise-save ang Markdown file.</string>
+    <string name="data_import_h">I-import</string>
+    <string name="data_import_p">Mag-import ng export mula sa website o mula sa ibang telepono. Mananatili ang mas bago ninyong mga pagbabago; walang mawawala, at maaari ninyong i-undo ang pag-import.</string>
+    <string name="data_import_btn">I-import…</string>
+    <string name="data_importing">Ini-import…</string>
+    <string name="data_import_protected">Protektado ang file na ito. Ilagay ang passphrase nito.</string>
+    <string name="data_wrong_passphrase">Hindi nabubuksan ng passphrase na iyan ang file na ito.</string>
+    <string name="data_open_btn">Buksan</string>
+    <string name="data_import_summary">Bago: %1$d · Na-update: %2$d · Binura: %3$d · Salungat: %4$d</string>
+    <string name="data_import_conflicts_note">Kung parehong binago ng dalawang kopya ang iisang item, ang mas bagong pagbabago ang itinago.</string>
+    <string name="data_import_nothing">Walang bago sa file na iyan.</string>
+    <string name="data_undo">I-undo</string>
+    <string name="data_undone">Na-undo ang pag-import.</string>
+    <string name="data_deleted_h">Kamakailang binura</string>
+    <string name="data_deleted_p">Nananatili rito nang 30 araw ang mga binurang bookmark, highlight at tala.</string>
+    <string name="data_deleted_empty">Walang binura sa nakaraang 30 araw.</string>
+    <string name="data_deleted_on">Binura noong %1$s</string>
+    <string name="data_restore">Ibalik</string>
+    <string name="data_restored">Naibalik.</string>
+    <string name="data_delete_forever">Burahin nang tuluyan</string>
+    <string name="data_delete_forever_q">Burahin ito nang tuluyan? Hindi na ito maibabalik.</string>
+    <string name="data_empty_deleted">Linisin ang Kamakailang binura</string>
+    <string name="data_empty_deleted_q">Burahin nang tuluyan ang lahat ng ito? Hindi na maibabalik ang mga ito.</string>
+    <string name="data_deleted_count">Kamakailang binura (%1$d)</string>
+</resources>

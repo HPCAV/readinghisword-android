@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_data.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="data_title">Done ou yo</string>
+    <string name="data_summary">Ekspòte, enpòte, sa ki fèk efase</string>
+    <string name="data_open">Done ou yo…</string>
+    <string name="data_export_h">Ekspòte</string>
+    <string name="data_export_p">Sere tout sa ou fè nan app sa a (makè, souliyaj, nòt, sa ou li ak plan lekti ou) nan yon fichye kote ou chwazi: telefòn ou, yon kat SD, oswa yon dosye nan nwaj la tankou Google Drive. Sit entènèt la ka enpòte fichye sa a tou.</string>
+    <string name="data_export_md">Sere nòt mwen yo tou kòm fichye Markdown, pou li oswa enprime</string>
+    <string name="data_export_protect">Pwoteje ak yon fraz sekrè</string>
+    <string name="data_passphrase">Fraz sekrè</string>
+    <string name="data_passphrase_again">Fraz sekrè ankò</string>
+    <string name="data_passphrase_warn">Pa gen okenn fason pou jwenn yon fraz sekrè ou bliye. San li, pèsonn (menm ou menm) pa ka louvri fichye a.</string>
+    <string name="data_passphrase_mismatch">De fraz sekrè yo pa menm.</string>
+    <string name="data_passphrase_short">Sèvi ak omwen 8 karaktè.</string>
+    <string name="data_export_btn">Ekspòte…</string>
+    <string name="data_exporting">N ap ekspòte…</string>
+    <string name="data_export_md_next">Kounye a chwazi kote pou sere fichye Markdown nan.</string>
+    <string name="data_import_h">Enpòte</string>
+    <string name="data_import_p">Pote yon ekspòtasyon ki soti nan sit entènèt la oswa nan yon lòt telefòn. Chanjman ki pi nouvo ou yo rete; anyen pa pèdi, epi ou ka anile enpòtasyon an.</string>
+    <string name="data_import_btn">Enpòte…</string>
+    <string name="data_importing">N ap enpòte…</string>
+    <string name="data_import_protected">Fichye sa a pwoteje. Antre fraz sekrè li.</string>
+    <string name="data_wrong_passphrase">Fraz sekrè sa a pa louvri fichye sa a.</string>
+    <string name="data_open_btn">Louvri</string>
+    <string name="data_import_summary">Nouvo: %1$d · Mete ajou: %2$d · Efase: %3$d · Konfli: %4$d</string>
+    <string name="data_import_conflicts_note">Kote de kopi yo te chanje menm bagay la, chanjman ki pi nouvo a rete.</string>
+    <string name="data_import_nothing">Pa gen anyen nouvo nan fichye sa a.</string>
+    <string name="data_undo">Anile</string>
+    <string name="data_undone">Enpòtasyon an anile.</string>
+    <string name="data_deleted_h">Fèk efase</string>
+    <string name="data_deleted_p">Makè, souliyaj ak nòt ou efase yo rete isit la pandan 30 jou.</string>
+    <string name="data_deleted_empty">Pa gen anyen ki efase nan 30 dènye jou yo.</string>
+    <string name="data_deleted_on">Efase %1$s</string>
+    <string name="data_restore">Retabli</string>
+    <string name="data_restored">Retabli.</string>
+    <string name="data_delete_forever">Efase pou tout tan</string>
+    <string name="data_delete_forever_q">Efase sa a nèt? Ou pa p ka retabli l.</string>
+    <string name="data_empty_deleted">Vide Fèk efase</string>
+    <string name="data_empty_deleted_q">Efase tout sa yo nèt? Ou pa p ka retabli yo.</string>
+    <string name="data_deleted_count">Fèk efase (%1$d)</string>
+</resources>

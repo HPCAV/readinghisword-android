@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sync.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sync_h">Sincronizar entre sus dispositivos</string>
+    <string name="sync_p">Mantenga iguales sus notas, resaltados, lecciones leídas y planes en sus teléfonos y tabletas mediante una carpeta que usted elija: en Google Drive, Dropbox, OneDrive, Nextcloud, una carpeta de Syncthing o una tarjeta de memoria. Cada dispositivo guarda allí su propio archivo. Nada va a ninguna otra parte.</string>
+    <string name="sync_choose">Elegir una carpeta de sincronización</string>
+    <string name="sync_change">Cambiar de carpeta</string>
+    <string name="sync_folder">Carpeta: %1$s</string>
+    <string name="sync_folder_unnamed">la carpeta que eligió</string>
+    <string name="sync_now">Sincronizar ahora</string>
+    <string name="sync_running">Sincronizando…</string>
+    <string name="sync_last">Última sincronización: %1$s</string>
+    <string name="sync_never">Aún no se ha sincronizado.</string>
+    <string name="sync_changes">De sus otros dispositivos: Nuevos: %1$d · Actualizados: %2$d · Eliminados: %3$d</string>
+    <string name="sync_stop">Dejar de sincronizar</string>
+    <string name="sync_stop_q">¿Dejar de sincronizar con esta carpeta? Los archivos se quedan en la carpeta y sus datos se quedan en este dispositivo.</string>
+    <string name="sync_protect">Proteger los archivos de sincronización con una frase de contraseña</string>
+    <string name="sync_protect_p">Use la misma frase de contraseña en todos los dispositivos. Se queda en este dispositivo y nunca se escribe en la carpeta. Sin ella no se pueden leer los archivos.</string>
+    <string name="sync_protected">Los archivos de sincronización están protegidos con una frase de contraseña.</string>
+    <string name="sync_change_pass">Cambiar la frase de contraseña</string>
+    <string name="sync_remove_pass">Quitar la frase de contraseña</string>
+    <string name="sync_save_pass">Guardar</string>
+    <string name="sync_err_access">La app ya no puede abrir la carpeta de sincronización. Elíjala de nuevo.</string>
+    <string name="sync_err_unreachable">No se pudo acceder a la carpeta de sincronización en este momento. Sus datos están a salvo en este dispositivo; la app lo intentará de nuevo.</string>
+    <string name="sync_err_need_pass">Algunos archivos de la carpeta están protegidos con una frase de contraseña. Introdúzcala aquí para traerlos.</string>
+    <string name="sync_err_wrong_pass">Un archivo de otro dispositivo está protegido con otra frase de contraseña. Use la misma frase de contraseña en todos los dispositivos.</string>
+    <string name="sync_err_damaged">Un archivo de la carpeta no se pudo leer y se omitió. Al sincronizar de nuevo en ese dispositivo se volverá a escribir.</string>
+    <string name="pack_export_many">Guardar paquetes en un archivo…</string>
+    <string name="pack_export_many_p">Elija los paquetes que quiere poner en un archivo .rhwpack. En otro dispositivo, ábralo con «Importar un archivo de paquete»; no hace falta internet.</string>
+    <string name="pack_export_many_btn">Guardar</string>
+</resources>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_passage.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="passage_study_x">%1$s का अध्ययन करें</string>
+    <string name="passage_tab_dick">Dick Clark</string>
+    <string name="passage_tab_dict">शब्दकोश</string>
+    <string name="passage_tab_topics">विषय</string>
+    <string name="passage_tab_images">चित्र</string>
+    <string name="passage_chapter">अध्याय</string>
+    <string name="passage_this_verse">यह पद</string>
+    <string name="passage_pick_verse">ऊपर एक पद चुनें।</string>
+    <string name="passage_download_study">%1$s का अध्ययन पैक डाउनलोड करें (%2$s)</string>
+    <string name="passage_download_study_nosize">%1$s का अध्ययन पैक डाउनलोड करें</string>
+    <string name="passage_download_dict">बाइबल शब्दकोश डाउनलोड करें (%1$s)</string>
+    <string name="passage_download_dict_nosize">बाइबल शब्दकोश डाउनलोड करें</string>
+    <string name="passage_download_topics">नेव के विषय और सामंजस्य डाउनलोड करें (%1$s)</string>
+    <string name="passage_download_topics_nosize">नेव के विषय और सामंजस्य डाउनलोड करें</string>
+    <string name="passage_download_images">%1$s के चित्र डाउनलोड करें (%2$s)</string>
+    <string name="passage_download_images_nosize">%1$s के चित्र डाउनलोड करें</string>
+    <string name="passage_needs_study">%1$s की टीकाएँ और प्रति-संदर्भ उसके अध्ययन पैक में आते हैं, जो अभी इस डिवाइस पर नहीं है।</string>
+    <string name="passage_needs_dict">ईस्टन, स्मिथ और ISBE शब्दकोश एक ही डाउनलोड में आते हैं, जो अभी इस डिवाइस पर नहीं है।</string>
+    <string name="passage_needs_topics">नेव के विषय और सुसमाचारों का सामंजस्य एक ही डाउनलोड में आते हैं, जो अभी इस डिवाइस पर नहीं है।</string>
+    <string name="passage_needs_images">%1$s के शिक्षण चित्र अभी इस डिवाइस पर नहीं हैं।</string>
+    <string name="passage_queued">कतार में है। बड़े डाउनलोड Wi‑Fi का इंतज़ार करते हैं, जब तक डाउनलोड में मोबाइल डेटा की अनुमति न हो।</string>
+    <string name="passage_downloading">डाउनलोड हो रहा है… %1$d%%</string>
+    <string name="passage_download_failed">डाउनलोड पूरा नहीं हुआ। फिर से कोशिश करें।</string>
+    <string name="passage_no_dict_words">इस पद के शब्दों के लिए कोई शब्दकोश प्रविष्टि नहीं है।</string>
+    <string name="passage_no_topics">इस पद के लिए कोई विषय नहीं है।</string>
+    <string name="passage_no_images">इन पदों के लिए कोई चित्र नहीं है।</string>
+    <string name="passage_all_words">सभी शब्द</string>
+    <string name="passage_all_topics">सभी विषय</string>
+    <string name="passage_open_lesson">पाठ खोलें</string>
+    <string name="passage_public_domain">सार्वजनिक डोमेन</string>
+    <string name="passage_nave_license">Nave’s Topical Bible (1896) · सार्वजनिक डोमेन</string>
+    <string name="passage_harmony_section">§%1$s %2$s</string>
+</resources>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Sermons and bios (Phase 7). English only for now; other languages fall back to English. The site's own
+<!-- Sermons and bios (Phase 7). Translations in values-*/strings_sermons.xml (docs/i18n-review.md). The site's own
      strings (site_sermons, site_sermons_on, site_sermons_else, site_letters_on, site_about_x…) are reused where they fit. -->
 <resources>
     <string name="sermons_summary">Classic sermons on every book of the Bible, and the preachers’ lives</string>

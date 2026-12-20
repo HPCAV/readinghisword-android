@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sync.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sync_h">Sincronizar entre os seus dispositivos</string>
+    <string name="sync_p">Mantenha as suas notas, realces, lições lidas e planos iguais nos seus telemóveis e tablets através de uma pasta que escolher: no Google Drive, Dropbox, OneDrive, Nextcloud, uma pasta do Syncthing ou um cartão de memória. Cada dispositivo guarda ali o próprio ficheiro. Nada vai para nenhum outro lugar.</string>
+    <string name="sync_choose">Escolher uma pasta de sincronização</string>
+    <string name="sync_change">Mudar de pasta</string>
+    <string name="sync_folder">Pasta: %1$s</string>
+    <string name="sync_folder_unnamed">a pasta que escolheu</string>
+    <string name="sync_now">Sincronizar agora</string>
+    <string name="sync_running">A sincronizar…</string>
+    <string name="sync_last">Última sincronização: %1$s</string>
+    <string name="sync_never">Ainda não sincronizado.</string>
+    <string name="sync_changes">Dos seus outros dispositivos: Novos: %1$d · Atualizados: %2$d · Eliminados: %3$d</string>
+    <string name="sync_stop">Parar de sincronizar</string>
+    <string name="sync_stop_q">Parar de sincronizar com esta pasta? Os ficheiros ficam na pasta, e os seus dados ficam neste dispositivo.</string>
+    <string name="sync_protect">Proteger os ficheiros de sincronização com uma frase secreta</string>
+    <string name="sync_protect_p">Use a mesma frase secreta em todos os dispositivos. Fica neste dispositivo e nunca é gravada na pasta. Sem ela, os ficheiros não podem ser lidos.</string>
+    <string name="sync_protected">Os ficheiros de sincronização estão protegidos com uma frase secreta.</string>
+    <string name="sync_change_pass">Alterar a frase secreta</string>
+    <string name="sync_remove_pass">Remover a frase secreta</string>
+    <string name="sync_save_pass">Guardar</string>
+    <string name="sync_err_access">A app já não consegue abrir a pasta de sincronização. Escolha-a novamente.</string>
+    <string name="sync_err_unreachable">Não foi possível aceder à pasta de sincronização agora. Os seus dados estão seguros neste dispositivo; a app tentará de novo.</string>
+    <string name="sync_err_need_pass">Alguns ficheiros da pasta estão protegidos com uma frase secreta. Introduza-a aqui para trazê-los.</string>
+    <string name="sync_err_wrong_pass">Um ficheiro de outro dispositivo está protegido com outra frase secreta. Use a mesma frase secreta em todos os dispositivos.</string>
+    <string name="sync_err_damaged">Um ficheiro da pasta não pôde ser lido e foi ignorado. Sincronizar de novo naquele dispositivo vai voltar a gravá-lo.</string>
+    <string name="pack_export_many">Guardar pacotes num ficheiro…</string>
+    <string name="pack_export_many_p">Escolha os pacotes para colocar num ficheiro .rhwpack. Em outro dispositivo, abra-o com “Importar um ficheiro de pacote”; não precisa de internet.</string>
+    <string name="pack_export_many_btn">Guardar</string>
+</resources>

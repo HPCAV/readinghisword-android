@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sync.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sync_h">Zwischen Ihren Geräten synchronisieren</string>
+    <string name="sync_p">Halten Sie Notizen, Markierungen, gelesene Lektionen und Pläne auf Ihren Telefonen und Tablets gleich – über einen Ordner Ihrer Wahl: in Google Drive, Dropbox, OneDrive, Nextcloud, einem Syncthing-Ordner oder auf einer Speicherkarte. Jedes Gerät legt dort seine eigene Datei ab. Nichts geht anderswohin.</string>
+    <string name="sync_choose">Sync-Ordner wählen</string>
+    <string name="sync_change">Ordner ändern</string>
+    <string name="sync_folder">Ordner: %1$s</string>
+    <string name="sync_folder_unnamed">der gewählte Ordner</string>
+    <string name="sync_now">Jetzt synchronisieren</string>
+    <string name="sync_running">Wird synchronisiert …</string>
+    <string name="sync_last">Zuletzt synchronisiert: %1$s</string>
+    <string name="sync_never">Noch nicht synchronisiert.</string>
+    <string name="sync_changes">Von Ihren anderen Geräten: Neu: %1$d · Aktualisiert: %2$d · Gelöscht: %3$d</string>
+    <string name="sync_stop">Synchronisierung beenden</string>
+    <string name="sync_stop_q">Synchronisierung mit diesem Ordner beenden? Die Dateien bleiben im Ordner, und Ihre Daten bleiben auf diesem Gerät.</string>
+    <string name="sync_protect">Sync-Dateien mit einer Passphrase schützen</string>
+    <string name="sync_protect_p">Verwenden Sie auf jedem Gerät dieselbe Passphrase. Sie bleibt auf diesem Gerät und wird nie in den Ordner geschrieben. Ohne sie lassen sich die Dateien nicht lesen.</string>
+    <string name="sync_protected">Die Sync-Dateien sind mit einer Passphrase geschützt.</string>
+    <string name="sync_change_pass">Passphrase ändern</string>
+    <string name="sync_remove_pass">Passphrase entfernen</string>
+    <string name="sync_save_pass">Speichern</string>
+    <string name="sync_err_access">Die App kann den Sync-Ordner nicht mehr öffnen. Wählen Sie ihn erneut.</string>
+    <string name="sync_err_unreachable">Der Sync-Ordner war gerade nicht erreichbar. Ihre Daten sind auf diesem Gerät sicher; die App versucht es erneut.</string>
+    <string name="sync_err_need_pass">Einige Dateien im Ordner sind mit einer Passphrase geschützt. Geben Sie sie hier ein, um sie zu übernehmen.</string>
+    <string name="sync_err_wrong_pass">Eine Datei von einem anderen Gerät ist mit einer anderen Passphrase geschützt. Verwenden Sie auf jedem Gerät dieselbe Passphrase.</string>
+    <string name="sync_err_damaged">Eine Datei im Ordner konnte nicht gelesen werden und wurde übersprungen. Erneutes Synchronisieren auf jenem Gerät schreibt sie neu.</string>
+    <string name="pack_export_many">Pakete in einer Datei speichern …</string>
+    <string name="pack_export_many_p">Wählen Sie die Pakete für eine .rhwpack-Datei. Öffnen Sie sie auf einem anderen Gerät mit „Paketdatei importieren“ – ohne Internet.</string>
+    <string name="pack_export_many_btn">Speichern</string>
+</resources>

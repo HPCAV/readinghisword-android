@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_words.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="words_study_needed">Entèlineyè pou %1$s (mo ebre oswa grèk anba chak vèsè, ak sans yo ak analiz yo) vini ak done etid li yo.</string>
+    <string name="words_download_study">Telechaje done etid pou %1$s (%2$s)</string>
+    <string name="words_download_study_nosize">Telechaje done etid pou %1$s</string>
+    <string name="words_words_needed">Diksyonè, konkòdans ak itilizasyon chak mo vini ak etid mo yo.</string>
+    <string name="words_download_words">Telechaje etid mo yo (%1$s)</string>
+    <string name="words_download_words_nosize">Telechaje etid mo yo</string>
+    <string name="words_audio_needed">Pwononsyasyon anrejistre chak mo se yon telechajman apa; jiskaske sa, vwa aparèy la li mo a.</string>
+    <string name="words_download_audio">Telechaje pwononsyasyon yo (%1$s)</string>
+    <string name="words_download_audio_nosize">Telechaje pwononsyasyon yo</string>
+    <string name="words_hide_interlinear">Fèmen entèlineyè a</string>
+    <string name="words_pick">Tape sou yon mo pou wè diksyonè, konkòdans ak itilizasyon li.</string>
+</resources>

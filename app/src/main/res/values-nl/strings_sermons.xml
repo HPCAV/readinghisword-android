@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sermons.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sermons_summary">Klassieke preken over elk boek van de Bijbel, en het leven van de predikers</string>
+    <string name="sermons_intro">Preken en brieven over de Bijbel, gehouden en geschreven door de eeuwen heen. Kies een boek en daarna een hoofdstuk.</string>
+    <string name="sermons_index_missing">De lijsten met preken per bijbelgedeelte staan nog niet op dit apparaat.</string>
+    <string name="sermons_index_download">De prekenlijsten downloaden</string>
+    <string name="sermons_pack_download">Preken van %1$s downloaden</string>
+    <string name="sermons_lang_download">Preken in %1$s downloaden</string>
+    <string name="sermons_bios_download">De biografieën van predikers en commentatoren downloaden</string>
+    <string name="sermons_with_size">%1$s (%2$s)</string>
+    <string name="sermons_queued">In de wachtrij. Het wordt gedownload zodra het netwerk het toelaat; zie Downloads en opslag.</string>
+    <string name="sermons_feed_offline">De lijst met downloads was niet bereikbaar. Maak verbinding met internet en probeer het opnieuw.</string>
+    <string name="sermons_not_here">Deze preek staat nog niet op dit apparaat.</string>
+    <string name="sermons_not_downloaded">Niet gedownload</string>
+    <string name="sermons_ccel_note">Deze preek leest u op de website van de Christian Classics Ethereal Library (CCEL); hij wordt niet in de app bewaard.</string>
+    <string name="sermons_open_ccel">Lezen op CCEL</string>
+    <string name="sermons_none">Nog geen preken over %1$s.</string>
+    <string name="sermons_none_lang">Nog geen preken over %1$s in uw taal. Zet ‘Preken in andere talen’ aan om de rest te zien.</string>
+    <string name="sermons_all_langs">Preken in andere talen</string>
+    <string name="sermons_all_langs_hint">Ook preken tonen die niet in uw taal zijn</string>
+    <string name="sermons_no">Nr. %1$s</string>
+    <string name="sermons_read_english">In het Engels lezen</string>
+    <string name="sermons_read_translation">De vertaling lezen</string>
+    <string name="sermons_also_in">Ook in</string>
+    <string name="sermons_preachers">Predikers</string>
+    <string name="sermons_preachers_summary">Wie ze waren, met hun portretten</string>
+    <string name="sermons_commentators_summary">De commentaren op het tabblad Bijbel en hun schrijvers</string>
+    <string name="sermons_packs">Preekdownloads</string>
+    <string name="sermons_packs_summary">De preken van elke prediker, en de vertaalde preken, om offline te lezen</string>
+    <string name="sermons_packs_intro">Eerst komen de prekenlijsten; download daarna de preken die u offline wilt lezen. Grote downloads wachten op wifi, tenzij u mobiele data toestaat bij Downloads en opslag.</string>
+    <string name="sermons_packs_none">De lijst met preekdownloads staat nog niet op dit apparaat. Maak verbinding met internet en open deze pagina opnieuw.</string>
+    <string name="sermons_installed">Op dit apparaat</string>
+    <string name="sermons_bio_missing">Er is nog geen biografie voor deze pagina.</string>
+    <plurals name="sermons_count">
+        <item quantity="one">%d preek</item>
+        <item quantity="other">%d preken</item>
+    </plurals>
+</resources>

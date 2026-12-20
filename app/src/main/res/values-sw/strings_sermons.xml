@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sermons.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sermons_summary">Mahubiri ya kale juu ya kila kitabu cha Biblia, na maisha ya wahubiri</string>
+    <string name="sermons_intro">Mahubiri na barua zilizohubiriwa na kuandikwa juu ya Biblia kwa karne nyingi. Chagua kitabu, kisha sura.</string>
+    <string name="sermons_index_missing">Orodha za mahubiri kwa kifungu bado hazipo kwenye kifaa hiki.</string>
+    <string name="sermons_index_download">Pakua orodha za mahubiri</string>
+    <string name="sermons_pack_download">Pakua mahubiri ya %1$s</string>
+    <string name="sermons_lang_download">Pakua mahubiri kwa %1$s</string>
+    <string name="sermons_bios_download">Pakua wasifu wa wahubiri na wafafanuzi</string>
+    <string name="sermons_with_size">%1$s (%2$s)</string>
+    <string name="sermons_queued">Kwenye foleni. Itapakuliwa mtandao utakaporuhusu; angalia Vipakuliwa na hifadhi.</string>
+    <string name="sermons_feed_offline">Orodha ya vipakuliwa haikufikiwa. Unganisha kwenye intaneti na ujaribu tena.</string>
+    <string name="sermons_not_here">Hubiri hili bado halipo kwenye kifaa hiki.</string>
+    <string name="sermons_not_downloaded">Halijapakuliwa</string>
+    <string name="sermons_ccel_note">Hubiri hili husomwa kwenye tovuti ya Christian Classics Ethereal Library (CCEL); halihifadhiwi kwenye programu.</string>
+    <string name="sermons_open_ccel">Soma kwenye CCEL</string>
+    <string name="sermons_none">Bado hakuna mahubiri juu ya %1$s.</string>
+    <string name="sermons_none_lang">Bado hakuna mahubiri juu ya %1$s kwa lugha yako. Washa “Mahubiri kwa lugha nyingine” ili uone mengine.</string>
+    <string name="sermons_all_langs">Mahubiri kwa lugha nyingine</string>
+    <string name="sermons_all_langs_hint">Orodhesha pia mahubiri yasiyo kwa lugha yako</string>
+    <string name="sermons_no">Na. %1$s</string>
+    <string name="sermons_read_english">Soma kwa Kiingereza</string>
+    <string name="sermons_read_translation">Soma tafsiri</string>
+    <string name="sermons_also_in">Pia kwa</string>
+    <string name="sermons_preachers">Wahubiri</string>
+    <string name="sermons_preachers_summary">Walikuwa akina nani, pamoja na picha zao</string>
+    <string name="sermons_commentators_summary">Maelezo katika kichupo cha Biblia na waandishi wake</string>
+    <string name="sermons_packs">Vipakuliwa vya mahubiri</string>
+    <string name="sermons_packs_summary">Mahubiri ya kila mhubiri, na mahubiri yaliyotafsiriwa, ya kusoma bila mtandao</string>
+    <string name="sermons_packs_intro">Orodha za mahubiri huja kwanza; kisha pakua mahubiri unayotaka kusoma bila mtandao. Vipakuliwa vikubwa vinasubiri Wi‑Fi isipokuwa uruhusu data ya simu katika Vipakuliwa na hifadhi.</string>
+    <string name="sermons_packs_none">Orodha ya vipakuliwa vya mahubiri bado haipo kwenye kifaa hiki. Unganisha kwenye intaneti na ufungue ukurasa huu tena.</string>
+    <string name="sermons_installed">Kwenye kifaa hiki</string>
+    <string name="sermons_bio_missing">Bado hakuna wasifu wa ukurasa huu.</string>
+    <plurals name="sermons_count">
+        <item quantity="one">Hubiri %d</item>
+        <item quantity="other">Mahubiri %d</item>
+    </plurals>
+</resources>

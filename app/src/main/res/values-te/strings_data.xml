@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_data.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="data_title">మీ డేటా</string>
+    <string name="data_summary">ఎగుమతి, దిగుమతి, ఇటీవల తొలగించినవి</string>
+    <string name="data_open">మీ డేటా…</string>
+    <string name="data_export_h">ఎగుమతి</string>
+    <string name="data_export_p">ఈ యాప్‌లో మీరు చేసినవన్నీ (బుక్‌మార్క్‌లు, హైలైట్‌లు, గమనికలు, మీరు చదివినవి, మీ పఠన ప్రణాళిక) మీరు ఎంచుకున్న చోట ఒక ఫైల్‌గా సేవ్ చేయండి: మీ ఫోన్, SD కార్డ్ లేదా Google Drive వంటి క్లౌడ్ ఫోల్డర్. వెబ్‌సైట్ కూడా ఈ ఫైల్‌ను దిగుమతి చేయగలదు.</string>
+    <string name="data_export_md">నా గమనికలను Markdown ఫైల్‌గా కూడా సేవ్ చేయి, చదవడానికి లేదా ముద్రించడానికి</string>
+    <string name="data_export_protect">పాస్‌ఫ్రేజ్‌తో రక్షించు</string>
+    <string name="data_passphrase">పాస్‌ఫ్రేజ్</string>
+    <string name="data_passphrase_again">పాస్‌ఫ్రేజ్ మళ్లీ</string>
+    <string name="data_passphrase_warn">మరచిపోయిన పాస్‌ఫ్రేజ్‌ను తిరిగి పొందే మార్గం లేదు. అది లేకుండా ఎవరూ (మీరు కూడా) ఫైల్‌ను తెరవలేరు.</string>
+    <string name="data_passphrase_mismatch">రెండు పాస్‌ఫ్రేజ్‌లు ఒకేలా లేవు.</string>
+    <string name="data_passphrase_short">కనీసం 8 అక్షరాలు వాడండి.</string>
+    <string name="data_export_btn">ఎగుమతి…</string>
+    <string name="data_exporting">ఎగుమతి చేస్తోంది…</string>
+    <string name="data_export_md_next">ఇప్పుడు Markdown ఫైల్‌ను ఎక్కడ సేవ్ చేయాలో ఎంచుకోండి.</string>
+    <string name="data_import_h">దిగుమతి</string>
+    <string name="data_import_p">వెబ్‌సైట్ నుండి లేదా మరో ఫోన్ నుండి ఎగుమతిని తీసుకురండి. మీ కొత్త మార్పులు అలాగే ఉంటాయి; ఏదీ పోదు, దిగుమతిని రద్దు చేయవచ్చు.</string>
+    <string name="data_import_btn">దిగుమతి…</string>
+    <string name="data_importing">దిగుమతి చేస్తోంది…</string>
+    <string name="data_import_protected">ఈ ఫైల్ రక్షించబడింది. దాని పాస్‌ఫ్రేజ్‌ను నమోదు చేయండి.</string>
+    <string name="data_wrong_passphrase">ఆ పాస్‌ఫ్రేజ్‌తో ఈ ఫైల్ తెరుచుకోదు.</string>
+    <string name="data_open_btn">తెరువు</string>
+    <string name="data_import_summary">కొత్తవి: %1$d · నవీకరించినవి: %2$d · తొలగించినవి: %3$d · వైరుధ్యాలు: %4$d</string>
+    <string name="data_import_conflicts_note">రెండు ప్రతులూ ఒకే అంశాన్ని మార్చిన చోట, కొత్త మార్పును ఉంచాము.</string>
+    <string name="data_import_nothing">ఆ ఫైల్‌లో కొత్తది ఏదీ లేదు.</string>
+    <string name="data_undo">రద్దు చేయి</string>
+    <string name="data_undone">దిగుమతి రద్దు చేయబడింది.</string>
+    <string name="data_deleted_h">ఇటీవల తొలగించినవి</string>
+    <string name="data_deleted_p">తొలగించిన బుక్‌మార్క్‌లు, హైలైట్‌లు, గమనికలు 30 రోజులు ఇక్కడ ఉంటాయి.</string>
+    <string name="data_deleted_empty">గత 30 రోజుల్లో ఏదీ తొలగించబడలేదు.</string>
+    <string name="data_deleted_on">%1$sన తొలగించబడింది</string>
+    <string name="data_restore">పునరుద్ధరించు</string>
+    <string name="data_restored">పునరుద్ధరించబడింది.</string>
+    <string name="data_delete_forever">శాశ్వతంగా తొలగించు</string>
+    <string name="data_delete_forever_q">దీన్ని శాశ్వతంగా తొలగించాలా? పునరుద్ధరించలేరు.</string>
+    <string name="data_empty_deleted">ఇటీవల తొలగించినవి ఖాళీ చేయి</string>
+    <string name="data_empty_deleted_q">వీటన్నిటినీ శాశ్వతంగా తొలగించాలా? పునరుద్ధరించలేరు.</string>
+    <string name="data_deleted_count">ఇటీవల తొలగించినవి (%1$d)</string>
+</resources>

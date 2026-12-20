@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sermons.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sermons_summary">關於聖經每一卷書的經典講道，以及講道者的生平</string>
+    <string name="sermons_intro">歷代以來關於聖經的講道和書信。先選擇一卷書，再選擇一章。</string>
+    <string name="sermons_index_missing">按經文排列的講道列表還不在這部裝置上。</string>
+    <string name="sermons_index_download">下載講道列表</string>
+    <string name="sermons_pack_download">下載 %1$s 的講道</string>
+    <string name="sermons_lang_download">下載%1$s講道</string>
+    <string name="sermons_bios_download">下載講道者和註釋作者的傳記</string>
+    <string name="sermons_with_size">%1$s（%2$s）</string>
+    <string name="sermons_queued">已排隊。網路允許時會下載；請檢視「下載與儲存空間」。</string>
+    <string name="sermons_feed_offline">無法獲取下載列表。請連線網際網路後重試。</string>
+    <string name="sermons_not_here">這篇講道還不在這部裝置上。</string>
+    <string name="sermons_not_downloaded">未下載</string>
+    <string name="sermons_ccel_note">這篇講道在 Christian Classics Ethereal Library（CCEL）網站上閱讀；它不儲存在 App 中。</string>
+    <string name="sermons_open_ccel">在 CCEL 閱讀</string>
+    <string name="sermons_none">還沒有關於%1$s的講道。</string>
+    <string name="sermons_none_lang">還沒有以您的語言寫成的關於%1$s的講道。開啟「其他語言的講道」即可檢視其餘講道。</string>
+    <string name="sermons_all_langs">其他語言的講道</string>
+    <string name="sermons_all_langs_hint">同時列出不是您所用語言的講道</string>
+    <string name="sermons_no">第 %1$s 篇</string>
+    <string name="sermons_read_english">閱讀英文</string>
+    <string name="sermons_read_translation">閱讀譯文</string>
+    <string name="sermons_also_in">其他語言版本</string>
+    <string name="sermons_preachers">講道者</string>
+    <string name="sermons_preachers_summary">他們的生平和肖像</string>
+    <string name="sermons_commentators_summary">「聖經」標籤頁中的註釋及其作者</string>
+    <string name="sermons_packs">講道下載</string>
+    <string name="sermons_packs_summary">每位講道者的講道，以及已翻譯的講道，可離線閱讀</string>
+    <string name="sermons_packs_intro">先下載講道列表；然後下載您想離線閱讀的講道。大型下載會等待 Wi‑Fi，除非您在「下載與儲存空間」中允許使用行動數據。</string>
+    <string name="sermons_packs_none">講道下載列表還不在這部裝置上。請連線網際網路後再次開啟此頁面。</string>
+    <string name="sermons_installed">在這部裝置上</string>
+    <string name="sermons_bio_missing">此頁面還沒有傳記。</string>
+    <plurals name="sermons_count">
+        <item quantity="other">%d 篇講道</item>
+    </plurals>
+</resources>

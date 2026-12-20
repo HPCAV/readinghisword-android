@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sermons.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sermons_summary">Các bài giảng kinh điển về mọi sách trong Kinh Thánh, và cuộc đời các nhà giảng đạo</string>
+    <string name="sermons_intro">Các bài giảng và thư tín về Kinh Thánh qua nhiều thế kỷ. Chọn một sách, rồi một chương.</string>
+    <string name="sermons_index_missing">Danh sách bài giảng theo phân đoạn chưa có trên thiết bị này.</string>
+    <string name="sermons_index_download">Tải danh sách bài giảng</string>
+    <string name="sermons_pack_download">Tải bài giảng của %1$s</string>
+    <string name="sermons_lang_download">Tải bài giảng bằng %1$s</string>
+    <string name="sermons_bios_download">Tải tiểu sử các nhà giảng đạo và nhà giải nghĩa</string>
+    <string name="sermons_with_size">%1$s (%2$s)</string>
+    <string name="sermons_queued">Đang chờ. Sẽ tải khi mạng cho phép; xem Tải về và bộ nhớ.</string>
+    <string name="sermons_feed_offline">Không truy cập được danh sách tải về. Hãy kết nối internet và thử lại.</string>
+    <string name="sermons_not_here">Bài giảng này chưa có trên thiết bị này.</string>
+    <string name="sermons_not_downloaded">Chưa tải</string>
+    <string name="sermons_ccel_note">Bài giảng này được đọc trên trang web Christian Classics Ethereal Library (CCEL); nó không được lưu trong ứng dụng.</string>
+    <string name="sermons_open_ccel">Đọc trên CCEL</string>
+    <string name="sermons_none">Chưa có bài giảng nào về %1$s.</string>
+    <string name="sermons_none_lang">Chưa có bài giảng nào về %1$s bằng ngôn ngữ của bạn. Bật “Bài giảng bằng ngôn ngữ khác” để xem các bài còn lại.</string>
+    <string name="sermons_all_langs">Bài giảng bằng ngôn ngữ khác</string>
+    <string name="sermons_all_langs_hint">Liệt kê cả những bài giảng không có bằng ngôn ngữ của bạn</string>
+    <string name="sermons_no">Số %1$s</string>
+    <string name="sermons_read_english">Đọc bằng tiếng Anh</string>
+    <string name="sermons_read_translation">Đọc bản dịch</string>
+    <string name="sermons_also_in">Cũng có bằng</string>
+    <string name="sermons_preachers">Các nhà giảng đạo</string>
+    <string name="sermons_preachers_summary">Họ là ai, kèm chân dung</string>
+    <string name="sermons_commentators_summary">Các sách giải nghĩa trong thẻ Kinh Thánh và tác giả của chúng</string>
+    <string name="sermons_packs">Tải bài giảng</string>
+    <string name="sermons_packs_summary">Bài giảng của từng nhà giảng đạo, và các bài giảng đã dịch, để đọc ngoại tuyến</string>
+    <string name="sermons_packs_intro">Danh sách bài giảng được tải trước; sau đó hãy tải các bài giảng bạn muốn đọc ngoại tuyến. Các gói tải lớn chờ Wi‑Fi, trừ khi bạn cho phép dữ liệu di động trong Tải về và bộ nhớ.</string>
+    <string name="sermons_packs_none">Danh sách các gói bài giảng chưa có trên thiết bị này. Hãy kết nối internet và mở lại trang này.</string>
+    <string name="sermons_installed">Trên thiết bị này</string>
+    <string name="sermons_bio_missing">Chưa có tiểu sử cho trang này.</string>
+    <plurals name="sermons_count">
+        <item quantity="other">%d bài giảng</item>
+    </plurals>
+</resources>

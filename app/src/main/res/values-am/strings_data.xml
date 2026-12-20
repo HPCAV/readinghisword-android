@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_data.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="data_title">የእርስዎ መረጃ</string>
+    <string name="data_summary">ወደ ውጭ መላክ፣ ማስገባት፣ በቅርቡ የተሰረዙ</string>
+    <string name="data_open">የእርስዎ መረጃ…</string>
+    <string name="data_export_h">ወደ ውጭ መላክ</string>
+    <string name="data_export_p">በዚህ መተግበሪያ ውስጥ የሠሩትን ሁሉ (ዕልባቶች፣ ማድመቂያዎች፣ ማስታወሻዎች፣ ያነበቡትና የንባብ ዕቅድዎ) በመረጡት ቦታ ባለ ፋይል ያስቀምጡ፦ ስልክዎ፣ SD ካርድ ወይም እንደ Google Drive ያለ የደመና አቃፊ። ድረ ገጹም ይህን ፋይል ማስገባት ይችላል።</string>
+    <string name="data_export_md">ማስታወሻዎቼን ለማንበብ ወይም ለማተም እንደ Markdown ፋይልም አስቀምጥ</string>
+    <string name="data_export_protect">በይለፍ ሐረግ ይጠብቁ</string>
+    <string name="data_passphrase">የይለፍ ሐረግ</string>
+    <string name="data_passphrase_again">የይለፍ ሐረግ እንደገና</string>
+    <string name="data_passphrase_warn">የተረሳ የይለፍ ሐረግን መልሶ ማግኘት አይቻልም። ያለ እሱ ማንም (እርስዎም ቢሆኑ) ፋይሉን መክፈት አይችልም።</string>
+    <string name="data_passphrase_mismatch">ሁለቱ የይለፍ ሐረጎች አንድ አይደሉም።</string>
+    <string name="data_passphrase_short">ቢያንስ 8 ቁምፊዎች ይጠቀሙ።</string>
+    <string name="data_export_btn">ወደ ውጭ ይላኩ…</string>
+    <string name="data_exporting">ወደ ውጭ በመላክ ላይ…</string>
+    <string name="data_export_md_next">አሁን የMarkdown ፋይሉን የት እንደሚያስቀምጡ ይምረጡ።</string>
+    <string name="data_import_h">ማስገባት</string>
+    <string name="data_import_p">ከድረ ገጹ ወይም ከሌላ ስልክ የተላከ ፋይል ያስገቡ። አዲሶቹ ለውጦችዎ ይቆያሉ፤ ምንም አይጠፋም፣ ማስገባቱንም መቀልበስ ይችላሉ።</string>
+    <string name="data_import_btn">ያስገቡ…</string>
+    <string name="data_importing">በማስገባት ላይ…</string>
+    <string name="data_import_protected">ይህ ፋይል የተጠበቀ ነው። የይለፍ ሐረጉን ያስገቡ።</string>
+    <string name="data_wrong_passphrase">ያ የይለፍ ሐረግ ይህን ፋይል አይከፍትም።</string>
+    <string name="data_open_btn">ክፈት</string>
+    <string name="data_import_summary">አዲስ፦ %1$d · የዘመኑ፦ %2$d · የተሰረዙ፦ %3$d · ግጭቶች፦ %4$d</string>
+    <string name="data_import_conflicts_note">ሁለቱም ቅጂዎች አንድን ንጥል በቀየሩበት ቦታ አዲሱ ለውጥ ተይዟል።</string>
+    <string name="data_import_nothing">በዚያ ፋይል ውስጥ አዲስ ነገር የለም።</string>
+    <string name="data_undo">ቀልብስ</string>
+    <string name="data_undone">ማስገባቱ ተቀልብሷል።</string>
+    <string name="data_deleted_h">በቅርቡ የተሰረዙ</string>
+    <string name="data_deleted_p">የተሰረዙ ዕልባቶች፣ ማድመቂያዎችና ማስታወሻዎች እዚህ ለ30 ቀናት ይቆያሉ።</string>
+    <string name="data_deleted_empty">ባለፉት 30 ቀናት ምንም አልተሰረዘም።</string>
+    <string name="data_deleted_on">%1$s ተሰርዟል</string>
+    <string name="data_restore">መልስ</string>
+    <string name="data_restored">ተመልሷል።</string>
+    <string name="data_delete_forever">ለዘለቄታው ሰርዝ</string>
+    <string name="data_delete_forever_q">ይህ ለዘለቄታው ይሰረዝ? መልሶ ማምጣት አይቻልም።</string>
+    <string name="data_empty_deleted">በቅርቡ የተሰረዙትን አጽዳ</string>
+    <string name="data_empty_deleted_q">እነዚህ ሁሉ ለዘለቄታው ይሰረዙ? መልሶ ማምጣት አይቻልም።</string>
+    <string name="data_deleted_count">በቅርቡ የተሰረዙ (%1$d)</string>
+</resources>

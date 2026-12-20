@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sync.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sync_h">I-sync sa pagitan ng inyong mga device</string>
+    <string name="sync_p">Panatilihing magkapareho ang inyong mga tala, highlight, nabasang aralin at plano sa inyong mga telepono at tablet sa pamamagitan ng folder na pipiliin ninyo: sa Google Drive, Dropbox, OneDrive, Nextcloud, Syncthing folder o memory card. May sariling file doon ang bawat device. Walang napupunta saanman.</string>
+    <string name="sync_choose">Pumili ng sync folder</string>
+    <string name="sync_change">Palitan ang folder</string>
+    <string name="sync_folder">Folder: %1$s</string>
+    <string name="sync_folder_unnamed">ang folder na pinili ninyo</string>
+    <string name="sync_now">I-sync ngayon</string>
+    <string name="sync_running">Nagsi-sync…</string>
+    <string name="sync_last">Huling na-sync %1$s</string>
+    <string name="sync_never">Hindi pa na-sync.</string>
+    <string name="sync_changes">Mula sa iba ninyong device: Bago: %1$d · Na-update: %2$d · Binura: %3$d</string>
+    <string name="sync_stop">Itigil ang pag-sync</string>
+    <string name="sync_stop_q">Itigil ang pag-sync sa folder na ito? Mananatili ang mga file sa folder, at mananatili ang inyong data sa device na ito.</string>
+    <string name="sync_protect">Protektahan ang mga sync file gamit ang passphrase</string>
+    <string name="sync_protect_p">Gamitin ang parehong passphrase sa bawat device. Nananatili ito sa device na ito at hindi kailanman isinusulat sa folder. Kung wala ito, hindi mababasa ang mga file.</string>
+    <string name="sync_protected">Protektado ng passphrase ang mga sync file.</string>
+    <string name="sync_change_pass">Palitan ang passphrase</string>
+    <string name="sync_remove_pass">Alisin ang passphrase</string>
+    <string name="sync_save_pass">I-save</string>
+    <string name="sync_err_access">Hindi na mabuksan ng app ang sync folder. Piliin itong muli.</string>
+    <string name="sync_err_unreachable">Hindi maabot ang sync folder sa ngayon. Ligtas ang inyong data sa device na ito; susubukan ulit ng app.</string>
+    <string name="sync_err_need_pass">May ilang file sa folder na protektado ng passphrase. Ilagay ito rito para maipasok ang mga iyon.</string>
+    <string name="sync_err_wrong_pass">Ang isang file mula sa ibang device ay protektado ng ibang passphrase. Gamitin ang parehong passphrase sa bawat device.</string>
+    <string name="sync_err_damaged">Hindi mabasa ang isang file sa folder kaya nilaktawan ito. Isusulat itong muli kapag nag-sync ulit sa device na iyon.</string>
+    <string name="pack_export_many">I-save ang mga pack sa iisang file…</string>
+    <string name="pack_export_many_p">Piliin ang mga pack na ilalagay sa iisang .rhwpack file. Sa ibang device, buksan ito gamit ang “Mag-import ng pack file” — hindi kailangan ng internet.</string>
+    <string name="pack_export_many_btn">I-save</string>
+</resources>

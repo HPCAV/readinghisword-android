@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sync.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sync_h">अपने डिवाइसों के बीच सिंक करें</string>
+    <string name="sync_p">अपनी चुनी हुई फ़ोल्डर के ज़रिए अपने फ़ोन और टैबलेट पर नोट्स, हाइलाइट, पढ़े गए पाठ और योजनाएँ एक जैसी रखें: Google Drive, Dropbox, OneDrive, Nextcloud, Syncthing फ़ोल्डर या मेमोरी कार्ड में। हर डिवाइस वहाँ अपनी अलग फ़ाइल रखता है। और कहीं कुछ नहीं जाता।</string>
+    <string name="sync_choose">सिंक फ़ोल्डर चुनें</string>
+    <string name="sync_change">फ़ोल्डर बदलें</string>
+    <string name="sync_folder">फ़ोल्डर: %1$s</string>
+    <string name="sync_folder_unnamed">आपका चुना हुआ फ़ोल्डर</string>
+    <string name="sync_now">अभी सिंक करें</string>
+    <string name="sync_running">सिंक हो रहा है…</string>
+    <string name="sync_last">आख़िरी सिंक %1$s</string>
+    <string name="sync_never">अभी तक सिंक नहीं हुआ।</string>
+    <string name="sync_changes">आपके दूसरे डिवाइसों से: नए: %1$d · अपडेट: %2$d · हटाए गए: %3$d</string>
+    <string name="sync_stop">सिंक बंद करें</string>
+    <string name="sync_stop_q">इस फ़ोल्डर के साथ सिंक बंद करें? फ़ाइलें फ़ोल्डर में रहेंगी, और आपका डेटा इस डिवाइस पर रहेगा।</string>
+    <string name="sync_protect">सिंक फ़ाइलों को पासफ़्रेज़ से सुरक्षित करें</string>
+    <string name="sync_protect_p">हर डिवाइस पर एक ही पासफ़्रेज़ इस्तेमाल करें। यह इसी डिवाइस पर रहता है और फ़ोल्डर में कभी नहीं लिखा जाता। इसके बिना फ़ाइलें पढ़ी नहीं जा सकतीं।</string>
+    <string name="sync_protected">सिंक फ़ाइलें पासफ़्रेज़ से सुरक्षित हैं।</string>
+    <string name="sync_change_pass">पासफ़्रेज़ बदलें</string>
+    <string name="sync_remove_pass">पासफ़्रेज़ हटाएँ</string>
+    <string name="sync_save_pass">सहेजें</string>
+    <string name="sync_err_access">ऐप अब सिंक फ़ोल्डर नहीं खोल पा रहा। उसे फिर से चुनें।</string>
+    <string name="sync_err_unreachable">अभी सिंक फ़ोल्डर तक नहीं पहुँचा जा सका। आपका डेटा इस डिवाइस पर सुरक्षित है; ऐप फिर कोशिश करेगा।</string>
+    <string name="sync_err_need_pass">फ़ोल्डर की कुछ फ़ाइलें पासफ़्रेज़ से सुरक्षित हैं। उन्हें लाने के लिए यहाँ पासफ़्रेज़ डालें।</string>
+    <string name="sync_err_wrong_pass">किसी दूसरे डिवाइस की एक फ़ाइल अलग पासफ़्रेज़ से सुरक्षित है। हर डिवाइस पर एक ही पासफ़्रेज़ इस्तेमाल करें।</string>
+    <string name="sync_err_damaged">फ़ोल्डर की एक फ़ाइल पढ़ी नहीं जा सकी और छोड़ दी गई। उस डिवाइस पर फिर से सिंक करने पर वह दोबारा लिखी जाएगी।</string>
+    <string name="pack_export_many">कई पैक एक फ़ाइल में सहेजें…</string>
+    <string name="pack_export_many_p">एक .rhwpack फ़ाइल में डालने के लिए पैक चुनें। दूसरे डिवाइस पर इसे “पैक फ़ाइल इम्पोर्ट करें” से खोलें — इंटरनेट की ज़रूरत नहीं।</string>
+    <string name="pack_export_many_btn">सहेजें</string>
+</resources>

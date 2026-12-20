@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_passage.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="passage_study_x">Étudier %1$s</string>
+    <string name="passage_tab_dick">Dick Clark</string>
+    <string name="passage_tab_dict">Dictionnaire</string>
+    <string name="passage_tab_topics">Thèmes</string>
+    <string name="passage_tab_images">Images</string>
+    <string name="passage_chapter">Chapitre</string>
+    <string name="passage_this_verse">Ce verset</string>
+    <string name="passage_pick_verse">Choisissez un verset ci-dessus.</string>
+    <string name="passage_download_study">Télécharger le pack d’étude de %1$s (%2$s)</string>
+    <string name="passage_download_study_nosize">Télécharger le pack d’étude de %1$s</string>
+    <string name="passage_download_dict">Télécharger les dictionnaires bibliques (%1$s)</string>
+    <string name="passage_download_dict_nosize">Télécharger les dictionnaires bibliques</string>
+    <string name="passage_download_topics">Télécharger les thèmes de Nave et l’harmonie (%1$s)</string>
+    <string name="passage_download_topics_nosize">Télécharger les thèmes de Nave et l’harmonie</string>
+    <string name="passage_download_images">Télécharger les images de %1$s (%2$s)</string>
+    <string name="passage_download_images_nosize">Télécharger les images de %1$s</string>
+    <string name="passage_needs_study">Les commentaires et les renvois de %1$s sont dans son pack d’étude, qui n’est pas encore sur cet appareil.</string>
+    <string name="passage_needs_dict">Les dictionnaires d’Easton, de Smith et l’ISBE viennent en un seul téléchargement, qui n’est pas encore sur cet appareil.</string>
+    <string name="passage_needs_topics">Les thèmes de Nave et l’Harmonie des Évangiles viennent en un seul téléchargement, qui n’est pas encore sur cet appareil.</string>
+    <string name="passage_needs_images">Les images d’enseignement de %1$s ne sont pas encore sur cet appareil.</string>
+    <string name="passage_queued">En file d’attente. Les gros téléchargements attendent le Wi‑Fi, sauf si les données mobiles sont autorisées dans Téléchargements.</string>
+    <string name="passage_downloading">Téléchargement… %1$d %%</string>
+    <string name="passage_download_failed">Le téléchargement n’a pas abouti. Réessayez.</string>
+    <string name="passage_no_dict_words">Aucun article de dictionnaire pour les mots de ce verset.</string>
+    <string name="passage_no_topics">Aucun thème pour ce verset.</string>
+    <string name="passage_no_images">Aucune image pour ces versets.</string>
+    <string name="passage_all_words">Tous les mots</string>
+    <string name="passage_all_topics">Tous les thèmes</string>
+    <string name="passage_open_lesson">Ouvrir la leçon</string>
+    <string name="passage_public_domain">Domaine public</string>
+    <string name="passage_nave_license">Nave’s Topical Bible (1896) · Domaine public</string>
+    <string name="passage_harmony_section">§%1$s %2$s</string>
+</resources>

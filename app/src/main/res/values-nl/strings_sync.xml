@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sync.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sync_h">Synchroniseren tussen uw apparaten</string>
+    <string name="sync_p">Houd uw aantekeningen, markeringen, gelezen lessen en leesroosters gelijk op uw telefoons en tablets via een map die u kiest: in Google Drive, Dropbox, OneDrive, Nextcloud, een Syncthing-map of een geheugenkaart. Elk apparaat bewaart daar zijn eigen bestand. Niets gaat ergens anders heen.</string>
+    <string name="sync_choose">Kies een synchronisatiemap</string>
+    <string name="sync_change">Andere map</string>
+    <string name="sync_folder">Map: %1$s</string>
+    <string name="sync_folder_unnamed">de map die u koos</string>
+    <string name="sync_now">Nu synchroniseren</string>
+    <string name="sync_running">Synchroniseren…</string>
+    <string name="sync_last">Laatst gesynchroniseerd: %1$s</string>
+    <string name="sync_never">Nog niet gesynchroniseerd.</string>
+    <string name="sync_changes">Van uw andere apparaten: Nieuw: %1$d · Bijgewerkt: %2$d · Verwijderd: %3$d</string>
+    <string name="sync_stop">Stoppen met synchroniseren</string>
+    <string name="sync_stop_q">Stoppen met synchroniseren met deze map? De bestanden blijven in de map en uw gegevens blijven op dit apparaat.</string>
+    <string name="sync_protect">De synchronisatiebestanden beveiligen met een wachtwoordzin</string>
+    <string name="sync_protect_p">Gebruik op elk apparaat dezelfde wachtwoordzin. Die blijft op dit apparaat en wordt nooit in de map geschreven. Zonder die zin kunnen de bestanden niet worden gelezen.</string>
+    <string name="sync_protected">De synchronisatiebestanden zijn beveiligd met een wachtwoordzin.</string>
+    <string name="sync_change_pass">Wachtwoordzin wijzigen</string>
+    <string name="sync_remove_pass">Wachtwoordzin verwijderen</string>
+    <string name="sync_save_pass">Opslaan</string>
+    <string name="sync_err_access">De app kan de synchronisatiemap niet meer openen. Kies hem opnieuw.</string>
+    <string name="sync_err_unreachable">De synchronisatiemap was zojuist niet bereikbaar. Uw gegevens zijn veilig op dit apparaat; de app probeert het opnieuw.</string>
+    <string name="sync_err_need_pass">Sommige bestanden in de map zijn beveiligd met een wachtwoordzin. Voer die hier in om ze binnen te halen.</string>
+    <string name="sync_err_wrong_pass">Een bestand van een ander apparaat is beveiligd met een andere wachtwoordzin. Gebruik op elk apparaat dezelfde wachtwoordzin.</string>
+    <string name="sync_err_damaged">Een bestand in de map kon niet worden gelezen en is overgeslagen. Opnieuw synchroniseren op dat apparaat schrijft het opnieuw.</string>
+    <string name="pack_export_many">Pakketten in één bestand bewaren…</string>
+    <string name="pack_export_many_p">Kies de pakketten voor één .rhwpack-bestand. Open het op een ander apparaat met ‘Pakketbestand importeren’; geen internet nodig.</string>
+    <string name="pack_export_many_btn">Opslaan</string>
+</resources>

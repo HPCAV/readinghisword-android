@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Passage study tools (Phase 6): English; other languages fall back to these until translated. -->
+<!-- Passage study tools (Phase 6). Translations in values-*/strings_passage.xml (docs/i18n-review.md). -->
 <resources>
     <string name="passage_study_x">Study %1$s</string>
     <string name="passage_tab_dick">Dick Clark</string>

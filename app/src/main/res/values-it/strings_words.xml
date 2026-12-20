@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_words.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="words_study_needed">L’interlineare di %1$s (le parole ebraiche o greche sotto ogni versetto, con significato e analisi) arriva con i suoi dati di studio.</string>
+    <string name="words_download_study">Scarica i dati di studio di %1$s (%2$s)</string>
+    <string name="words_download_study_nosize">Scarica i dati di studio di %1$s</string>
+    <string name="words_words_needed">I lessici, la concordanza e l’uso di ogni parola arrivano con gli studi delle parole.</string>
+    <string name="words_download_words">Scarica gli studi delle parole (%1$s)</string>
+    <string name="words_download_words_nosize">Scarica gli studi delle parole</string>
+    <string name="words_audio_needed">Le pronunce registrate di ogni parola sono un download a parte; nel frattempo la parola viene letta dalla voce del dispositivo.</string>
+    <string name="words_download_audio">Scarica le pronunce (%1$s)</string>
+    <string name="words_download_audio_nosize">Scarica le pronunce</string>
+    <string name="words_hide_interlinear">Disattiva l’interlineare</string>
+    <string name="words_pick">Tocca una parola per lessici, concordanza e uso.</string>
+</resources>

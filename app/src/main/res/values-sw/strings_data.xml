@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_data.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="data_title">Data yako</string>
+    <string name="data_summary">Hamisha nje, leta, zilizofutwa hivi karibuni</string>
+    <string name="data_open">Data yako…</string>
+    <string name="data_export_h">Hamisha nje</string>
+    <string name="data_export_p">Hifadhi kila ulichotengeneza katika programu hii (alamisho, alama za rangi, madokezo, ulichosoma na mpango wako wa kusoma) kwenye faili mahali unapochagua: simu yako, kadi ya SD au folda ya wingu kama Google Drive. Tovuti nayo inaweza kuleta faili hii.</string>
+    <string name="data_export_md">Pia hifadhi madokezo yangu kama faili ya Markdown, ili kusoma au kuchapisha</string>
+    <string name="data_export_protect">Linda kwa kaulisiri</string>
+    <string name="data_passphrase">Kaulisiri</string>
+    <string name="data_passphrase_again">Kaulisiri tena</string>
+    <string name="data_passphrase_warn">Hakuna njia ya kurejesha kaulisiri iliyosahaulika. Bila hiyo, hakuna mtu (hata wewe) anayeweza kufungua faili.</string>
+    <string name="data_passphrase_mismatch">Kaulisiri hizo mbili hazifanani.</string>
+    <string name="data_passphrase_short">Tumia angalau herufi 8.</string>
+    <string name="data_export_btn">Hamisha nje…</string>
+    <string name="data_exporting">Inahamisha nje…</string>
+    <string name="data_export_md_next">Sasa chagua mahali pa kuhifadhi faili ya Markdown.</string>
+    <string name="data_import_h">Leta</string>
+    <string name="data_import_p">Leta faili iliyohamishwa kutoka tovuti au kutoka simu nyingine. Mabadiliko yako mapya zaidi yanabaki; hakuna kinachopotea, na unaweza kutendua uletaji.</string>
+    <string name="data_import_btn">Leta…</string>
+    <string name="data_importing">Inaleta…</string>
+    <string name="data_import_protected">Faili hii imelindwa. Weka kaulisiri yake.</string>
+    <string name="data_wrong_passphrase">Kaulisiri hiyo haifungui faili hii.</string>
+    <string name="data_open_btn">Fungua</string>
+    <string name="data_import_summary">Mpya: %1$d · Zilizosasishwa: %2$d · Zilizofutwa: %3$d · Migongano: %4$d</string>
+    <string name="data_import_conflicts_note">Pale nakala zote mbili zilipobadilisha kitu kimoja, badiliko jipya zaidi limehifadhiwa.</string>
+    <string name="data_import_nothing">Hakuna jipya katika faili hiyo.</string>
+    <string name="data_undo">Tendua</string>
+    <string name="data_undone">Uletaji umetenduliwa.</string>
+    <string name="data_deleted_h">Zilizofutwa hivi karibuni</string>
+    <string name="data_deleted_p">Alamisho, alama za rangi na madokezo yaliyofutwa yanabaki hapa kwa siku 30.</string>
+    <string name="data_deleted_empty">Hakuna kilichofutwa katika siku 30 zilizopita.</string>
+    <string name="data_deleted_on">Ilifutwa %1$s</string>
+    <string name="data_restore">Rejesha</string>
+    <string name="data_restored">Imerejeshwa.</string>
+    <string name="data_delete_forever">Futa kabisa</string>
+    <string name="data_delete_forever_q">Kufuta hiki kabisa? Hakiwezi kurejeshwa.</string>
+    <string name="data_empty_deleted">Safisha Zilizofutwa hivi karibuni</string>
+    <string name="data_empty_deleted_q">Kufuta hivi vyote kabisa? Haviwezi kurejeshwa.</string>
+    <string name="data_deleted_count">Zilizofutwa hivi karibuni (%1$d)</string>
+</resources>

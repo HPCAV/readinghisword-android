@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sermons.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sermons_summary">வேதாகமத்தின் ஒவ்வொரு புத்தகத்தின் மீதும் பாரம்பரியப் பிரசங்கங்கள், பிரசங்கியாரின் வாழ்க்கைகள்</string>
+    <string name="sermons_intro">நூற்றாண்டுகளாக வேதாகமத்தின் மீது செய்யப்பட்ட, எழுதப்பட்ட பிரசங்கங்களும் கடிதங்களும். ஒரு புத்தகத்தையும் பின்னர் ஒரு அதிகாரத்தையும் தேர்ந்தெடுங்கள்.</string>
+    <string name="sermons_index_missing">வேதப்பகுதி வாரியான பிரசங்கப் பட்டியல்கள் இன்னும் இந்தச் சாதனத்தில் இல்லை.</string>
+    <string name="sermons_index_download">பிரசங்கப் பட்டியல்களைப் பதிவிறக்கு</string>
+    <string name="sermons_pack_download">%1$s அவர்களின் பிரசங்கங்களைப் பதிவிறக்கு</string>
+    <string name="sermons_lang_download">%1$s பிரசங்கங்களைப் பதிவிறக்கு</string>
+    <string name="sermons_bios_download">பிரசங்கியார், விளக்கவுரையாளர்களின் வாழ்க்கை வரலாறுகளைப் பதிவிறக்கு</string>
+    <string name="sermons_with_size">%1$s (%2$s)</string>
+    <string name="sermons_queued">வரிசையில் உள்ளது. வலையமைப்பு அனுமதிக்கும்போது பதிவிறங்கும்; பதிவிறக்கங்களும் சேமிப்பகமும் பார்க்கவும்.</string>
+    <string name="sermons_feed_offline">பதிவிறக்கப் பட்டியலை அணுக முடியவில்லை. இணையத்துடன் இணைத்து மீண்டும் முயலுங்கள்.</string>
+    <string name="sermons_not_here">இந்தப் பிரசங்கம் இன்னும் இந்தச் சாதனத்தில் இல்லை.</string>
+    <string name="sermons_not_downloaded">பதிவிறக்கப்படவில்லை</string>
+    <string name="sermons_ccel_note">இந்தப் பிரசங்கம் Christian Classics Ethereal Library (CCEL) இணையதளத்தில் வாசிக்கப்படுகிறது; ஆப்பில் சேமிக்கப்படுவதில்லை.</string>
+    <string name="sermons_open_ccel">CCEL-இல் வாசி</string>
+    <string name="sermons_none">%1$s மீது இன்னும் பிரசங்கங்கள் இல்லை.</string>
+    <string name="sermons_none_lang">%1$s மீது உங்கள் மொழியில் இன்னும் பிரசங்கங்கள் இல்லை. மற்றவற்றைக் காண “பிற மொழிகளில் பிரசங்கங்கள்” என்பதை இயக்குங்கள்.</string>
+    <string name="sermons_all_langs">பிற மொழிகளில் பிரசங்கங்கள்</string>
+    <string name="sermons_all_langs_hint">உங்கள் மொழியில் இல்லாத பிரசங்கங்களையும் பட்டியலிடு</string>
+    <string name="sermons_no">எண் %1$s</string>
+    <string name="sermons_read_english">ஆங்கிலத்தில் வாசி</string>
+    <string name="sermons_read_translation">மொழிபெயர்ப்பை வாசி</string>
+    <string name="sermons_also_in">இந்த மொழிகளிலும்</string>
+    <string name="sermons_preachers">பிரசங்கியார்</string>
+    <string name="sermons_preachers_summary">அவர்கள் யார், அவர்களின் உருவப்படங்களுடன்</string>
+    <string name="sermons_commentators_summary">வேதாகமத் தாவலில் உள்ள விளக்கவுரைகளும் அவற்றின் ஆசிரியர்களும்</string>
+    <string name="sermons_packs">பிரசங்கப் பதிவிறக்கங்கள்</string>
+    <string name="sermons_packs_summary">ஒவ்வொரு பிரசங்கியாரின் பிரசங்கங்களும் மொழிபெயர்த்த பிரசங்கங்களும், இணையமின்றி வாசிக்க</string>
+    <string name="sermons_packs_intro">முதலில் பிரசங்கப் பட்டியல்கள் வரும்; பின்னர் இணையமின்றி வாசிக்க விரும்பும் பிரசங்கங்களைப் பதிவிறக்குங்கள். பதிவிறக்கங்களும் சேமிப்பகமும் பகுதியில் மொபைல் டேட்டாவை அனுமதிக்காவிட்டால், பெரிய பதிவிறக்கங்கள் Wi‑Fi-க்காகக் காத்திருக்கும்.</string>
+    <string name="sermons_packs_none">பிரசங்கப் பதிவிறக்கப் பட்டியல் இன்னும் இந்தச் சாதனத்தில் இல்லை. இணையத்துடன் இணைத்து இந்தப் பக்கத்தை மீண்டும் திறங்கள்.</string>
+    <string name="sermons_installed">இந்தச் சாதனத்தில்</string>
+    <string name="sermons_bio_missing">இந்தப் பக்கத்துக்கு இன்னும் வாழ்க்கை வரலாறு இல்லை.</string>
+    <plurals name="sermons_count">
+        <item quantity="one">%d பிரசங்கம்</item>
+        <item quantity="other">%d பிரசங்கங்கள்</item>
+    </plurals>
+</resources>

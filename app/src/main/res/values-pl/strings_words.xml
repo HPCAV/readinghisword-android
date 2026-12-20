@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_words.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="words_study_needed">Przekład interlinearny dla %1$s (hebrajskie lub greckie słowa pod każdym wersetem, z ich znaczeniem i analizą gramatyczną) jest częścią danych do studium.</string>
+    <string name="words_download_study">Pobierz dane do studium dla %1$s (%2$s)</string>
+    <string name="words_download_study_nosize">Pobierz dane do studium dla %1$s</string>
+    <string name="words_words_needed">Słowniki, konkordancja i użycie każdego słowa są częścią studiów słów.</string>
+    <string name="words_download_words">Pobierz studia słów (%1$s)</string>
+    <string name="words_download_words_nosize">Pobierz studia słów</string>
+    <string name="words_audio_needed">Nagrania wymowy każdego słowa to osobne pobranie; do tego czasu słowo czyta głos urządzenia.</string>
+    <string name="words_download_audio">Pobierz nagrania wymowy (%1$s)</string>
+    <string name="words_download_audio_nosize">Pobierz nagrania wymowy</string>
+    <string name="words_hide_interlinear">Wyłącz przekład interlinearny</string>
+    <string name="words_pick">Dotknij słowa, aby zobaczyć słowniki, konkordancję i użycie.</string>
+</resources>

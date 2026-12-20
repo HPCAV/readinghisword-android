@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_passage.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="passage_study_x">دراسة %1$s</string>
+    <string name="passage_tab_dick">Dick Clark</string>
+    <string name="passage_tab_dict">القاموس</string>
+    <string name="passage_tab_topics">مواضيع</string>
+    <string name="passage_tab_images">صور</string>
+    <string name="passage_chapter">الأصحاح</string>
+    <string name="passage_this_verse">هذه الآية</string>
+    <string name="passage_pick_verse">اختر آية في الأعلى.</string>
+    <string name="passage_download_study">تنزيل حزمة الدراسة لـ%1$s (%2$s)</string>
+    <string name="passage_download_study_nosize">تنزيل حزمة الدراسة لـ%1$s</string>
+    <string name="passage_download_dict">تنزيل القواميس الكتابية (%1$s)</string>
+    <string name="passage_download_dict_nosize">تنزيل القواميس الكتابية</string>
+    <string name="passage_download_topics">تنزيل مواضيع ناف وتناسق الأناجيل (%1$s)</string>
+    <string name="passage_download_topics_nosize">تنزيل مواضيع ناف وتناسق الأناجيل</string>
+    <string name="passage_download_images">تنزيل صور %1$s (%2$s)</string>
+    <string name="passage_download_images_nosize">تنزيل صور %1$s</string>
+    <string name="passage_needs_study">التفاسير والشواهد المتقاطعة لـ%1$s تأتي في حزمة الدراسة الخاصة به، وهي غير موجودة على هذا الجهاز بعد.</string>
+    <string name="passage_needs_dict">قواميس إيستون وسميث وISBE تأتي في تنزيل واحد، وهو غير موجود على هذا الجهاز بعد.</string>
+    <string name="passage_needs_topics">مواضيع ناف وتناسق الأناجيل تأتي في تنزيل واحد، وهو غير موجود على هذا الجهاز بعد.</string>
+    <string name="passage_needs_images">الصور التعليمية لـ%1$s غير موجودة على هذا الجهاز بعد.</string>
+    <string name="passage_queued">في قائمة الانتظار. تنتظر التنزيلات الكبيرة شبكة Wi‑Fi ما لم تُسمح بيانات الجوال في التنزيلات.</string>
+    <string name="passage_downloading">جارٍ التنزيل… %1$d%%</string>
+    <string name="passage_download_failed">لم يكتمل التنزيل. حاول مرة أخرى.</string>
+    <string name="passage_no_dict_words">لا توجد مداخل قاموس لكلمات هذه الآية.</string>
+    <string name="passage_no_topics">لا توجد مواضيع لهذه الآية.</string>
+    <string name="passage_no_images">لا توجد صور لهذه الآيات.</string>
+    <string name="passage_all_words">كل الكلمات</string>
+    <string name="passage_all_topics">كل المواضيع</string>
+    <string name="passage_open_lesson">فتح الدرس</string>
+    <string name="passage_public_domain">ملك عام</string>
+    <string name="passage_nave_license">Nave’s Topical Bible (1896) · ملك عام</string>
+    <string name="passage_harmony_section">§%1$s %2$s</string>
+</resources>

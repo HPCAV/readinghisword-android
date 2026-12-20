@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sync.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sync_h">내 기기 간 동기화</string>
+    <string name="sync_p">직접 고른 폴더를 통해 휴대폰과 태블릿의 메모, 형광펜, 읽은 공과, 계획을 똑같이 유지하세요. Google Drive, Dropbox, OneDrive, Nextcloud, Syncthing 폴더, 메모리 카드를 쓸 수 있습니다. 각 기기는 그곳에 자기 파일을 둡니다. 다른 곳으로는 아무것도 가지 않습니다.</string>
+    <string name="sync_choose">동기화 폴더 선택</string>
+    <string name="sync_change">폴더 변경</string>
+    <string name="sync_folder">폴더: %1$s</string>
+    <string name="sync_folder_unnamed">선택한 폴더</string>
+    <string name="sync_now">지금 동기화</string>
+    <string name="sync_running">동기화 중…</string>
+    <string name="sync_last">마지막 동기화: %1$s</string>
+    <string name="sync_never">아직 동기화하지 않았습니다.</string>
+    <string name="sync_changes">다른 기기에서: 새 항목: %1$d · 업데이트: %2$d · 삭제: %3$d</string>
+    <string name="sync_stop">동기화 중지</string>
+    <string name="sync_stop_q">이 폴더와의 동기화를 중지할까요? 파일은 폴더에 남고, 데이터는 이 기기에 남습니다.</string>
+    <string name="sync_protect">동기화 파일을 암호 문구로 보호</string>
+    <string name="sync_protect_p">모든 기기에서 같은 암호 문구를 사용하세요. 암호 문구는 이 기기에만 저장되고 폴더에는 절대 기록되지 않습니다. 암호 문구가 없으면 파일을 읽을 수 없습니다.</string>
+    <string name="sync_protected">동기화 파일이 암호 문구로 보호되어 있습니다.</string>
+    <string name="sync_change_pass">암호 문구 변경</string>
+    <string name="sync_remove_pass">암호 문구 제거</string>
+    <string name="sync_save_pass">저장</string>
+    <string name="sync_err_access">앱이 더 이상 동기화 폴더를 열 수 없습니다. 폴더를 다시 선택하세요.</string>
+    <string name="sync_err_unreachable">지금은 동기화 폴더에 연결할 수 없습니다. 데이터는 이 기기에 안전하게 있으며, 앱이 다시 시도합니다.</string>
+    <string name="sync_err_need_pass">폴더의 일부 파일이 암호 문구로 보호되어 있습니다. 가져오려면 여기에 암호 문구를 입력하세요.</string>
+    <string name="sync_err_wrong_pass">다른 기기의 파일이 다른 암호 문구로 보호되어 있습니다. 모든 기기에서 같은 암호 문구를 사용하세요.</string>
+    <string name="sync_err_damaged">폴더의 파일 하나를 읽을 수 없어 건너뛰었습니다. 그 기기에서 다시 동기화하면 파일을 새로 씁니다.</string>
+    <string name="pack_export_many">여러 팩을 한 파일로 저장…</string>
+    <string name="pack_export_many_p">하나의 .rhwpack 파일에 넣을 팩을 고르세요. 다른 기기에서 ‘팩 파일 가져오기’로 열면 됩니다. 인터넷이 필요 없습니다.</string>
+    <string name="pack_export_many_btn">저장</string>
+</resources>

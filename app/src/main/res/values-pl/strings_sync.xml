@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sync.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sync_h">Synchronizacja między Twoimi urządzeniami</string>
+    <string name="sync_p">Utrzymuj te same notatki, wyróżnienia, przeczytane lekcje i plany na swoich telefonach i tabletach przez wybrany przez siebie folder: na Dysku Google, w Dropboksie, OneDrive, Nextcloud, folderze Syncthing lub na karcie pamięci. Każde urządzenie trzyma tam własny plik. Nic nie trafia nigdzie indziej.</string>
+    <string name="sync_choose">Wybierz folder synchronizacji</string>
+    <string name="sync_change">Zmień folder</string>
+    <string name="sync_folder">Folder: %1$s</string>
+    <string name="sync_folder_unnamed">wybrany folder</string>
+    <string name="sync_now">Synchronizuj teraz</string>
+    <string name="sync_running">Synchronizowanie…</string>
+    <string name="sync_last">Ostatnia synchronizacja: %1$s</string>
+    <string name="sync_never">Jeszcze nie synchronizowano.</string>
+    <string name="sync_changes">Z Twoich innych urządzeń: Nowe: %1$d · Zaktualizowane: %2$d · Usunięte: %3$d</string>
+    <string name="sync_stop">Zatrzymaj synchronizację</string>
+    <string name="sync_stop_q">Zatrzymać synchronizację z tym folderem? Pliki zostaną w folderze, a Twoje dane na tym urządzeniu.</string>
+    <string name="sync_protect">Chroń pliki synchronizacji hasłem</string>
+    <string name="sync_protect_p">Używaj tego samego hasła na każdym urządzeniu. Zostaje ono na tym urządzeniu i nigdy nie jest zapisywane w folderze. Bez niego plików nie da się odczytać.</string>
+    <string name="sync_protected">Pliki synchronizacji są chronione hasłem.</string>
+    <string name="sync_change_pass">Zmień hasło</string>
+    <string name="sync_remove_pass">Usuń hasło</string>
+    <string name="sync_save_pass">Zapisz</string>
+    <string name="sync_err_access">Aplikacja nie może już otworzyć folderu synchronizacji. Wybierz go ponownie.</string>
+    <string name="sync_err_unreachable">Folder synchronizacji był przed chwilą niedostępny. Twoje dane są bezpieczne na tym urządzeniu; aplikacja spróbuje ponownie.</string>
+    <string name="sync_err_need_pass">Niektóre pliki w folderze są chronione hasłem. Wpisz je tutaj, aby je wczytać.</string>
+    <string name="sync_err_wrong_pass">Plik z innego urządzenia jest chroniony innym hasłem. Używaj tego samego hasła na każdym urządzeniu.</string>
+    <string name="sync_err_damaged">Nie udało się odczytać pliku w folderze, więc został pominięty. Ponowna synchronizacja na tamtym urządzeniu zapisze go od nowa.</string>
+    <string name="pack_export_many">Zapisz pakiety w jednym pliku…</string>
+    <string name="pack_export_many_p">Wybierz pakiety do jednego pliku .rhwpack. Na innym urządzeniu otwórz go przez „Importuj plik pakietu” — bez internetu.</string>
+    <string name="pack_export_many_btn">Zapisz</string>
+</resources>

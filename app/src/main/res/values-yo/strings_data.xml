@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_data.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="data_title">Dátà yín</string>
+    <string name="data_summary">Kó jáde, kó wọlé, èyí tí a ṣẹ̀ṣẹ̀ pa rẹ́</string>
+    <string name="data_open">Dátà yín…</string>
+    <string name="data_export_h">Kó jáde</string>
+    <string name="data_export_p">Ẹ fi gbogbo ohun tí ẹ ṣe nínú áàpù yìí (àmì-ìwé, àmì àwọ̀, àkọsílẹ̀, ohun tí ẹ ti kà àti ètò kíkà yín) pamọ́ sí fáìlì kan níbi tí ẹ bá yàn: fóònù yín, káàdì SD, tàbí fódà inú àwọsánmà bíi Google Drive. Ojú-òpó wẹ́ẹ̀bù náà lè kó fáìlì yìí wọlé.</string>
+    <string name="data_export_md">Fi àkọsílẹ̀ mi pamọ́ bí fáìlì Markdown pẹ̀lú, láti kà tàbí tẹ̀ jáde</string>
+    <string name="data_export_protect">Dáàbò bò ó pẹ̀lú gbólóhùn àṣírí</string>
+    <string name="data_passphrase">Gbólóhùn àṣírí</string>
+    <string name="data_passphrase_again">Gbólóhùn àṣírí lẹ́ẹ̀kan sí i</string>
+    <string name="data_passphrase_warn">Kò sí ọ̀nà láti rí gbólóhùn àṣírí tí a gbàgbé padà. Láìsí i, kò sí ẹni tí ó lè ṣí fáìlì náà (kódà ẹ̀yin pàápàá).</string>
+    <string name="data_passphrase_mismatch">Gbólóhùn àṣírí méjèèjì kò bára mu.</string>
+    <string name="data_passphrase_short">Lo ó kéré tán àmì 8.</string>
+    <string name="data_export_btn">Kó jáde…</string>
+    <string name="data_exporting">Ó ń kó jáde…</string>
+    <string name="data_export_md_next">Nísinsìnyí, yan ibi tí a ó fi fáìlì Markdown pamọ́ sí.</string>
+    <string name="data_import_h">Kó wọlé</string>
+    <string name="data_import_p">Ẹ kó fáìlì tí a kó jáde láti ojú-òpó wẹ́ẹ̀bù tàbí láti fóònù mìíràn wọlé. Àwọn àyípadà tuntun yín yóò wà; kò sí ohun tí yóò sọnù, ẹ sì lè yí ìkówọlé náà padà.</string>
+    <string name="data_import_btn">Kó wọlé…</string>
+    <string name="data_importing">Ó ń kó wọlé…</string>
+    <string name="data_import_protected">Fáìlì yìí wà ní ààbò. Ẹ tẹ gbólóhùn àṣírí rẹ̀.</string>
+    <string name="data_wrong_passphrase">Gbólóhùn àṣírí yẹn kò ṣí fáìlì yìí.</string>
+    <string name="data_open_btn">Ṣí i</string>
+    <string name="data_import_summary">Tuntun: %1$d · A ṣe àtúnṣe: %2$d · A pa rẹ́: %3$d · Ìforígbárí: %4$d</string>
+    <string name="data_import_conflicts_note">Níbi tí ẹ̀dà méjèèjì ti yí nǹkan kan náà padà, àyípadà tuntun ni a pa mọ́.</string>
+    <string name="data_import_nothing">Kò sí ohun tuntun nínú fáìlì yẹn.</string>
+    <string name="data_undo">Yí padà</string>
+    <string name="data_undone">A ti yí ìkówọlé náà padà.</string>
+    <string name="data_deleted_h">Èyí tí a ṣẹ̀ṣẹ̀ pa rẹ́</string>
+    <string name="data_deleted_p">Àmì-ìwé, àmì àwọ̀ àti àkọsílẹ̀ tí a pa rẹ́ máa wà níbí fún ọjọ́ 30.</string>
+    <string name="data_deleted_empty">A kò pa nǹkankan rẹ́ ní ọjọ́ 30 sẹ́yìn.</string>
+    <string name="data_deleted_on">A pa á rẹ́ ní %1$s</string>
+    <string name="data_restore">Dá a padà</string>
+    <string name="data_restored">A ti dá a padà.</string>
+    <string name="data_delete_forever">Pa á rẹ́ títí láé</string>
+    <string name="data_delete_forever_q">Pa èyí rẹ́ títí láé? A kò ní lè dá a padà.</string>
+    <string name="data_empty_deleted">Sọ Èyí tí a ṣẹ̀ṣẹ̀ pa rẹ́ di òfo</string>
+    <string name="data_empty_deleted_q">Pa gbogbo ìwọ̀nyí rẹ́ títí láé? A kò ní lè dá wọn padà.</string>
+    <string name="data_deleted_count">Èyí tí a ṣẹ̀ṣẹ̀ pa rẹ́ (%1$d)</string>
+</resources>

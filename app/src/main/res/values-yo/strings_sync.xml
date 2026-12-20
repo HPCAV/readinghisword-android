@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sync.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sync_h">Mú ẹ̀rọ yín dọ́gba</string>
+    <string name="sync_p">Ẹ jẹ́ kí àkọsílẹ̀, àmì àwọ̀, ẹ̀kọ́ tí ẹ ti kà àti ètò yín jẹ́ ọ̀kan náà lórí fóònù àti tábúlẹ́ẹ̀tì yín nípasẹ̀ fódà tí ẹ bá yàn: nínú Google Drive, Dropbox, OneDrive, Nextcloud, fódà Syncthing tàbí káàdì ìrántí. Ẹ̀rọ kọ̀ọ̀kan máa ń fi fáìlì tirẹ̀ síbẹ̀. Kò sí ohun tí ó ń lọ sí ibòmíràn.</string>
+    <string name="sync_choose">Yan fódà ìmúdọ́gba</string>
+    <string name="sync_change">Yí fódà padà</string>
+    <string name="sync_folder">Fódà: %1$s</string>
+    <string name="sync_folder_unnamed">fódà tí ẹ yàn</string>
+    <string name="sync_now">Mú dọ́gba nísinsìnyí</string>
+    <string name="sync_running">Ó ń mú dọ́gba…</string>
+    <string name="sync_last">Ìmúdọ́gba tó kẹ́yìn: %1$s</string>
+    <string name="sync_never">A kò tíì mú un dọ́gba.</string>
+    <string name="sync_changes">Láti àwọn ẹ̀rọ yín mìíràn: Tuntun: %1$d · A ṣe àtúnṣe: %2$d · A pa rẹ́: %3$d</string>
+    <string name="sync_stop">Dá ìmúdọ́gba dúró</string>
+    <string name="sync_stop_q">Dá ìmúdọ́gba pẹ̀lú fódà yìí dúró? Àwọn fáìlì yóò wà nínú fódà, dátà yín yóò sì wà lórí ẹ̀rọ yìí.</string>
+    <string name="sync_protect">Dáàbò bo fáìlì ìmúdọ́gba pẹ̀lú gbólóhùn àṣírí</string>
+    <string name="sync_protect_p">Ẹ lo gbólóhùn àṣírí kan náà lórí gbogbo ẹ̀rọ. Ó máa wà lórí ẹ̀rọ yìí, a kì í kọ ọ́ sínú fódà rárá. Láìsí i, a kò lè ka àwọn fáìlì náà.</string>
+    <string name="sync_protected">Àwọn fáìlì ìmúdọ́gba wà ní ààbò pẹ̀lú gbólóhùn àṣírí.</string>
+    <string name="sync_change_pass">Yí gbólóhùn àṣírí padà</string>
+    <string name="sync_remove_pass">Yọ gbólóhùn àṣírí kúrò</string>
+    <string name="sync_save_pass">Fi pamọ́</string>
+    <string name="sync_err_access">Áàpù náà kò lè ṣí fódà ìmúdọ́gba mọ́. Ẹ tún un yàn.</string>
+    <string name="sync_err_unreachable">A kò lè dé fódà ìmúdọ́gba báyìí. Dátà yín wà láìléwu lórí ẹ̀rọ yìí; áàpù náà yóò tún gbìyànjú.</string>
+    <string name="sync_err_need_pass">Àwọn fáìlì kan nínú fódà wà ní ààbò pẹ̀lú gbólóhùn àṣírí. Ẹ tẹ̀ ẹ́ síbí láti kó wọn wọlé.</string>
+    <string name="sync_err_wrong_pass">Fáìlì kan láti ẹ̀rọ mìíràn wà ní ààbò pẹ̀lú gbólóhùn àṣírí mìíràn. Ẹ lo gbólóhùn àṣírí kan náà lórí gbogbo ẹ̀rọ.</string>
+    <string name="sync_err_damaged">A kò lè ka fáìlì kan nínú fódà, a sì fò ó. Mímú dọ́gba lórí ẹ̀rọ yẹn lẹ́ẹ̀kan sí i yóò tún un kọ.</string>
+    <string name="pack_export_many">Fi àwọn àpò pamọ́ sí fáìlì kan…</string>
+    <string name="pack_export_many_p">Yan àwọn àpò tí a ó fi sínú fáìlì .rhwpack kan. Lórí ẹ̀rọ mìíràn, ṣí i pẹ̀lú “Kó fáìlì àpò wọlé” — kò nílò íńtánẹ́ẹ̀tì.</string>
+    <string name="pack_export_many_btn">Fi pamọ́</string>
+</resources>

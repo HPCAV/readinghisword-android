@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_passage.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="passage_study_x">Học %1$s</string>
+    <string name="passage_tab_dick">Dick Clark</string>
+    <string name="passage_tab_dict">Từ điển</string>
+    <string name="passage_tab_topics">Chủ đề</string>
+    <string name="passage_tab_images">Hình ảnh</string>
+    <string name="passage_chapter">Chương</string>
+    <string name="passage_this_verse">Câu này</string>
+    <string name="passage_pick_verse">Chọn một câu ở trên.</string>
+    <string name="passage_download_study">Tải gói học cho %1$s (%2$s)</string>
+    <string name="passage_download_study_nosize">Tải gói học cho %1$s</string>
+    <string name="passage_download_dict">Tải các từ điển Kinh Thánh (%1$s)</string>
+    <string name="passage_download_dict_nosize">Tải các từ điển Kinh Thánh</string>
+    <string name="passage_download_topics">Tải chủ đề của Nave và bảng hòa hợp (%1$s)</string>
+    <string name="passage_download_topics_nosize">Tải chủ đề của Nave và bảng hòa hợp</string>
+    <string name="passage_download_images">Tải hình ảnh cho %1$s (%2$s)</string>
+    <string name="passage_download_images_nosize">Tải hình ảnh cho %1$s</string>
+    <string name="passage_needs_study">Chú giải và tham chiếu chéo cho %1$s nằm trong gói học, gói này chưa có trên thiết bị.</string>
+    <string name="passage_needs_dict">Từ điển Easton, Smith và ISBE nằm trong một gói tải, gói này chưa có trên thiết bị.</string>
+    <string name="passage_needs_topics">Chủ đề của Nave và Hòa hợp các sách Phúc Âm nằm trong một gói tải, gói này chưa có trên thiết bị.</string>
+    <string name="passage_needs_images">Hình ảnh giảng dạy cho %1$s chưa có trên thiết bị này.</string>
+    <string name="passage_queued">Đang chờ. Các gói tải lớn chờ Wi‑Fi, trừ khi cho phép dữ liệu di động trong Tải về.</string>
+    <string name="passage_downloading">Đang tải… %1$d%%</string>
+    <string name="passage_download_failed">Tải chưa xong. Hãy thử lại.</string>
+    <string name="passage_no_dict_words">Không có mục từ điển cho các từ của câu này.</string>
+    <string name="passage_no_topics">Không có chủ đề cho câu này.</string>
+    <string name="passage_no_images">Không có hình ảnh cho các câu này.</string>
+    <string name="passage_all_words">Tất cả các từ</string>
+    <string name="passage_all_topics">Tất cả chủ đề</string>
+    <string name="passage_open_lesson">Mở bài học</string>
+    <string name="passage_public_domain">Phạm vi công cộng</string>
+    <string name="passage_nave_license">Nave’s Topical Bible (1896) · Phạm vi công cộng</string>
+    <string name="passage_harmony_section">§%1$s %2$s</string>
+</resources>

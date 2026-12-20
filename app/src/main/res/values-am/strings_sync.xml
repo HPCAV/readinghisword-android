@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sync.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sync_h">በመሣሪያዎችዎ መካከል ያመሳስሉ</string>
+    <string name="sync_p">በመረጡት አቃፊ በኩል ማስታወሻዎችዎን፣ ማድመቂያዎችዎን፣ የተነበቡ ትምህርቶችንና ዕቅዶችን በስልኮችዎና በታብሌቶችዎ ላይ አንድ ዓይነት ያድርጉ፦ በGoogle Drive፣ Dropbox፣ OneDrive፣ Nextcloud፣ የSyncthing አቃፊ ወይም የማስታወሻ ካርድ። እያንዳንዱ መሣሪያ የራሱን ፋይል እዚያ ያስቀምጣል። ምንም ነገር ወደ ሌላ ቦታ አይሄድም።</string>
+    <string name="sync_choose">የማመሳሰያ አቃፊ ይምረጡ</string>
+    <string name="sync_change">አቃፊ ይቀይሩ</string>
+    <string name="sync_folder">አቃፊ፦ %1$s</string>
+    <string name="sync_folder_unnamed">የመረጡት አቃፊ</string>
+    <string name="sync_now">አሁን አመሳስል</string>
+    <string name="sync_running">በማመሳሰል ላይ…</string>
+    <string name="sync_last">መጨረሻ የተመሳሰለው %1$s</string>
+    <string name="sync_never">ገና አልተመሳሰለም።</string>
+    <string name="sync_changes">ከሌሎች መሣሪያዎችዎ፦ አዲስ፦ %1$d · የዘመኑ፦ %2$d · የተሰረዙ፦ %3$d</string>
+    <string name="sync_stop">ማመሳሰልን አቁም</string>
+    <string name="sync_stop_q">ከዚህ አቃፊ ጋር ማመሳሰል ይቁም? ፋይሎቹ በአቃፊው ውስጥ ይቆያሉ፣ መረጃዎም በዚህ መሣሪያ ላይ ይቆያል።</string>
+    <string name="sync_protect">የማመሳሰያ ፋይሎችን በይለፍ ሐረግ ይጠብቁ</string>
+    <string name="sync_protect_p">በሁሉም መሣሪያ ላይ አንድ ዓይነት የይለፍ ሐረግ ይጠቀሙ። በዚህ መሣሪያ ላይ ይቆያል፤ ወደ አቃፊው ፈጽሞ አይጻፍም። ያለ እሱ ፋይሎቹ ሊነበቡ አይችሉም።</string>
+    <string name="sync_protected">የማመሳሰያ ፋይሎቹ በይለፍ ሐረግ የተጠበቁ ናቸው።</string>
+    <string name="sync_change_pass">የይለፍ ሐረግ ይቀይሩ</string>
+    <string name="sync_remove_pass">የይለፍ ሐረግ ያስወግዱ</string>
+    <string name="sync_save_pass">አስቀምጥ</string>
+    <string name="sync_err_access">መተግበሪያው የማመሳሰያ አቃፊውን ከእንግዲህ መክፈት አይችልም። እንደገና ይምረጡት።</string>
+    <string name="sync_err_unreachable">የማመሳሰያ አቃፊውን አሁን መድረስ አልተቻለም። መረጃዎ በዚህ መሣሪያ ላይ ደህና ነው፤ መተግበሪያው እንደገና ይሞክራል።</string>
+    <string name="sync_err_need_pass">በአቃፊው ውስጥ ያሉ አንዳንድ ፋይሎች በይለፍ ሐረግ የተጠበቁ ናቸው። እነሱን ለማስገባት የይለፍ ሐረጉን እዚህ ያስገቡ።</string>
+    <string name="sync_err_wrong_pass">ከሌላ መሣሪያ የመጣ ፋይል በሌላ የይለፍ ሐረግ የተጠበቀ ነው። በሁሉም መሣሪያ ላይ አንድ ዓይነት የይለፍ ሐረግ ይጠቀሙ።</string>
+    <string name="sync_err_damaged">በአቃፊው ውስጥ ያለ አንድ ፋይል ሊነበብ ስላልቻለ ታልፏል። በዚያ መሣሪያ ላይ እንደገና ማመሳሰል እንደገና ይጽፈዋል።</string>
+    <string name="pack_export_many">ጥቅሎችን በአንድ ፋይል አስቀምጥ…</string>
+    <string name="pack_export_many_p">በአንድ .rhwpack ፋይል ውስጥ የሚገቡትን ጥቅሎች ይምረጡ። በሌላ መሣሪያ ላይ በ«የጥቅል ፋይል ያስገቡ» ይክፈቱት — ኢንተርኔት አያስፈልግም።</string>
+    <string name="pack_export_many_btn">አስቀምጥ</string>
+</resources>

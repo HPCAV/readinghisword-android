@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_words.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="words_study_needed">%1$s 的原文逐字对照（每节经文下的希伯来文或希腊文词汇，附词义和语法分析）包含在它的研经数据中。</string>
+    <string name="words_download_study">下载 %1$s 的研经数据（%2$s）</string>
+    <string name="words_download_study_nosize">下载 %1$s 的研经数据</string>
+    <string name="words_words_needed">每个词的词典、经文汇编和用法包含在词汇研究中。</string>
+    <string name="words_download_words">下载词汇研究（%1$s）</string>
+    <string name="words_download_words_nosize">下载词汇研究</string>
+    <string name="words_audio_needed">每个词的录音读音需另行下载；在此之前，由设备的语音朗读该词。</string>
+    <string name="words_download_audio">下载读音（%1$s）</string>
+    <string name="words_download_audio_nosize">下载读音</string>
+    <string name="words_hide_interlinear">关闭原文逐字对照</string>
+    <string name="words_pick">点按一个词，查看它的词典、经文汇编和用法。</string>
+</resources>

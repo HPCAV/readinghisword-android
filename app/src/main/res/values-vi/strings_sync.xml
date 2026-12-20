@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sync.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sync_h">Đồng bộ giữa các thiết bị của bạn</string>
+    <string name="sync_p">Giữ ghi chú, tô sáng, bài đã đọc và kế hoạch giống nhau trên các điện thoại và máy tính bảng của bạn qua một thư mục bạn chọn: trong Google Drive, Dropbox, OneDrive, Nextcloud, thư mục Syncthing hoặc thẻ nhớ. Mỗi thiết bị giữ tệp riêng của mình ở đó. Không có gì đi nơi khác.</string>
+    <string name="sync_choose">Chọn thư mục đồng bộ</string>
+    <string name="sync_change">Đổi thư mục</string>
+    <string name="sync_folder">Thư mục: %1$s</string>
+    <string name="sync_folder_unnamed">thư mục bạn đã chọn</string>
+    <string name="sync_now">Đồng bộ ngay</string>
+    <string name="sync_running">Đang đồng bộ…</string>
+    <string name="sync_last">Đồng bộ lần cuối %1$s</string>
+    <string name="sync_never">Chưa đồng bộ.</string>
+    <string name="sync_changes">Từ các thiết bị khác của bạn: Mới: %1$d · Đã cập nhật: %2$d · Đã xóa: %3$d</string>
+    <string name="sync_stop">Ngừng đồng bộ</string>
+    <string name="sync_stop_q">Ngừng đồng bộ với thư mục này? Các tệp vẫn ở trong thư mục, và dữ liệu của bạn vẫn ở trên thiết bị này.</string>
+    <string name="sync_protect">Bảo vệ tệp đồng bộ bằng cụm mật khẩu</string>
+    <string name="sync_protect_p">Dùng cùng một cụm mật khẩu trên mọi thiết bị. Nó ở lại trên thiết bị này và không bao giờ được ghi vào thư mục. Không có nó thì không đọc được các tệp.</string>
+    <string name="sync_protected">Các tệp đồng bộ được bảo vệ bằng cụm mật khẩu.</string>
+    <string name="sync_change_pass">Đổi cụm mật khẩu</string>
+    <string name="sync_remove_pass">Bỏ cụm mật khẩu</string>
+    <string name="sync_save_pass">Lưu</string>
+    <string name="sync_err_access">Ứng dụng không còn mở được thư mục đồng bộ. Hãy chọn lại thư mục.</string>
+    <string name="sync_err_unreachable">Hiện không truy cập được thư mục đồng bộ. Dữ liệu của bạn vẫn an toàn trên thiết bị này; ứng dụng sẽ thử lại.</string>
+    <string name="sync_err_need_pass">Một số tệp trong thư mục được bảo vệ bằng cụm mật khẩu. Hãy nhập cụm mật khẩu ở đây để đưa chúng vào.</string>
+    <string name="sync_err_wrong_pass">Một tệp từ thiết bị khác được bảo vệ bằng cụm mật khẩu khác. Hãy dùng cùng một cụm mật khẩu trên mọi thiết bị.</string>
+    <string name="sync_err_damaged">Một tệp trong thư mục không đọc được và đã bị bỏ qua. Đồng bộ lại trên thiết bị đó sẽ ghi lại tệp.</string>
+    <string name="pack_export_many">Lưu nhiều gói vào một tệp…</string>
+    <string name="pack_export_many_p">Chọn các gói để đưa vào một tệp .rhwpack. Trên thiết bị khác, mở tệp bằng “Nhập tệp gói” — không cần internet.</string>
+    <string name="pack_export_many_btn">Lưu</string>
+</resources>

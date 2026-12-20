@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sermons.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sermons_summary">Prèch klasik sou chak liv nan Bib la, ak lavi predikatè yo</string>
+    <string name="sermons_intro">Prèch ak lèt yo te preche ak ekri sou Bib la pandan plizyè syèk. Chwazi yon liv, apre sa yon chapit.</string>
+    <string name="sermons_index_missing">Lis prèch yo pa pasaj poko sou aparèy sa a.</string>
+    <string name="sermons_index_download">Telechaje lis prèch yo</string>
+    <string name="sermons_pack_download">Telechaje prèch %1$s yo</string>
+    <string name="sermons_lang_download">Telechaje prèch an %1$s</string>
+    <string name="sermons_bios_download">Telechaje biyografi predikatè ak kòmantatè yo</string>
+    <string name="sermons_with_size">%1$s (%2$s)</string>
+    <string name="sermons_queued">Nan file datant. L ap telechaje lè rezo a pèmèt; gade Telechajman ak espas.</string>
+    <string name="sermons_feed_offline">Nou pa t ka rive nan lis telechajman yo. Konekte ak entènèt la epi eseye ankò.</string>
+    <string name="sermons_not_here">Prèch sa a poko sou aparèy sa a.</string>
+    <string name="sermons_not_downloaded">Pa telechaje</string>
+    <string name="sermons_ccel_note">Prèch sa a li sou sit entènèt Christian Classics Ethereal Library (CCEL); li pa sere nan app la.</string>
+    <string name="sermons_open_ccel">Li sou CCEL</string>
+    <string name="sermons_none">Poko gen prèch sou %1$s.</string>
+    <string name="sermons_none_lang">Poko gen prèch sou %1$s nan lang ou. Limen “Prèch nan lòt lang” pou wè rès yo.</string>
+    <string name="sermons_all_langs">Prèch nan lòt lang</string>
+    <string name="sermons_all_langs_hint">Montre tou prèch ki pa nan lang ou</string>
+    <string name="sermons_no">Nº %1$s</string>
+    <string name="sermons_read_english">Li an angle</string>
+    <string name="sermons_read_translation">Li tradiksyon an</string>
+    <string name="sermons_also_in">Egziste tou an</string>
+    <string name="sermons_preachers">Predikatè</string>
+    <string name="sermons_preachers_summary">Ki moun yo te ye, ak pòtrè yo</string>
+    <string name="sermons_commentators_summary">Kòmantè ki nan onglè Bib la ak otè yo</string>
+    <string name="sermons_packs">Telechajman prèch</string>
+    <string name="sermons_packs_summary">Prèch chak predikatè, ak prèch ki tradui yo, pou li san entènèt</string>
+    <string name="sermons_packs_intro">Lis prèch yo vini anvan; apre sa telechaje prèch ou vle li san entènèt. Gwo telechajman tann Wi‑Fi, sof si ou pèmèt done mobil nan Telechajman ak espas.</string>
+    <string name="sermons_packs_none">Lis telechajman prèch yo poko sou aparèy sa a. Konekte ak entènèt la epi louvri paj sa a ankò.</string>
+    <string name="sermons_installed">Sou aparèy sa a</string>
+    <string name="sermons_bio_missing">Poko gen biyografi pou paj sa a.</string>
+    <plurals name="sermons_count">
+        <item quantity="other">%d prèch</item>
+    </plurals>
+</resources>

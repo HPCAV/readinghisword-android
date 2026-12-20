@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_passage.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="passage_study_x">Studia %1$s</string>
+    <string name="passage_tab_dick">Dick Clark</string>
+    <string name="passage_tab_dict">Dizionario</string>
+    <string name="passage_tab_topics">Temi</string>
+    <string name="passage_tab_images">Immagini</string>
+    <string name="passage_chapter">Capitolo</string>
+    <string name="passage_this_verse">Questo versetto</string>
+    <string name="passage_pick_verse">Scegli un versetto qui sopra.</string>
+    <string name="passage_download_study">Scarica il pacchetto di studio di %1$s (%2$s)</string>
+    <string name="passage_download_study_nosize">Scarica il pacchetto di studio di %1$s</string>
+    <string name="passage_download_dict">Scarica i dizionari biblici (%1$s)</string>
+    <string name="passage_download_dict_nosize">Scarica i dizionari biblici</string>
+    <string name="passage_download_topics">Scarica i temi di Nave e l’armonia (%1$s)</string>
+    <string name="passage_download_topics_nosize">Scarica i temi di Nave e l’armonia</string>
+    <string name="passage_download_images">Scarica le immagini di %1$s (%2$s)</string>
+    <string name="passage_download_images_nosize">Scarica le immagini di %1$s</string>
+    <string name="passage_needs_study">I commentari e i riferimenti incrociati di %1$s sono nel suo pacchetto di studio, che non è ancora su questo dispositivo.</string>
+    <string name="passage_needs_dict">I dizionari di Easton, di Smith e l’ISBE arrivano in un unico download, che non è ancora su questo dispositivo.</string>
+    <string name="passage_needs_topics">I temi di Nave e l’Armonia dei Vangeli arrivano in un unico download, che non è ancora su questo dispositivo.</string>
+    <string name="passage_needs_images">Le immagini didattiche di %1$s non sono ancora su questo dispositivo.</string>
+    <string name="passage_queued">In coda. I download grandi aspettano il Wi‑Fi, a meno che i dati mobili non siano consentiti in Download.</string>
+    <string name="passage_downloading">Download in corso… %1$d%%</string>
+    <string name="passage_download_failed">Il download non è terminato. Riprova.</string>
+    <string name="passage_no_dict_words">Nessuna voce di dizionario per le parole di questo versetto.</string>
+    <string name="passage_no_topics">Nessun tema per questo versetto.</string>
+    <string name="passage_no_images">Nessuna immagine per questi versetti.</string>
+    <string name="passage_all_words">Tutte le parole</string>
+    <string name="passage_all_topics">Tutti i temi</string>
+    <string name="passage_open_lesson">Apri la lezione</string>
+    <string name="passage_public_domain">Pubblico dominio</string>
+    <string name="passage_nave_license">Nave’s Topical Bible (1896) · Pubblico dominio</string>
+    <string name="passage_harmony_section">§%1$s %2$s</string>
+</resources>

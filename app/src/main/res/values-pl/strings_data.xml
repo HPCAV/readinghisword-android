@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_data.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="data_title">Twoje dane</string>
+    <string name="data_summary">Eksport, import, ostatnio usunięte</string>
+    <string name="data_open">Twoje dane…</string>
+    <string name="data_export_h">Eksport</string>
+    <string name="data_export_p">Zapisz wszystko, co utworzyłeś w tej aplikacji (zakładki, wyróżnienia, notatki, to, co przeczytałeś, i swój plan czytania), w pliku w wybranym miejscu: w telefonie, na karcie SD lub w folderze w chmurze, np. na Dysku Google. Strona internetowa również może zaimportować ten plik.</string>
+    <string name="data_export_md">Zapisz też moje notatki jako plik Markdown, do czytania lub drukowania</string>
+    <string name="data_export_protect">Chroń hasłem</string>
+    <string name="data_passphrase">Hasło</string>
+    <string name="data_passphrase_again">Powtórz hasło</string>
+    <string name="data_passphrase_warn">Zapomnianego hasła nie da się odzyskać. Bez niego nikt (nawet Ty) nie otworzy pliku.</string>
+    <string name="data_passphrase_mismatch">Oba hasła nie są takie same.</string>
+    <string name="data_passphrase_short">Użyj co najmniej 8 znaków.</string>
+    <string name="data_export_btn">Eksportuj…</string>
+    <string name="data_exporting">Eksportowanie…</string>
+    <string name="data_export_md_next">Teraz wybierz, gdzie zapisać plik Markdown.</string>
+    <string name="data_import_h">Import</string>
+    <string name="data_import_p">Wczytaj eksport ze strony internetowej lub z innego telefonu. Twoje nowsze zmiany zostaną zachowane; nic nie ginie, a import można cofnąć.</string>
+    <string name="data_import_btn">Importuj…</string>
+    <string name="data_importing">Importowanie…</string>
+    <string name="data_import_protected">Ten plik jest chroniony. Wpisz jego hasło.</string>
+    <string name="data_wrong_passphrase">To hasło nie otwiera tego pliku.</string>
+    <string name="data_open_btn">Otwórz</string>
+    <string name="data_import_summary">Nowe: %1$d · Zaktualizowane: %2$d · Usunięte: %3$d · Konflikty: %4$d</string>
+    <string name="data_import_conflicts_note">Tam, gdzie obie kopie zmieniły ten sam element, zachowano nowszą zmianę.</string>
+    <string name="data_import_nothing">W tym pliku nie ma nic nowego.</string>
+    <string name="data_undo">Cofnij</string>
+    <string name="data_undone">Import został cofnięty.</string>
+    <string name="data_deleted_h">Ostatnio usunięte</string>
+    <string name="data_deleted_p">Usunięte zakładki, wyróżnienia i notatki pozostają tu przez 30 dni.</string>
+    <string name="data_deleted_empty">W ciągu ostatnich 30 dni nic nie usunięto.</string>
+    <string name="data_deleted_on">Usunięto %1$s</string>
+    <string name="data_restore">Przywróć</string>
+    <string name="data_restored">Przywrócono.</string>
+    <string name="data_delete_forever">Usuń na zawsze</string>
+    <string name="data_delete_forever_q">Usunąć to na dobre? Nie da się tego przywrócić.</string>
+    <string name="data_empty_deleted">Opróżnij Ostatnio usunięte</string>
+    <string name="data_empty_deleted_q">Usunąć to wszystko na dobre? Nie da się tego przywrócić.</string>
+    <string name="data_deleted_count">Ostatnio usunięte (%1$d)</string>
+</resources>

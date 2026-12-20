@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sermons.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sermons_summary">Des sermons classiques sur chaque livre de la Bible, et la vie des prédicateurs</string>
+    <string name="sermons_intro">Des sermons et des lettres prêchés et écrits sur la Bible au fil des siècles. Choisissez un livre, puis un chapitre.</string>
+    <string name="sermons_index_missing">Les listes de sermons par passage ne sont pas encore sur cet appareil.</string>
+    <string name="sermons_index_download">Télécharger les listes de sermons</string>
+    <string name="sermons_pack_download">Télécharger les sermons de %1$s</string>
+    <string name="sermons_lang_download">Télécharger les sermons en %1$s</string>
+    <string name="sermons_bios_download">Télécharger les biographies des prédicateurs et des commentateurs</string>
+    <string name="sermons_with_size">%1$s (%2$s)</string>
+    <string name="sermons_queued">En file d’attente. Le téléchargement se fera quand le réseau le permettra ; voir Téléchargements et stockage.</string>
+    <string name="sermons_feed_offline">La liste des téléchargements est injoignable. Connectez-vous à Internet et réessayez.</string>
+    <string name="sermons_not_here">Ce sermon n’est pas encore sur cet appareil.</string>
+    <string name="sermons_not_downloaded">Non téléchargé</string>
+    <string name="sermons_ccel_note">Ce sermon se lit sur le site de la Christian Classics Ethereal Library (CCEL) ; il n’est pas stocké dans l’app.</string>
+    <string name="sermons_open_ccel">Lire sur CCEL</string>
+    <string name="sermons_none">Pas encore de sermons sur %1$s.</string>
+    <string name="sermons_none_lang">Pas encore de sermons sur %1$s dans votre langue. Activez « Sermons dans d’autres langues » pour voir les autres.</string>
+    <string name="sermons_all_langs">Sermons dans d’autres langues</string>
+    <string name="sermons_all_langs_hint">Afficher aussi les sermons qui ne sont pas dans votre langue</string>
+    <string name="sermons_no">N° %1$s</string>
+    <string name="sermons_read_english">Lire en anglais</string>
+    <string name="sermons_read_translation">Lire la traduction</string>
+    <string name="sermons_also_in">Aussi en</string>
+    <string name="sermons_preachers">Prédicateurs</string>
+    <string name="sermons_preachers_summary">Qui ils étaient, avec leurs portraits</string>
+    <string name="sermons_commentators_summary">Les commentaires de l’onglet Bible et leurs auteurs</string>
+    <string name="sermons_packs">Téléchargements de sermons</string>
+    <string name="sermons_packs_summary">Les sermons de chaque prédicateur, et les sermons traduits, à lire hors ligne</string>
+    <string name="sermons_packs_intro">Les listes de sermons d’abord ; téléchargez ensuite les sermons que vous voulez lire hors ligne. Les gros téléchargements attendent le Wi‑Fi, sauf si vous autorisez les données mobiles dans Téléchargements et stockage.</string>
+    <string name="sermons_packs_none">La liste des téléchargements de sermons n’est pas encore sur cet appareil. Connectez-vous à Internet et rouvrez cette page.</string>
+    <string name="sermons_installed">Sur cet appareil</string>
+    <string name="sermons_bio_missing">Pas encore de biographie pour cette page.</string>
+    <plurals name="sermons_count">
+        <item quantity="one">%d sermon</item>
+        <item quantity="many">%d sermons</item>
+        <item quantity="other">%d sermons</item>
+    </plurals>
+</resources>

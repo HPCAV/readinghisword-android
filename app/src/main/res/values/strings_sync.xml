@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Sync through the reader's own folder, and saving several packs to one file (Phase 5). English only for now;
-     other languages fall back to English. -->
+<!-- Sync through the reader's own folder, and saving several packs to one file (Phase 5). Translations in values-*/strings_sync.xml
+     (docs/i18n-review.md). -->
 <resources>
     <string name="sync_h">Sync between your devices</string>
     <string name="sync_p">Keep your notes, highlights, read lessons and plans the same on your phones and tablets through a folder you choose: in Google Drive, Dropbox, OneDrive, Nextcloud, a Syncthing folder or a memory card. Each device keeps its own file there. Nothing goes anywhere else.</string>

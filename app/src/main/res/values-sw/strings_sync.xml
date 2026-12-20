@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sync.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sync_h">Sawazisha kati ya vifaa vyako</string>
+    <string name="sync_p">Weka madokezo, alama za rangi, masomo uliyosoma na mipango yako sawa kwenye simu na tableti zako kupitia folda unayochagua: katika Google Drive, Dropbox, OneDrive, Nextcloud, folda ya Syncthing au kadi ya kumbukumbu. Kila kifaa huweka faili yake humo. Hakuna kinachoenda mahali pengine.</string>
+    <string name="sync_choose">Chagua folda ya kusawazisha</string>
+    <string name="sync_change">Badilisha folda</string>
+    <string name="sync_folder">Folda: %1$s</string>
+    <string name="sync_folder_unnamed">folda uliyochagua</string>
+    <string name="sync_now">Sawazisha sasa</string>
+    <string name="sync_running">Inasawazisha…</string>
+    <string name="sync_last">Ilisawazishwa mwisho %1$s</string>
+    <string name="sync_never">Bado haijasawazishwa.</string>
+    <string name="sync_changes">Kutoka vifaa vyako vingine: Mpya: %1$d · Zilizosasishwa: %2$d · Zilizofutwa: %3$d</string>
+    <string name="sync_stop">Acha kusawazisha</string>
+    <string name="sync_stop_q">Kuacha kusawazisha na folda hii? Faili zinabaki kwenye folda, na data yako inabaki kwenye kifaa hiki.</string>
+    <string name="sync_protect">Linda faili za kusawazisha kwa kaulisiri</string>
+    <string name="sync_protect_p">Tumia kaulisiri ileile kwenye kila kifaa. Inabaki kwenye kifaa hiki na haiandikwi kamwe kwenye folda. Bila hiyo faili haziwezi kusomwa.</string>
+    <string name="sync_protected">Faili za kusawazisha zimelindwa kwa kaulisiri.</string>
+    <string name="sync_change_pass">Badilisha kaulisiri</string>
+    <string name="sync_remove_pass">Ondoa kaulisiri</string>
+    <string name="sync_save_pass">Hifadhi</string>
+    <string name="sync_err_access">Programu haiwezi tena kufungua folda ya kusawazisha. Ichague tena.</string>
+    <string name="sync_err_unreachable">Folda ya kusawazisha haikufikiwa kwa sasa. Data yako iko salama kwenye kifaa hiki; programu itajaribu tena.</string>
+    <string name="sync_err_need_pass">Baadhi ya faili kwenye folda zimelindwa kwa kaulisiri. Iweke hapa ili kuzileta.</string>
+    <string name="sync_err_wrong_pass">Faili kutoka kifaa kingine imelindwa kwa kaulisiri tofauti. Tumia kaulisiri ileile kwenye kila kifaa.</string>
+    <string name="sync_err_damaged">Faili moja kwenye folda haikuweza kusomwa na imerukwa. Kusawazisha tena kwenye kifaa hicho kutaiandika upya.</string>
+    <string name="pack_export_many">Hifadhi vifurushi kwenye faili moja…</string>
+    <string name="pack_export_many_p">Chagua vifurushi vya kuweka kwenye faili moja ya .rhwpack. Kwenye kifaa kingine, ifungue kwa “Leta faili ya kifurushi” — hakuna intaneti inayohitajika.</string>
+    <string name="pack_export_many_btn">Hifadhi</string>
+</resources>

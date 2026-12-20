@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_words.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="words_study_needed">Bản song ngữ đối chiếu cho %1$s (các từ Hê-bơ-rơ hoặc Hy Lạp dưới mỗi câu, kèm nghĩa và phân tích ngữ pháp) đi kèm dữ liệu học của nó.</string>
+    <string name="words_download_study">Tải dữ liệu học cho %1$s (%2$s)</string>
+    <string name="words_download_study_nosize">Tải dữ liệu học cho %1$s</string>
+    <string name="words_words_needed">Từ điển, bảng tra từ và cách dùng của mỗi từ đi kèm phần nghiên cứu từ.</string>
+    <string name="words_download_words">Tải phần nghiên cứu từ (%1$s)</string>
+    <string name="words_download_words_nosize">Tải phần nghiên cứu từ</string>
+    <string name="words_audio_needed">Phát âm thu sẵn của mỗi từ là một gói tải riêng; trong lúc chờ, giọng đọc của thiết bị sẽ đọc từ đó.</string>
+    <string name="words_download_audio">Tải phát âm (%1$s)</string>
+    <string name="words_download_audio_nosize">Tải phát âm</string>
+    <string name="words_hide_interlinear">Tắt song ngữ đối chiếu</string>
+    <string name="words_pick">Chạm vào một từ để xem từ điển, bảng tra từ và cách dùng.</string>
+</resources>

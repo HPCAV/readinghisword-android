@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_passage.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="passage_study_x">%1$s 공부하기</string>
+    <string name="passage_tab_dick">딕 클라크</string>
+    <string name="passage_tab_dict">사전</string>
+    <string name="passage_tab_topics">주제</string>
+    <string name="passage_tab_images">그림</string>
+    <string name="passage_chapter">장</string>
+    <string name="passage_this_verse">이 절</string>
+    <string name="passage_pick_verse">위에서 절을 고르세요.</string>
+    <string name="passage_download_study">%1$s 공부 팩 내려받기(%2$s)</string>
+    <string name="passage_download_study_nosize">%1$s 공부 팩 내려받기</string>
+    <string name="passage_download_dict">성경 사전 내려받기(%1$s)</string>
+    <string name="passage_download_dict_nosize">성경 사전 내려받기</string>
+    <string name="passage_download_topics">네이브 주제와 사복음서 대조 내려받기(%1$s)</string>
+    <string name="passage_download_topics_nosize">네이브 주제와 사복음서 대조 내려받기</string>
+    <string name="passage_download_images">%1$s 그림 내려받기(%2$s)</string>
+    <string name="passage_download_images_nosize">%1$s 그림 내려받기</string>
+    <string name="passage_needs_study">%1$s의 주석과 관주는 공부 팩에 들어 있는데, 아직 이 기기에 없습니다.</string>
+    <string name="passage_needs_dict">Easton, Smith, ISBE 사전은 한 번에 내려받는데, 아직 이 기기에 없습니다.</string>
+    <string name="passage_needs_topics">네이브 주제와 사복음서 대조는 한 번에 내려받는데, 아직 이 기기에 없습니다.</string>
+    <string name="passage_needs_images">%1$s의 교육용 그림이 아직 이 기기에 없습니다.</string>
+    <string name="passage_queued">대기 중입니다. 내려받기에서 모바일 데이터를 허용하지 않으면 큰 파일은 Wi‑Fi를 기다립니다.</string>
+    <string name="passage_downloading">내려받는 중… %1$d%%</string>
+    <string name="passage_download_failed">내려받기가 끝나지 않았습니다. 다시 시도하세요.</string>
+    <string name="passage_no_dict_words">이 절의 단어에 대한 사전 항목이 없습니다.</string>
+    <string name="passage_no_topics">이 절에 대한 주제가 없습니다.</string>
+    <string name="passage_no_images">이 구절들에 대한 그림이 없습니다.</string>
+    <string name="passage_all_words">모든 단어</string>
+    <string name="passage_all_topics">모든 주제</string>
+    <string name="passage_open_lesson">공과 열기</string>
+    <string name="passage_public_domain">퍼블릭 도메인</string>
+    <string name="passage_nave_license">Nave’s Topical Bible(1896) · 퍼블릭 도메인</string>
+    <string name="passage_harmony_section">§%1$s %2$s</string>
+</resources>

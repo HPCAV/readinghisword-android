@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_passage.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="passage_study_x">%1$s نى ئۆگىنىش</string>
+    <string name="passage_tab_dick">Dick Clark</string>
+    <string name="passage_tab_dict">لۇغەت</string>
+    <string name="passage_tab_topics">تېمىلار</string>
+    <string name="passage_tab_images">رەسىملەر</string>
+    <string name="passage_chapter">باب</string>
+    <string name="passage_this_verse">بۇ ئايەت</string>
+    <string name="passage_pick_verse">يۇقىرىدىن بىر ئايەت تاللاڭ.</string>
+    <string name="passage_download_study">%1$s نىڭ ئۆگىنىش بوغچىسىنى چۈشۈرۈش (%2$s)</string>
+    <string name="passage_download_study_nosize">%1$s نىڭ ئۆگىنىش بوغچىسىنى چۈشۈرۈش</string>
+    <string name="passage_download_dict">مۇقەددەس كىتاب لۇغەتلىرىنى چۈشۈرۈش (%1$s)</string>
+    <string name="passage_download_dict_nosize">مۇقەددەس كىتاب لۇغەتلىرىنى چۈشۈرۈش</string>
+    <string name="passage_download_topics">Nave تېمىلىرى ۋە ماسلىقنى چۈشۈرۈش (%1$s)</string>
+    <string name="passage_download_topics_nosize">Nave تېمىلىرى ۋە ماسلىقنى چۈشۈرۈش</string>
+    <string name="passage_download_images">%1$s نىڭ رەسىملىرىنى چۈشۈرۈش (%2$s)</string>
+    <string name="passage_download_images_nosize">%1$s نىڭ رەسىملىرىنى چۈشۈرۈش</string>
+    <string name="passage_needs_study">%1$s نىڭ تەپسىرلىرى ۋە قايتۇرما نەقىللىرى ئۇنىڭ ئۆگىنىش بوغچىسىدا كېلىدۇ، ئۇ تېخى بۇ ئۈسكۈنىدە يوق.</string>
+    <string name="passage_needs_dict">Easton، Smith ۋە ISBE لۇغەتلىرى بىر چۈشۈرۈشتە كېلىدۇ، ئۇ تېخى بۇ ئۈسكۈنىدە يوق.</string>
+    <string name="passage_needs_topics">Nave تېمىلىرى ۋە تۆت ئىنجىلنىڭ ماسلىقى بىر چۈشۈرۈشتە كېلىدۇ، ئۇ تېخى بۇ ئۈسكۈنىدە يوق.</string>
+    <string name="passage_needs_images">%1$s نىڭ ئوقۇتۇش رەسىملىرى تېخى بۇ ئۈسكۈنىدە يوق.</string>
+    <string name="passage_queued">ئۆچرەتتە. چۈشۈرۈلگەنلەردە كۆچمە سانلىق مەلۇماتقا يول قويۇلمىسا، چوڭ چۈشۈرۈشلەر Wi‑Fi نى كۈتىدۇ.</string>
+    <string name="passage_downloading">چۈشۈرۈۋاتىدۇ… %1$d%%</string>
+    <string name="passage_download_failed">چۈشۈرۈش تاماملانمىدى. قايتا سىناڭ.</string>
+    <string name="passage_no_dict_words">بۇ ئايەتتىكى سۆزلەرگە لۇغەت ماددىسى يوق.</string>
+    <string name="passage_no_topics">بۇ ئايەتكە تېما يوق.</string>
+    <string name="passage_no_images">بۇ ئايەتلەرگە رەسىم يوق.</string>
+    <string name="passage_all_words">بارلىق سۆزلەر</string>
+    <string name="passage_all_topics">بارلىق تېمىلار</string>
+    <string name="passage_open_lesson">دەرسنى ئېچىش</string>
+    <string name="passage_public_domain">ئاممىۋى مۈلۈك</string>
+    <string name="passage_nave_license">Nave’s Topical Bible (1896) · ئاممىۋى مۈلۈك</string>
+    <string name="passage_harmony_section">§%1$s %2$s</string>
+</resources>

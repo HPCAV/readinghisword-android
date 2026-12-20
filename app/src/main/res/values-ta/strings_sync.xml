@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sync.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sync_h">உங்கள் சாதனங்களுக்கு இடையே ஒத்திசை</string>
+    <string name="sync_p">நீங்கள் தேர்ந்தெடுக்கும் ஒரு கோப்புறை மூலம் உங்கள் தொலைபேசிகளிலும் டேப்லெட்டுகளிலும் குறிப்புகள், வண்ணக்குறிகள், வாசித்த பாடங்கள், திட்டங்களை ஒரே மாதிரி வைத்திருங்கள்: Google Drive, Dropbox, OneDrive, Nextcloud, Syncthing கோப்புறை அல்லது மெமரி கார்டு. ஒவ்வொரு சாதனமும் அங்கே தன் சொந்தக் கோப்பை வைக்கும். வேறு எங்கும் எதுவும் போகாது.</string>
+    <string name="sync_choose">ஒத்திசைவுக் கோப்புறையைத் தேர்ந்தெடு</string>
+    <string name="sync_change">கோப்புறையை மாற்று</string>
+    <string name="sync_folder">கோப்புறை: %1$s</string>
+    <string name="sync_folder_unnamed">நீங்கள் தேர்ந்தெடுத்த கோப்புறை</string>
+    <string name="sync_now">இப்போது ஒத்திசை</string>
+    <string name="sync_running">ஒத்திசைக்கிறது…</string>
+    <string name="sync_last">கடைசியாக ஒத்திசைத்தது %1$s</string>
+    <string name="sync_never">இன்னும் ஒத்திசைக்கப்படவில்லை.</string>
+    <string name="sync_changes">உங்கள் பிற சாதனங்களிலிருந்து: புதியவை: %1$d · புதுப்பித்தவை: %2$d · நீக்கியவை: %3$d</string>
+    <string name="sync_stop">ஒத்திசைவை நிறுத்து</string>
+    <string name="sync_stop_q">இந்தக் கோப்புறையுடன் ஒத்திசைவை நிறுத்தவா? கோப்புகள் கோப்புறையிலேயே இருக்கும், உங்கள் தரவு இந்தச் சாதனத்திலேயே இருக்கும்.</string>
+    <string name="sync_protect">ஒத்திசைவுக் கோப்புகளைக் கடவுச்சொற்றொடரால் பாதுகா</string>
+    <string name="sync_protect_p">எல்லாச் சாதனங்களிலும் ஒரே கடவுச்சொற்றொடரைப் பயன்படுத்துங்கள். அது இந்தச் சாதனத்திலேயே இருக்கும், கோப்புறையில் ஒருபோதும் எழுதப்படாது. அது இல்லாமல் கோப்புகளை வாசிக்க முடியாது.</string>
+    <string name="sync_protected">ஒத்திசைவுக் கோப்புகள் கடவுச்சொற்றொடரால் பாதுகாக்கப்பட்டுள்ளன.</string>
+    <string name="sync_change_pass">கடவுச்சொற்றொடரை மாற்று</string>
+    <string name="sync_remove_pass">கடவுச்சொற்றொடரை நீக்கு</string>
+    <string name="sync_save_pass">சேமி</string>
+    <string name="sync_err_access">ஆப்பால் இனி ஒத்திசைவுக் கோப்புறையைத் திறக்க முடியவில்லை. அதை மீண்டும் தேர்ந்தெடுங்கள்.</string>
+    <string name="sync_err_unreachable">இப்போது ஒத்திசைவுக் கோப்புறையை அணுக முடியவில்லை. உங்கள் தரவு இந்தச் சாதனத்தில் பாதுகாப்பாக உள்ளது; ஆப் மீண்டும் முயலும்.</string>
+    <string name="sync_err_need_pass">கோப்புறையில் சில கோப்புகள் கடவுச்சொற்றொடரால் பாதுகாக்கப்பட்டுள்ளன. அவற்றைக் கொண்டுவர அதை இங்கே உள்ளிடுங்கள்.</string>
+    <string name="sync_err_wrong_pass">வேறொரு சாதனத்தின் கோப்பு வேறு கடவுச்சொற்றொடரால் பாதுகாக்கப்பட்டுள்ளது. எல்லாச் சாதனங்களிலும் ஒரே கடவுச்சொற்றொடரைப் பயன்படுத்துங்கள்.</string>
+    <string name="sync_err_damaged">கோப்புறையில் ஒரு கோப்பை வாசிக்க முடியாததால் தவிர்க்கப்பட்டது. அந்தச் சாதனத்தில் மீண்டும் ஒத்திசைத்தால் அது புதிதாக எழுதப்படும்.</string>
+    <string name="pack_export_many">தொகுப்புகளை ஒரே கோப்பில் சேமி…</string>
+    <string name="pack_export_many_p">ஒரு .rhwpack கோப்பில் வைக்க வேண்டிய தொகுப்புகளைத் தேர்ந்தெடுங்கள். வேறொரு சாதனத்தில் அதை “தொகுப்புக் கோப்பை இறக்குமதி செய்” மூலம் திறங்கள் — இணையம் தேவையில்லை.</string>
+    <string name="pack_export_many_btn">சேமி</string>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sermons.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sermons_summary">성경 각 권에 대한 고전 설교와 설교자들의 생애</string>
+    <string name="sermons_intro">수 세기에 걸쳐 성경을 두고 전하고 쓴 설교와 편지입니다. 책을 고른 다음 장을 고르세요.</string>
+    <string name="sermons_index_missing">본문별 설교 목록이 아직 이 기기에 없습니다.</string>
+    <string name="sermons_index_download">설교 목록 내려받기</string>
+    <string name="sermons_pack_download">%1$s 설교 내려받기</string>
+    <string name="sermons_lang_download">%1$s 설교 내려받기</string>
+    <string name="sermons_bios_download">설교자와 주석가 전기 내려받기</string>
+    <string name="sermons_with_size">%1$s(%2$s)</string>
+    <string name="sermons_queued">대기 중입니다. 네트워크가 허락할 때 내려받습니다. 내려받기 및 저장공간을 참고하세요.</string>
+    <string name="sermons_feed_offline">내려받기 목록에 연결할 수 없습니다. 인터넷에 연결한 뒤 다시 시도하세요.</string>
+    <string name="sermons_not_here">이 설교는 아직 이 기기에 없습니다.</string>
+    <string name="sermons_not_downloaded">내려받지 않음</string>
+    <string name="sermons_ccel_note">이 설교는 Christian Classics Ethereal Library(CCEL) 웹사이트에서 읽습니다. 앱에는 저장되지 않습니다.</string>
+    <string name="sermons_open_ccel">CCEL에서 읽기</string>
+    <string name="sermons_none">아직 %1$s에 대한 설교가 없습니다.</string>
+    <string name="sermons_none_lang">아직 %1$s에 대한 설교가 사용하시는 언어로는 없습니다. 나머지를 보려면 ‘다른 언어의 설교’를 켜세요.</string>
+    <string name="sermons_all_langs">다른 언어의 설교</string>
+    <string name="sermons_all_langs_hint">사용하시는 언어가 아닌 설교도 목록에 표시</string>
+    <string name="sermons_no">%1$s번</string>
+    <string name="sermons_read_english">영어로 읽기</string>
+    <string name="sermons_read_translation">번역문 읽기</string>
+    <string name="sermons_also_in">다른 언어</string>
+    <string name="sermons_preachers">설교자</string>
+    <string name="sermons_preachers_summary">그들이 누구였는지, 초상과 함께</string>
+    <string name="sermons_commentators_summary">성경 탭의 주석과 그 저자들</string>
+    <string name="sermons_packs">설교 내려받기</string>
+    <string name="sermons_packs_summary">설교자별 설교와 번역된 설교를 오프라인에서 읽기</string>
+    <string name="sermons_packs_intro">먼저 설교 목록을 받은 다음, 오프라인에서 읽을 설교를 내려받으세요. 내려받기 및 저장공간에서 모바일 데이터를 허용하지 않으면 큰 파일은 Wi‑Fi를 기다립니다.</string>
+    <string name="sermons_packs_none">설교 내려받기 목록이 아직 이 기기에 없습니다. 인터넷에 연결한 뒤 이 페이지를 다시 여세요.</string>
+    <string name="sermons_installed">이 기기에 있음</string>
+    <string name="sermons_bio_missing">이 페이지에는 아직 전기가 없습니다.</string>
+    <plurals name="sermons_count">
+        <item quantity="other">설교 %d편</item>
+    </plurals>
+</resources>

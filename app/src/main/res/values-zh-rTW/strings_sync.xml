@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sync.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sync_h">在您的裝置之間同步</string>
+    <string name="sync_p">透過您選擇的資料夾，讓手機和平板上的筆記、標記、已讀課程和計畫保持一致：可以是 Google Drive、Dropbox、OneDrive、Nextcloud、Syncthing 資料夾或儲存卡。每部裝置在那裡儲存自己的檔案。資料不會去往其他任何地方。</string>
+    <string name="sync_choose">選擇同步資料夾</string>
+    <string name="sync_change">更換資料夾</string>
+    <string name="sync_folder">資料夾：%1$s</string>
+    <string name="sync_folder_unnamed">您選擇的資料夾</string>
+    <string name="sync_now">立即同步</string>
+    <string name="sync_running">正在同步…</string>
+    <string name="sync_last">上次同步：%1$s</string>
+    <string name="sync_never">尚未同步。</string>
+    <string name="sync_changes">來自您的其他裝置：新增：%1$d · 更新：%2$d · 刪除：%3$d</string>
+    <string name="sync_stop">停止同步</string>
+    <string name="sync_stop_q">停止與此資料夾同步？檔案仍留在資料夾中，您的資料仍留在這部裝置上。</string>
+    <string name="sync_protect">用密碼短語保護同步檔案</string>
+    <string name="sync_protect_p">請在每部裝置上使用相同的密碼短語。它只儲存在這部裝置上，絕不會寫入資料夾。沒有它，檔案無法讀取。</string>
+    <string name="sync_protected">同步檔案已用密碼短語保護。</string>
+    <string name="sync_change_pass">更改密碼短語</string>
+    <string name="sync_remove_pass">移除密碼短語</string>
+    <string name="sync_save_pass">儲存</string>
+    <string name="sync_err_access">App 已無法開啟同步資料夾。請重新選擇。</string>
+    <string name="sync_err_unreachable">暫時無法存取同步資料夾。您的資料在這部裝置上是安全的；App 會再次嘗試。</string>
+    <string name="sync_err_need_pass">資料夾中有些檔案受密碼短語保護。請在此輸入密碼短語以匯入它們。</string>
+    <string name="sync_err_wrong_pass">來自另一部裝置的檔案使用了不同的密碼短語。請在每部裝置上使用相同的密碼短語。</string>
+    <string name="sync_err_damaged">資料夾中有一個檔案無法讀取，已跳過。在那部裝置上再次同步會重寫它。</string>
+    <string name="pack_export_many">將多個資源包儲存到一個檔案…</string>
+    <string name="pack_export_many_p">選擇要放進一個 .rhwpack 檔案的資源包。在另一部裝置上用「匯入資源包檔案」開啟它——無需聯網。</string>
+    <string name="pack_export_many_btn">儲存</string>
+</resources>

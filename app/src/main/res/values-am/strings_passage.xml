@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_passage.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="passage_study_x">%1$sን ያጥኑ</string>
+    <string name="passage_tab_dick">ዲክ ክላርክ</string>
+    <string name="passage_tab_dict">መዝገበ ቃላት</string>
+    <string name="passage_tab_topics">ርዕሶች</string>
+    <string name="passage_tab_images">ሥዕሎች</string>
+    <string name="passage_chapter">ምዕራፍ</string>
+    <string name="passage_this_verse">ይህ ቁጥር</string>
+    <string name="passage_pick_verse">ከላይ አንድ ቁጥር ይምረጡ።</string>
+    <string name="passage_download_study">የ%1$s የጥናት ጥቅል ያውርዱ (%2$s)</string>
+    <string name="passage_download_study_nosize">የ%1$s የጥናት ጥቅል ያውርዱ</string>
+    <string name="passage_download_dict">የመጽሐፍ ቅዱስ መዝገበ ቃላትን ያውርዱ (%1$s)</string>
+    <string name="passage_download_dict_nosize">የመጽሐፍ ቅዱስ መዝገበ ቃላትን ያውርዱ</string>
+    <string name="passage_download_topics">የኔቭ ርዕሶችንና የወንጌላት ስምምነትን ያውርዱ (%1$s)</string>
+    <string name="passage_download_topics_nosize">የኔቭ ርዕሶችንና የወንጌላት ስምምነትን ያውርዱ</string>
+    <string name="passage_download_images">የ%1$s ሥዕሎችን ያውርዱ (%2$s)</string>
+    <string name="passage_download_images_nosize">የ%1$s ሥዕሎችን ያውርዱ</string>
+    <string name="passage_needs_study">የ%1$s ማብራሪያዎችና ተዛማጅ ጥቅሶች በጥናት ጥቅሉ ውስጥ ይመጣሉ፤ እሱ ገና በዚህ መሣሪያ ላይ የለም።</string>
+    <string name="passage_needs_dict">የኢስተን፣ የስሚዝ እና የISBE መዝገበ ቃላት በአንድ ማውረድ ይመጣሉ፤ እሱ ገና በዚህ መሣሪያ ላይ የለም።</string>
+    <string name="passage_needs_topics">የኔቭ ርዕሶችና የወንጌላት ስምምነት በአንድ ማውረድ ይመጣሉ፤ እሱ ገና በዚህ መሣሪያ ላይ የለም።</string>
+    <string name="passage_needs_images">የ%1$s የማስተማሪያ ሥዕሎች ገና በዚህ መሣሪያ ላይ የሉም።</string>
+    <string name="passage_queued">በወረፋ ላይ። በወረዱት ውስጥ የሞባይል ዳታ ካልተፈቀደ ትልልቅ ማውረዶች Wi‑Fiን ይጠብቃሉ።</string>
+    <string name="passage_downloading">በማውረድ ላይ… %1$d%%</string>
+    <string name="passage_download_failed">ማውረዱ አልተጠናቀቀም። እንደገና ይሞክሩ።</string>
+    <string name="passage_no_dict_words">ለዚህ ቁጥር ቃላት የመዝገበ ቃላት ግቤቶች የሉም።</string>
+    <string name="passage_no_topics">ለዚህ ቁጥር ርዕሶች የሉም።</string>
+    <string name="passage_no_images">ለእነዚህ ቁጥሮች ሥዕሎች የሉም።</string>
+    <string name="passage_all_words">ሁሉም ቃላት</string>
+    <string name="passage_all_topics">ሁሉም ርዕሶች</string>
+    <string name="passage_open_lesson">ትምህርቱን ክፈት</string>
+    <string name="passage_public_domain">የሕዝብ ንብረት</string>
+    <string name="passage_nave_license">Nave’s Topical Bible (1896) · የሕዝብ ንብረት</string>
+    <string name="passage_harmony_section">§%1$s %2$s</string>
+</resources>
