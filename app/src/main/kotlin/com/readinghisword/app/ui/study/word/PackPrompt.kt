@@ -27,6 +27,7 @@ import com.readinghisword.core.content.ContentEngine
 import com.readinghisword.core.content.ManifestPack
 import com.readinghisword.core.content.PackWork
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
@@ -44,12 +45,13 @@ fun MissingPackCard(
     extra: @Composable () -> Unit = {},
 ) {
     val context = LocalContext.current
-    val engine = remember { ContentEngine.get(context) }
+    // The engine needs WorkManager, which is always there in the app (androidx.startup); without it (some tests) the card only informs.
+    val engine = remember { runCatching { ContentEngine.get(context) }.getOrNull() }
     val offer by produceState<ManifestPack?>(null, packId) {
-        value = withContext(Dispatchers.IO) { runCatching { engine.feed.cached()?.pack(packId) }.getOrNull() }
+        value = withContext(Dispatchers.IO) { runCatching { engine?.feed?.cached()?.pack(packId) }.getOrNull() }
     }
     val scope = rememberCoroutineScope()
-    val work by engine.work.collectAsState(initial = emptyList())
+    val work by remember(engine) { engine?.work ?: flowOf(emptyList()) }.collectAsState(initial = emptyList())
     val mine = work.lastOrNull { it.id == packId }
     Surface(
         shape = RoundedCornerShape(12.dp),
@@ -66,7 +68,7 @@ fun MissingPackCard(
                     if (mine?.state == WorkInfo.State.FAILED) {
                         Text(stringResource(R.string.pack_failed), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.error)
                     }
-                    FilledTonalButton(onClick = { scope.launch(Dispatchers.IO) { runCatching { queuePack(engine, packId, offer) } } }) { Text(label(size)) }
+                    FilledTonalButton(onClick = { if (engine != null) scope.launch(Dispatchers.IO) { runCatching { queuePack(engine, packId, offer) } } }, enabled = engine != null) { Text(label(size)) }
                 }
             }
             extra()
