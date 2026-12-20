@@ -2,6 +2,7 @@ package com.readinghisword.app
 
 import android.app.Application
 import com.readinghisword.app.content.ContentRepository
+import com.readinghisword.app.content.SermonPacks
 import com.readinghisword.app.settings.SettingsRepository
 import com.readinghisword.app.ui.Languages
 import com.readinghisword.app.update.BetaUpdates
@@ -26,6 +27,14 @@ class RhwApplication : Application() {
         super.onCreate()
         // Finish or roll back any pack swap that a kill interrupted, before anything reads content.
         Thread({ runCatching { contentEngine.recover() } }, "content-recover").start()
+    }
+
+    /**
+     * The feed's small `auto` sermon pack (the sermon lists, about 3 MB) for every reader, queued once through the
+     * content engine (see SermonPacks.queueAuto). Like [queueLanguagePacks], nothing happens while the feed can't be reached.
+     */
+    fun queueAutoPacks() {
+        appScope.launch { runCatching { SermonPacks(this@RhwApplication).queueAuto(contentEngine) } }
     }
 
     /** Website beta installs only: once a day, look for a newer beta (see BetaUpdates). */

@@ -269,6 +269,7 @@ fun ChapterScreen(
     onChapter: (String, Int) -> Unit,
     onBookPicker: (String) -> Unit,
     modifier: Modifier = Modifier,
+    onSermons: ((bookId: String, chapter: Int, verse: Int) -> Unit)? = null,
 ) {
     val app = rhwApp()
     val context = LocalContext.current
@@ -428,6 +429,14 @@ fun ChapterScreen(
                     }
                 }
             }
+            // Sermons on this chapter (ui/sermons).
+            if (onSermons != null) {
+                item(key = "sermons") {
+                    TextButton(onClick = { onSermons(bookId, chapter, 0) }, modifier = Modifier.padding(horizontal = 8.dp)) {
+                        Text(stringResource(R.string.site_sermons_on, "$bookName $chapter"))
+                    }
+                }
+            }
             item {
                 Row(Modifier.fillMaxWidth().padding(16.dp), horizontalArrangement = Arrangement.SpaceBetween) {
                     OutlinedButton(onClick = { onChapter(bookId, chapter - 1) }, enabled = chapter > 1) { Text(stringResource(R.string.site_prev_ch)) }
@@ -470,6 +479,9 @@ fun ChapterScreen(
                     TextButton(onClick = {
                         shareText(context, label, "“$text” — $label ($textId)\nhttps://readinghisword.com/study/#/${book.slug}/$chapter/$v")
                     }) { Text(stringResource(R.string.site_share)) }
+                    if (onSermons != null) {
+                        TextButton(onClick = { sheetFor = null; onSermons(bookId, chapter, v) }) { Text(stringResource(R.string.site_sermons)) }
+                    }
                 }
                 Text(stringResource(R.string.site_highlight), style = MaterialTheme.typography.titleMedium)
                 Row(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalAlignment = Alignment.CenterVertically) {
