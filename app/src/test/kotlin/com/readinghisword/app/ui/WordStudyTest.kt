@@ -1,5 +1,7 @@
 package com.readinghisword.app.ui
 
+import androidx.compose.ui.semantics.SemanticsActions
+import androidx.compose.ui.test.performSemanticsAction
 import android.annotation.SuppressLint
 import androidx.compose.ui.test.hasClickAction
 import androidx.compose.ui.test.hasContentDescription
@@ -107,7 +109,9 @@ class WordStudyTest : UiTestBase() {
             WorkManager.getInstance(app).getWorkInfosForUniqueWork("pack-study-john").get().isNotEmpty()
         }
         // Turning the interlinear off removes the prompt.
-        node(str(R.string.words_hide_interlinear)).performClick()
+        // The card re-lays out as the queued download reports progress, so use the click action, not a tap position.
+        compose.waitForIdle()
+        node(str(R.string.words_hide_interlinear)).performSemanticsAction(SemanticsActions.OnClick)
         // Checked on screen: the card and its button go away (the prefs object is per Application, and the
         // test's Application reference can differ from the screen's when classes share a JVM).
         compose.waitUntil(10_000) { compose.onAllNodes(hasText(str(R.string.words_hide_interlinear))).fetchSemanticsNodes().isEmpty() }
