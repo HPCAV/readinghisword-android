@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sermons and bios (Phase 7). English only for now; other languages fall back to English. The site's own
+     strings (site_sermons, site_sermons_on, site_sermons_else, site_letters_on, site_about_x…) are reused where they fit. -->
+<resources>
+    <string name="sermons_summary">Classic sermons on every book of the Bible, and the preachers’ lives</string>
+    <string name="sermons_intro">Sermons and letters preached and written on the Bible through the centuries. Choose a book, then a chapter.</string>
+    <string name="sermons_index_missing">The lists of sermons by passage aren’t on this device yet.</string>
+    <string name="sermons_index_download">Download the sermon lists</string>
+    <string name="sermons_pack_download">Download sermons by %1$s</string>
+    <string name="sermons_lang_download">Download sermons in %1$s</string>
+    <string name="sermons_bios_download">Download the preachers’ and commentators’ biographies</string>
+    <string name="sermons_with_size">%1$s (%2$s)</string>
+    <string name="sermons_queued">Queued. It downloads when the network allows; see Downloads &amp; storage.</string>
+    <string name="sermons_feed_offline">The list of downloads couldn’t be reached. Connect to the internet and try again.</string>
+    <string name="sermons_not_here">This sermon isn’t on this device yet.</string>
+    <string name="sermons_not_downloaded">Not downloaded</string>
+    <string name="sermons_ccel_note">This sermon is read on the website of the Christian Classics Ethereal Library (CCEL); it isn’t stored in the app.</string>
+    <string name="sermons_open_ccel">Read at CCEL</string>
+    <string name="sermons_none">No sermons on %1$s yet.</string>
+    <string name="sermons_none_lang">No sermons on %1$s in your language yet. Turn on “Sermons in other languages” to see the rest.</string>
+    <string name="sermons_all_langs">Sermons in other languages</string>
+    <string name="sermons_all_langs_hint">Also list the sermons that aren’t in your language</string>
+    <string name="sermons_no">No. %1$s</string>
+    <string name="sermons_read_english">Read in English</string>
+    <string name="sermons_read_translation">Read the translation</string>
+    <string name="sermons_also_in">Also in</string>
+    <string name="sermons_preachers">Preachers</string>
+    <string name="sermons_preachers_summary">Who they were, with their portraits</string>
+    <string name="sermons_commentators_summary">The commentaries in the Bible tab and their authors</string>
+    <string name="sermons_packs">Sermon downloads</string>
+    <string name="sermons_packs_summary">Each preacher’s sermons, and the translated sermons, to read offline</string>
+    <string name="sermons_packs_intro">The sermon lists come first; then download the sermons you want to read offline. Big downloads wait for Wi‑Fi unless you allow mobile data in Downloads &amp; storage.</string>
+    <string name="sermons_packs_none">The list of sermon downloads isn’t on this device yet. Connect to the internet and open this page again.</string>
+    <string name="sermons_installed">On this device</string>
+    <string name="sermons_bio_missing">There’s no biography for this page yet.</string>
+    <plurals name="sermons_count">
+        <item quantity="one">%d sermon</item>
+        <item quantity="other">%d sermons</item>
+    </plurals>
+</resources>

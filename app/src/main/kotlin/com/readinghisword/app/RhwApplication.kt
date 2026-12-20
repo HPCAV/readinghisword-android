@@ -4,6 +4,7 @@ import android.app.Activity
 import android.app.Application
 import android.os.Bundle
 import com.readinghisword.app.content.ContentRepository
+import com.readinghisword.app.content.SermonPacks
 import com.readinghisword.app.settings.SettingsRepository
 import com.readinghisword.app.ui.Languages
 import com.readinghisword.app.update.BetaUpdates
@@ -52,6 +53,14 @@ class RhwApplication : Application() {
         override fun onActivityPaused(activity: Activity) = Unit
         override fun onActivitySaveInstanceState(activity: Activity, outState: Bundle) = Unit
         override fun onActivityDestroyed(activity: Activity) = Unit
+    }
+
+    /**
+     * The feed's small `auto` sermon pack (the sermon lists, about 3 MB) for every reader, queued once through the
+     * content engine (see SermonPacks.queueAuto). Like [queueLanguagePacks], nothing happens while the feed can't be reached.
+     */
+    fun queueAutoPacks() {
+        appScope.launch { runCatching { SermonPacks(this@RhwApplication).queueAuto(contentEngine) } }
     }
 
     /** Website beta installs only: once a day, look for a newer beta (see BetaUpdates). */

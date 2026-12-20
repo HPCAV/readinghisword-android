@@ -29,6 +29,8 @@ import com.readinghisword.app.ui.more.LicensesScreen
 import com.readinghisword.app.ui.more.MoreScreen
 import com.readinghisword.app.ui.notes.NotesScreen
 import com.readinghisword.app.ui.notes.YourDataScreen
+import com.readinghisword.app.ui.sermons.SermonRoutes
+import com.readinghisword.app.ui.sermons.SermonRoutes.sermonGraph
 import com.readinghisword.app.ui.today.McheyneScreen
 import com.readinghisword.app.ui.today.PlanSetupScreen
 import com.readinghisword.app.ui.today.SeriesPlanScreen
@@ -194,6 +196,7 @@ private fun AppNavHost(nav: NavHostController) {
                 onBack = { nav.popBackStack() },
                 onChapter = { b, c -> nav.navigate(Routes.read(b, c)) { popUpTo(Routes.READ) { inclusive = true } } },
                 onBookPicker = { b -> nav.navigate(Routes.chapters(b)) },
+                onSermons = { b, c, v -> nav.navigate(SermonRoutes.list(b, c, v)) },
             )
         }
         composable(Routes.NOTES) {
@@ -220,6 +223,7 @@ private fun AppNavHost(nav: NavHostController) {
                 onLicenses = { nav.navigate(Routes.LICENSES) },
                 onYourData = { nav.navigate(Routes.DATA_FROM_MORE) },
                 onMcheyne = { nav.navigate(Routes.MCHEYNE) },
+                onSermons = { nav.navigate(SermonRoutes.HOME) },
             )
         }
         composable(Routes.LANGUAGE) { LanguageScreen(onBack = { nav.popBackStack() }) }
@@ -227,5 +231,7 @@ private fun AppNavHost(nav: NavHostController) {
         composable(Routes.DOWNLOADS) { DownloadsScreen(onBack = { nav.popBackStack() }) }
         composable(Routes.ABOUT) { AboutScreen(onBack = { nav.popBackStack() }) }
         composable(Routes.LICENSES) { LicensesScreen(onBack = { nav.popBackStack() }) }
+        // Sermons and bios (Phase 7): ui/sermons/SermonRoutes.kt.
+        sermonGraph(nav, openPassage)
     }
 }
