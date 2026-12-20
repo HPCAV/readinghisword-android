@@ -37,6 +37,7 @@ import androidx.compose.material.icons.automirrored.filled.KeyboardArrowLeft
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Edit
+import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.Star
 import androidx.compose.material3.Button
@@ -269,6 +270,7 @@ fun ChapterScreen(
     onChapter: (String, Int) -> Unit,
     onBookPicker: (String) -> Unit,
     modifier: Modifier = Modifier,
+    onStudy: ((Int) -> Unit)? = null,
 ) {
     val app = rhwApp()
     val context = LocalContext.current
@@ -326,6 +328,12 @@ fun ChapterScreen(
     ) {
         RhwTopBar("$bookName $chapter", onBack = onBack, subtitle = chosen.joinToString(" · ") { abbr(it) }) {
             ReadingSizeButton()
+            // Passage study tools (commentaries, cross-references, Dick Clark on this passage…): ui/study/passage.
+            if (onStudy != null) {
+                IconButton(onClick = { onStudy(0) }) {
+                    Icon(Icons.Filled.Info, contentDescription = stringResource(R.string.site_study_helps))
+                }
+            }
             IconButton(onClick = { onChapter(bookId, chapter - 1) }, enabled = hasPrev) {
                 Icon(Icons.AutoMirrored.Filled.KeyboardArrowLeft, contentDescription = stringResource(R.string.site_prev_ch))
             }
@@ -470,6 +478,7 @@ fun ChapterScreen(
                     TextButton(onClick = {
                         shareText(context, label, "“$text” — $label ($textId)\nhttps://readinghisword.com/study/#/${book.slug}/$chapter/$v")
                     }) { Text(stringResource(R.string.site_share)) }
+                    if (onStudy != null) TextButton(onClick = { sheetFor = null; onStudy(v) }) { Text(stringResource(R.string.site_study_helps)) }
                 }
                 Text(stringResource(R.string.site_highlight), style = MaterialTheme.typography.titleMedium)
                 Row(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalAlignment = Alignment.CenterVertically) {

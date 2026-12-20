@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Passage study tools (Phase 6): English; other languages fall back to these until translated. -->
+<resources>
+    <string name="passage_study_x">Study %1$s</string>
+    <string name="passage_tab_dick">Dick Clark</string>
+    <string name="passage_tab_dict">Dictionary</string>
+    <string name="passage_tab_topics">Topics</string>
+    <string name="passage_tab_images">Pictures</string>
+    <string name="passage_chapter">Chapter</string>
+    <string name="passage_this_verse">This verse</string>
+    <string name="passage_pick_verse">Choose a verse above.</string>
+    <string name="passage_download_study">Download study pack for %1$s (%2$s)</string>
+    <string name="passage_download_study_nosize">Download study pack for %1$s</string>
+    <string name="passage_download_dict">Download the Bible dictionaries (%1$s)</string>
+    <string name="passage_download_dict_nosize">Download the Bible dictionaries</string>
+    <string name="passage_download_topics">Download Nave’s topics and the harmony (%1$s)</string>
+    <string name="passage_download_topics_nosize">Download Nave’s topics and the harmony</string>
+    <string name="passage_download_images">Download the pictures for %1$s (%2$s)</string>
+    <string name="passage_download_images_nosize">Download the pictures for %1$s</string>
+    <string name="passage_needs_study">Commentaries and cross-references for %1$s come in its study pack, which isn’t on this device yet.</string>
+    <string name="passage_needs_dict">Easton’s, Smith’s and the ISBE dictionaries come in one download, which isn’t on this device yet.</string>
+    <string name="passage_needs_topics">Nave’s topics and the Harmony of the Gospels come in one download, which isn’t on this device yet.</string>
+    <string name="passage_needs_images">The teaching pictures for %1$s aren’t on this device yet.</string>
+    <string name="passage_queued">Queued. Large downloads wait for Wi‑Fi unless mobile data is allowed in Downloads.</string>
+    <string name="passage_downloading">Downloading… %1$d%%</string>
+    <string name="passage_download_failed">The download didn’t finish. Try again.</string>
+    <string name="passage_no_dict_words">No dictionary entries for the words of this verse.</string>
+    <string name="passage_no_topics">No topics for this verse.</string>
+    <string name="passage_no_images">No pictures for these verses.</string>
+    <string name="passage_all_words">All words</string>
+    <string name="passage_all_topics">All topics</string>
+    <string name="passage_open_lesson">Open the lesson</string>
+    <string name="passage_public_domain">Public domain</string>
+    <string name="passage_nave_license">Nave’s Topical Bible (1896) · Public domain</string>
+    <string name="passage_harmony_section">§%1$s %2$s</string>
+</resources>
