@@ -1,109 +1,174 @@
 package com.readinghisword.app.ui.nav
 
-import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Icon
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.material3.adaptive.navigationsuite.NavigationSuiteScaffold
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.saveable.rememberSaveable
-import androidx.compose.runtime.setValue
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.semantics.LiveRegionMode
-import androidx.compose.ui.semantics.liveRegion
-import androidx.compose.ui.semantics.semantics
-import androidx.compose.ui.unit.dp
-import com.readinghisword.app.R
-import com.readinghisword.app.ui.Languages
-import com.readinghisword.core.ref.RefData
-import com.readinghisword.core.ref.RefParser
+import androidx.navigation.NavGraph.Companion.findStartDestination
+import androidx.navigation.NavHostController
+import androidx.navigation.NavType
+import androidx.navigation.compose.NavHost
+import androidx.navigation.compose.composable
+import androidx.navigation.compose.currentBackStackEntryAsState
+import androidx.navigation.compose.rememberNavController
+import androidx.navigation.navArgument
+import com.readinghisword.app.ui.bible.BibleHomeScreen
+import com.readinghisword.app.ui.bible.ChapterGridScreen
+import com.readinghisword.app.ui.bible.ChapterScreen
+import com.readinghisword.app.ui.common.rhwApp
+import com.readinghisword.app.ui.lessons.LessonScreen
+import com.readinghisword.app.ui.lessons.LessonsHomeScreen
+import com.readinghisword.app.ui.lessons.SeriesScreen
+import com.readinghisword.app.ui.more.AboutScreen
+import com.readinghisword.app.ui.more.LanguageScreen
+import com.readinghisword.app.ui.more.LicensesScreen
+import com.readinghisword.app.ui.more.MoreScreen
+import com.readinghisword.app.ui.notes.NotesScreen
+import com.readinghisword.app.ui.today.TodayScreen
+
+private object Routes {
+    const val TODAY = "today"
+    const val LESSONS = "lessons"
+    const val SERIES = "series/{slug}"
+    const val LESSON = "lesson/{id}"
+    const val BIBLE = "bible"
+    const val CHAPTERS = "chapters/{book}"
+    const val READ = "read/{book}/{chapter}?v={v}"
+    const val NOTES = "notes"
+    const val MORE = "more"
+    const val LANGUAGE = "more/language"
+    const val ABOUT = "more/about"
+    const val LICENSES = "more/licenses"
+
+    fun series(slug: String) = "series/$slug"
+    fun lesson(id: String) = "lesson/$id"
+    fun chapters(book: String) = "chapters/$book"
+    fun read(book: String, chapter: Int, v: Int = 0) = "read/$book/$chapter?v=$v"
+}
+
+private fun tabFor(route: String?): Destination = when {
+    route == null -> Destination.Today
+    route.startsWith("lesson") || route.startsWith("series") -> Destination.Lessons
+    route.startsWith("bible") || route.startsWith("chapters") || route.startsWith("read") -> Destination.Bible
+    route.startsWith("notes") -> Destination.Notes
+    route.startsWith("more") -> Destination.More
+    else -> Destination.Today
+}
+
+private fun rootFor(d: Destination) = when (d) {
+    Destination.Today -> Routes.TODAY
+    Destination.Lessons -> Routes.LESSONS
+    Destination.Bible -> Routes.BIBLE
+    Destination.Notes -> Routes.NOTES
+    Destination.More -> Routes.MORE
+}
 
 /**
- * Top level: bottom bar on phones, navigation rail on tablets (NavigationSuiteScaffold picks by window size).
- * Each destination is a placeholder in Phase 1; the Bible tab already has the passage box (core/ref).
+ * Top level: bottom bar on phones, navigation rail on tablets and Chromebooks (NavigationSuiteScaffold
+ * picks by window size). One back stack; each tab keeps its place when you switch away and back.
  */
 @Composable
 fun AppScaffold() {
-    var current by rememberSaveable { mutableStateOf(Destination.Today) }
+    val nav = rememberNavController()
+    val entry by nav.currentBackStackEntryAsState()
+    val current = tabFor(entry?.destination?.route)
     NavigationSuiteScaffold(
         navigationSuiteItems = {
             Destination.entries.forEach { d ->
                 item(
                     selected = d == current,
-                    onClick = { current = d },
+                    onClick = {
+                        if (d == current) {
+                            nav.popBackStack(rootFor(d), inclusive = false)
+                        } else {
+                            nav.navigate(rootFor(d)) {
+                                popUpTo(nav.graph.findStartDestination().id) { saveState = true }
+                                launchSingleTop = true
+                                restoreState = true
+                            }
+                        }
+                    },
                     icon = { Icon(d.icon, contentDescription = null) },
                     label = { Text(stringResource(d.label)) },
                 )
             }
         },
     ) {
-        when (current) {
-            Destination.Today -> TodayPlaceholder()
-            Destination.Bible -> PassageBoxScreen()
-            else -> Placeholder(stringResource(current.label))
+        AppNavHost(nav)
+    }
+}
+
+@Composable
+private fun AppNavHost(nav: NavHostController) {
+    val content = rhwApp().content
+    val openLesson: (String) -> Unit = { nav.navigate(Routes.lesson(it)) }
+    val openSeries: (String) -> Unit = { nav.navigate(Routes.series(it)) }
+    val openPassage: (String, Int, Int) -> Unit = { b, c, v -> nav.navigate(Routes.read(b, c, v)) }
+    NavHost(nav, startDestination = Routes.TODAY) {
+        composable(Routes.TODAY) {
+            TodayScreen(onLesson = openLesson, onChapter = { b, c -> openPassage(b, c, 0) }, onSeries = openSeries)
         }
-    }
-}
-
-@Composable
-private fun TodayPlaceholder() {
-    Column(
-        Modifier.fillMaxSize().padding(24.dp).verticalScroll(rememberScrollState()),
-        verticalArrangement = Arrangement.spacedBy(16.dp),
-    ) {
-        Text(stringResource(R.string.site_brand), style = MaterialTheme.typography.displaySmall, color = MaterialTheme.colorScheme.primary)
-        Text(stringResource(R.string.site_psalm), style = MaterialTheme.typography.bodyLarge)
-        Text(stringResource(R.string.site_psalm_cite), style = MaterialTheme.typography.labelMedium)
-        Text(stringResource(R.string.placeholder_coming), style = MaterialTheme.typography.bodyMedium)
-    }
-}
-
-@Composable
-private fun Placeholder(title: String) {
-    Column(Modifier.fillMaxSize().padding(24.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        Text(title, style = MaterialTheme.typography.headlineMedium)
-        Text(stringResource(R.string.placeholder_coming), style = MaterialTheme.typography.bodyMedium)
-    }
-}
-
-/** The study page's passage box: type a passage in any of the 25 languages and see what it opens. */
-@Composable
-private fun PassageBoxScreen() {
-    val context = LocalContext.current
-    val lang = remember { Languages.current(context) }
-    val data = remember { RefData.fromResource() }
-    val parser = remember { RefParser(data).apply { setLang(lang.code); setPsalm(data.psalmFor(lang.code)) } }
-    val books = remember { data.booksFor(lang.code) }
-    var text by rememberSaveable { mutableStateOf("") }
-    val result = remember(text) { if (text.isBlank()) null else parser.parse(text, books) }
-    Column(Modifier.fillMaxSize().padding(24.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
-        Text(stringResource(R.string.site_passage), style = MaterialTheme.typography.headlineMedium)
-        OutlinedTextField(
-            value = text,
-            onValueChange = { text = it },
-            singleLine = true,
-            label = { Text(stringResource(R.string.site_passage)) },
-            placeholder = { Text(stringResource(R.string.site_ref_ph)) },
-            modifier = Modifier.fillMaxWidth(),
-        )
-        if (result != null) {
-            Text(
-                if (result.ok) result.label.orEmpty() else listOfNotNull(result.msg, result.options?.joinToString(", "), result.suggest).joinToString(" "),
-                style = MaterialTheme.typography.titleLarge,
-                modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite },
+        composable(Routes.LESSONS) { LessonsHomeScreen(onSeries = openSeries, onLesson = openLesson, onPassage = openPassage) }
+        composable(Routes.SERIES, listOf(navArgument("slug") { type = NavType.StringType })) { e ->
+            SeriesScreen(e.arguments?.getString("slug").orEmpty(), onBack = { nav.popBackStack() }, onLesson = openLesson)
+        }
+        composable(Routes.LESSON, listOf(navArgument("id") { type = NavType.StringType })) { e ->
+            LessonScreen(
+                e.arguments?.getString("id").orEmpty(),
+                onBack = { nav.popBackStack() },
+                onLesson = { id ->
+                    nav.navigate(Routes.lesson(id)) { e.destination.route?.let { _ -> popUpTo(e.id) { inclusive = true } } }
+                },
+                onPassage = openPassage,
             )
         }
+        composable(Routes.BIBLE) { BibleHomeScreen(onBook = { nav.navigate(Routes.chapters(it)) }, onPassage = openPassage) }
+        composable(Routes.CHAPTERS, listOf(navArgument("book") { type = NavType.StringType })) { e ->
+            val book = e.arguments?.getString("book").orEmpty()
+            ChapterGridScreen(book, onBack = { nav.popBackStack() }, onChapter = { c -> nav.navigate(Routes.read(book, c)) })
+        }
+        composable(
+            Routes.READ,
+            listOf(
+                navArgument("book") { type = NavType.StringType },
+                navArgument("chapter") { type = NavType.IntType },
+                navArgument("v") { type = NavType.IntType; defaultValue = 0 },
+            ),
+        ) { e ->
+            val a = e.arguments
+            ChapterScreen(
+                bookId = a?.getString("book").orEmpty(),
+                chapter = a?.getInt("chapter") ?: 1,
+                verse = a?.getInt("v") ?: 0,
+                onBack = { nav.popBackStack() },
+                onChapter = { b, c -> nav.navigate(Routes.read(b, c)) { popUpTo(e.id) { inclusive = true } } },
+                onBookPicker = { b -> nav.navigate(Routes.chapters(b)) },
+            )
+        }
+        composable(Routes.NOTES) {
+            NotesScreen(onOpen = { m ->
+                when {
+                    m.key.startsWith("v:") -> {
+                        val parts = m.key.removePrefix("v:").split("/")
+                        val book = content.book(parts.getOrNull(0).orEmpty())
+                        if (book != null && parts.size == 3) openPassage(book.id, parts[1].toIntOrNull() ?: 1, parts[2].toIntOrNull() ?: 0)
+                    }
+                    m.key.startsWith("l:") -> openLesson(m.key.removePrefix("l:"))
+                    m.key.startsWith("o:") -> openLesson(m.key.removePrefix("o:").substringBefore(":"))
+                }
+            })
+        }
+        composable(Routes.MORE) {
+            MoreScreen(
+                onLanguage = { nav.navigate(Routes.LANGUAGE) },
+                onAbout = { nav.navigate(Routes.ABOUT) },
+                onLicenses = { nav.navigate(Routes.LICENSES) },
+            )
+        }
+        composable(Routes.LANGUAGE) { LanguageScreen(onBack = { nav.popBackStack() }) }
+        composable(Routes.ABOUT) { AboutScreen(onBack = { nav.popBackStack() }) }
+        composable(Routes.LICENSES) { LicensesScreen(onBack = { nav.popBackStack() }) }
     }
 }

@@ -30,10 +30,12 @@ android {
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
+        isCoreLibraryDesugaringEnabled = true   // java.time on Android 7
     }
 
     buildFeatures {
         compose = true
+        buildConfig = true
     }
 
     androidResources {
@@ -58,6 +60,7 @@ dependencies {
     implementation(libs.androidx.lifecycle.runtime.compose)
     implementation(libs.androidx.lifecycle.viewmodel.compose)
     implementation(libs.androidx.datastore.preferences)
+    implementation(libs.androidx.webkit)
     implementation(libs.kotlinx.serialization.json)
 
     implementation(platform(libs.compose.bom))
@@ -68,6 +71,8 @@ dependencies {
     implementation(libs.compose.adaptive.navigation.suite)
     implementation(libs.compose.ui.tooling.preview)
     debugImplementation(libs.compose.ui.tooling)
+
+    coreLibraryDesugaring(libs.desugar.jdk.libs)
 
     testImplementation(libs.junit4)
 }

@@ -5,4 +5,42 @@
     <string name="placeholder_coming">This part of the app is coming in a later phase.</string>
     <string name="first_run_privacy">Your notes stay on this device. No account. No tracking.</string>
     <string name="first_run_continue">Continue</string>
+    <string name="back">Back</string>
+    <string name="continue_reading">Continue reading</string>
+    <string name="newest_lesson">Newest lesson</string>
+    <string name="current_series">The series Dick is teaching now</string>
+    <string name="old_testament">Old Testament</string>
+    <string name="new_testament">New Testament</string>
+    <string name="chapter_n">Chapter %1$d</string>
+    <string name="copy">Copy</string>
+    <string name="copied">Copied</string>
+    <string name="open_in_bible">Open %1$s in the Bible</string>
+    <string name="lessons_on_book">Lessons on %1$s</string>
+    <string name="kjv_name">King James Version</string>
+    <string name="bible">Bible</string>
+    <string name="chapter_missing">This chapter isn’t on this device yet.</string>
+    <string name="outline_missing">This outline isn’t on this device yet.</string>
+    <string name="add_note">Add a note</string>
+    <string name="no_highlight">No highlight</string>
+    <string name="settings_language">Language</string>
+    <string name="licenses">Licenses</string>
+    <string name="privacy_title">Your data</string>
+    <string name="privacy_body">Your bookmarks, highlights, notes and reading history stay on this device. There is no account and no tracking, and the app sends nothing about you to anyone. Copies leave the device only when you export them. The app doesn’t use Google’s automatic backup, so export your notes before you change phones.</string>
+    <string name="about_body">Reading His Word is Dick Clark’s free library of verse-by-verse Sunday School lesson outlines, with the Bible and study tools around them. Everything the app and the website publish of their own is public domain (CC0 1.0): copy, print and share freely.</string>
+    <string name="licenses_body">The app’s code and text: public domain (CC0 1.0).
+
+Lesson outlines by Dick Clark: public domain (CC0 1.0).
+
+King James Version (1769): public domain.\n\nBerean Standard Bible: public domain (dedicated 2023).
+
+Maps and figures in the outlines: public domain unless the caption names another license.
+
+Libraries: AndroidX, Jetpack Compose, Kotlin and kotlinx.serialization (Apache License 2.0).</string>
+    <string name="export_done">Exported.</string>
+    <string name="import_failed">That file couldn’t be read.</string>
+    <string name="website">Website</string>
+    <string name="mark_unread">Mark as unread</string>
+    <string name="open_website">Open on the website</string>
+    <string name="lesson_n_of">Lesson %1$d of %2$d</string>
+    <string name="outline_link_external">Opens in your browser</string>
 </resources>

@@ -27,6 +27,8 @@ jobs:
           node tools/make-ref-golden.mjs tools/reference core/ref/src/test/resources/ref-golden.json
           node tools/export-strings.mjs tools/reference app/src/main/res
           git diff --exit-code -- core/ref/src/main/resources core/ref/src/test/resources app/src/main/res
+      - name: Bundled content from readinghisword.com (outlines, KJV, BSB, figures)
+        run: node tools/fetch-content.mjs app/src/main/assets/content
       - name: Unit tests, lint and debug build
         run: ./gradlew --no-daemon test :app:lintDebug :app:assembleDebug
       - name: Debug APK
