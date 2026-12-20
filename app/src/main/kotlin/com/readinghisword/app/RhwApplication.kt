@@ -4,6 +4,7 @@ import android.app.Application
 import com.readinghisword.app.content.ContentRepository
 import com.readinghisword.app.settings.SettingsRepository
 import com.readinghisword.app.ui.Languages
+import com.readinghisword.app.update.BetaUpdates
 import com.readinghisword.app.userdata.UserDataStore
 import com.readinghisword.core.content.ContentEngine
 import com.readinghisword.core.ref.RefData
@@ -18,12 +19,18 @@ class RhwApplication : Application() {
     val userData: UserDataStore by lazy { UserDataStore(this) }
     val refData: RefData by lazy { RefData.fromResource() }
     val contentEngine: ContentEngine by lazy { ContentEngine.get(this) }
+    val betaUpdates: BetaUpdates by lazy { BetaUpdates(this) }
     private val appScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
 
     override fun onCreate() {
         super.onCreate()
         // Finish or roll back any pack swap that a kill interrupted, before anything reads content.
         Thread({ runCatching { contentEngine.recover() } }, "content-recover").start()
+    }
+
+    /** Website beta installs only: once a day, look for a newer beta (see BetaUpdates). */
+    fun checkBetaUpdate() {
+        appScope.launch { runCatching { betaUpdates.check() } }
     }
 
     /**

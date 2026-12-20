@@ -53,7 +53,7 @@ class MainActivity : AppCompatActivity() {
                             false -> FirstRunScreen(onDone = { scope.launch { settings.setFirstRunDone() } })
                             true -> {
                                 // First launch in a language (and each launch until the feed answers): its outlines and Bible.
-                                LaunchedEffect(Unit) { app.queueLanguagePacks() }
+                                LaunchedEffect(Unit) { app.queueLanguagePacks(); app.checkBetaUpdate() }
                                 AppScaffold()
                             }
                         }

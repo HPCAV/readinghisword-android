@@ -52,6 +52,12 @@ fun MoreScreen(onLanguage: () -> Unit, onDisplay: () -> Unit, onDownloads: () ->
     val lang = remember { Languages.current(context) }
     Column(Modifier.fillMaxSize()) {
         RhwTopBar(stringResource(R.string.site_t_more))
+        val beta by rhwApp().betaUpdates.available.collectAsState()
+        beta?.let { u ->
+            Row(stringResource(R.string.beta_update_title), stringResource(R.string.beta_update_version, u.versionName)) {
+                context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(u.url)))
+            }
+        }
         Row(stringResource(R.string.settings_language), lang.name, onLanguage)
         Row(stringResource(R.string.display_title), stringResource(R.string.display_summary), onDisplay)
         Row(stringResource(R.string.downloads_title), stringResource(R.string.downloads_summary), onDownloads)

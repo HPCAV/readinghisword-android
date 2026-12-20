@@ -1,5 +1,9 @@
 package com.readinghisword.app.ui.today
 
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.collectAsState
+import android.net.Uri
+import android.content.Intent
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
@@ -46,6 +50,13 @@ fun TodayScreen(onLesson: (String) -> Unit, onChapter: (String, Int) -> Unit, on
         verticalArrangement = Arrangement.spacedBy(14.dp),
     ) {
         Text(stringResource(R.string.site_brand), style = MaterialTheme.typography.displaySmall, color = MaterialTheme.colorScheme.primary, modifier = Modifier.semantics { heading() })
+
+        val beta by app.betaUpdates.available.collectAsState()
+        beta?.let { u ->
+            Card(eyebrow = stringResource(R.string.beta_update_title), title = stringResource(R.string.beta_update_version, u.versionName), body = stringResource(R.string.beta_update_body)) {
+                context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(u.url)))
+            }
+        }
 
         val last = user.lastLesson?.let { content.lesson(it) }
         val lastBible = user.lastBible?.split(" ")?.takeIf { it.size == 2 }
