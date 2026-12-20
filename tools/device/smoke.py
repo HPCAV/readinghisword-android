@@ -83,11 +83,12 @@ def crashed():
 
 
 def main():
+    adb("wait-for-device", check=False)
     adb("logcat", "-c", check=False)
     adb("shell", "am", "start", "-W", "-n", f"{PKG}/com.readinghisword.app.MainActivity")
     time.sleep(3)
     shot("01-first-run")
-    tap(r"^Continue$")
+    tap(r"^Continue$", timeout=45)  # a cold emulator can take a while to draw the first frame
     time.sleep(2)
     shot("02-today")
     tap(r"^Lessons$", lowest=True)

@@ -14,3 +14,4 @@ keystore.properties
 # Content fetched at build time (tools/fetch-content.mjs)
 app/src/main/assets/content/
 tools/.cache/
+.content-cache/

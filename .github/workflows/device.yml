@@ -24,7 +24,7 @@ jobs:
           node-version: "22"
       - uses: gradle/actions/setup-gradle@v4
       - name: Bundled content
-        run: node tools/fetch-content.mjs app/src/main/assets/content
+        uses: ./.github/actions/content
       - name: Debug APK, and the shrunk release APK signed with the debug key (checks R8 at run time)
         run: |
           ./gradlew --no-daemon :app:assembleDebug :app:assembleRelease

@@ -85,7 +85,7 @@ jobs:
           echo "RHW_KEYSTORE_FILE=$RUNNER_TEMP/rhw-release.jks" >> "$GITHUB_ENV"
 
       - name: Bundled content from readinghisword.com
-        run: node tools/fetch-content.mjs app/src/main/assets/content
+        uses: ./.github/actions/content
 
       - name: Signed release APK
         env:

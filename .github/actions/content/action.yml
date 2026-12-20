@@ -1,0 +1,31 @@
+name: Bundled content
+description: >
+  Fetches the bundled content packs from readinghisword.com into app/src/main/assets/content. When the site
+  answers GitHub's machines with an HTML page instead of the feed (it sometimes does), uses the last content
+  that was fetched successfully, kept in the Actions cache, and says so in a warning.
+runs:
+  using: composite
+  steps:
+    - uses: actions/cache/restore@v4
+      with:
+        path: .content-cache
+        key: rhw-content-${{ github.run_id }}
+        restore-keys: rhw-content-
+    - shell: bash
+      run: |
+        out=app/src/main/assets/content
+        if node tools/fetch-content.mjs "$out"; then
+          rm -rf .content-cache && cp -r "$out" .content-cache
+          echo "RHW_CONTENT_FRESH=1" >> "$GITHUB_ENV"
+        elif [ -f .content-cache/bundled.json ]; then
+          echo "::warning::readinghisword.com did not serve the feed to this machine; using the content from the last successful fetch."
+          rm -rf "$out" && cp -r .content-cache "$out"
+        else
+          echo "::error::Could not fetch the content from readinghisword.com, and there is no earlier copy in the cache."
+          exit 1
+        fi
+    - if: env.RHW_CONTENT_FRESH == '1'
+      uses: actions/cache/save@v4
+      with:
+        path: .content-cache
+        key: rhw-content-${{ github.run_id }}
