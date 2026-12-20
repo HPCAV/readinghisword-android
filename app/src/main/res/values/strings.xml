@@ -27,15 +27,7 @@
     <string name="privacy_title">Your data</string>
     <string name="privacy_body">Your bookmarks, highlights, notes and reading history stay on this device. There is no account and no tracking, and the app sends nothing about you to anyone. Copies leave the device only when you export them. The app doesn’t use Google’s automatic backup, so export your notes before you change phones.</string>
     <string name="about_body">Reading His Word is Dick Clark’s free library of verse-by-verse Sunday School lesson outlines, with the Bible and study tools around them. Everything the app and the website publish of their own is public domain (CC0 1.0): copy, print and share freely.</string>
-    <string name="licenses_body">The app’s code and text: public domain (CC0 1.0).
-
-Lesson outlines by Dick Clark: public domain (CC0 1.0).
-
-King James Version (1769): public domain.\n\nBerean Standard Bible: public domain (dedicated 2023).
-
-Maps and figures in the outlines: public domain unless the caption names another license.
-
-Libraries: AndroidX (including WorkManager), Jetpack Compose, Kotlin, kotlinx.serialization, OkHttp and Okio (Apache License 2.0).</string>
+    <string name="licenses_body">The app’s code and text: public domain (CC0 1.0).\n\nLesson outlines by Dick Clark: public domain (CC0 1.0).\n\nKing James Version (1769): public domain.\n\nBerean Standard Bible: public domain (dedicated 2023).\n\nMaps and figures in the outlines: public domain unless the caption names another license.\n\nLibraries: AndroidX (including WorkManager), Jetpack Compose, Kotlin, kotlinx.serialization, OkHttp and Okio (Apache License 2.0).</string>
     <string name="export_done">Exported.</string>
     <string name="import_failed">That file couldn’t be read.</string>
     <string name="website">Website</string>

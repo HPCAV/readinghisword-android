@@ -1,0 +1,47 @@
+# Translations awaiting native review
+
+The app-only strings in `app/src/main/res/values/strings.xml` (English, written for the app) were
+machine-translated (AI) into the 24 other interface languages, as Dick allows
+(`docs/kit/07-LANGUAGES.md`). They have **not** yet been checked by a native speaker. Terms follow each
+language's `strings_site.xml` (brand name, lesson, outline, series, note, highlight, bookmark, Bible terms).
+
+The site's own strings (`values-*/strings_site.xml`) are generated from the website and are not covered here.
+
+| Language | File | Status |
+|---|---|---|
+| Español | `app/src/main/res/values-es/strings.xml` | Machine translation, awaiting native review |
+| Português (Portugal) | `app/src/main/res/values-pt-rPT/strings.xml` | Machine translation, awaiting native review |
+| Português (Brasil) | `app/src/main/res/values-pt/strings.xml` | Machine translation, awaiting native review |
+| Français | `app/src/main/res/values-fr/strings.xml` | Machine translation, awaiting native review |
+| Italiano | `app/src/main/res/values-it/strings.xml` | Machine translation, awaiting native review |
+| Deutsch | `app/src/main/res/values-de/strings.xml` | Machine translation, awaiting native review |
+| Nederlands | `app/src/main/res/values-nl/strings.xml` | Machine translation, awaiting native review |
+| Polski | `app/src/main/res/values-pl/strings.xml` | Machine translation, awaiting native review |
+| Українська | `app/src/main/res/values-uk/strings.xml` | Machine translation, awaiting native review |
+| Русский | `app/src/main/res/values-ru/strings.xml` | Machine translation, awaiting native review |
+| Kreyòl ayisyen | `app/src/main/res/values-ht/strings.xml` | Machine translation, awaiting native review |
+| Kiswahili | `app/src/main/res/values-sw/strings.xml` | Machine translation, awaiting native review |
+| አማርኛ | `app/src/main/res/values-am/strings.xml` | Machine translation, awaiting native review |
+| Yorùbá | `app/src/main/res/values-yo/strings.xml` | Machine translation, awaiting native review |
+| العربية | `app/src/main/res/values-ar/strings.xml` | Machine translation, awaiting native review |
+| ئۇيغۇرچە | `app/src/main/res/values-ug/strings.xml` | Machine translation, awaiting native review |
+| हिन्दी | `app/src/main/res/values-hi/strings.xml` | Machine translation, awaiting native review |
+| தமிழ் | `app/src/main/res/values-ta/strings.xml` | Machine translation, awaiting native review |
+| తెలుగు | `app/src/main/res/values-te/strings.xml` | Machine translation, awaiting native review |
+| 简体中文 | `app/src/main/res/values-zh/strings.xml` | Machine translation, awaiting native review |
+| 繁體中文 | `app/src/main/res/values-zh-rTW/strings.xml` | Machine translation, awaiting native review |
+| 한국어 | `app/src/main/res/values-ko/strings.xml` | Machine translation, awaiting native review |
+| Tiếng Việt | `app/src/main/res/values-vi/strings.xml` | Machine translation, awaiting native review |
+| Tagalog | `app/src/main/res/values-tl/strings.xml` | Machine translation, awaiting native review |
+
+## Notes for reviewers
+
+- "Berean Standard Bible" is kept as a proper name in every language. "King James Version" uses the
+  name the language's `strings_site.xml` already uses (e.g. "Versión King James", "King-James-Bibel",
+  "Библия короля Якова", "ترجمة الملك جيمس", "英王钦定本", "킹제임스 역본"); Yorùbá and Tagalog keep the English.
+- Dick Clark's name is written as the site writes it in that language (Latin letters in most; "Дик Кларк",
+  "ዲክ ክላርክ", "டிக் கிளார்க்", "డిక్ క్లార్క్", "딕 클라크" where the site transliterates).
+- `updates_queued` is an Android `<plurals>` with the quantities each language uses (Arabic six,
+  Polish/Ukrainian/Russian four, Chinese/Korean/Vietnamese/Yorùbá/Haitian one).
+- Least certain (review first): Amharic, Yorùbá, Uyghur, Haitian Creole, Tamil, Telugu.
+- When a string is reviewed, change its row above to "Reviewed by …".
