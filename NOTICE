@@ -5,6 +5,7 @@ The app's own code and text are dedicated to the public domain under CC0 1.0 (se
 Third-party material keeps its own license:
 - tools/reference/ref.js, tools/reference/i18n.js, tools/reference/meta.json: copied from
   ReadingHisWord.com (CC0 1.0).
-- Libraries (Kotlin, kotlinx.serialization, JUnit): Apache License 2.0 / Eclipse Public License 2.0.
+- Libraries (Kotlin, kotlinx.serialization, AndroidX incl. WorkManager, OkHttp, Okio, JUnit): Apache License 2.0 /
+  Eclipse Public License 2.0.
 - Fonts (Cormorant Garamond, Source Serif 4, Inter), once bundled: SIL Open Font License 1.1.
 - Bible texts: each version keeps its own notice; see docs/kit/03-CONTENT-SOURCES.md.

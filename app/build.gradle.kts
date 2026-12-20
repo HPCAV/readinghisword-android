@@ -92,6 +92,7 @@ android {
 
 dependencies {
     implementation(project(":core:ref"))
+    implementation(project(":core:content"))
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
