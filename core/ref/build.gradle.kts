@@ -1,7 +1,7 @@
 // Passage reference parser: a pure Kotlin port of the website's study/ref.js. No Android dependencies,
 // so it runs in plain JVM unit tests and in the app alike.
 plugins {
-    kotlin("jvm")
+    alias(libs.plugins.kotlin.jvm)
 }
 
 java {
@@ -16,9 +16,9 @@ kotlin {
 }
 
 dependencies {
-    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
+    implementation(libs.kotlinx.serialization.json)
     testImplementation(kotlin("test"))
-    testImplementation("org.junit.jupiter:junit-jupiter:5.11.4")
+    testImplementation(libs.junit5)
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
 

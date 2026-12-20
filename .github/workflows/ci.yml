@@ -25,6 +25,20 @@ jobs:
         run: |
           node tools/export-refdata.mjs tools/reference core/ref/src/main/resources/rhw/ref/refdata.json
           node tools/make-ref-golden.mjs tools/reference core/ref/src/test/resources/ref-golden.json
-          git diff --exit-code -- core/ref/src/main/resources core/ref/src/test/resources
-      - name: Unit tests
-        run: ./gradlew --no-daemon test
+          node tools/export-strings.mjs tools/reference app/src/main/res
+          git diff --exit-code -- core/ref/src/main/resources core/ref/src/test/resources app/src/main/res
+      - name: Unit tests, lint and debug build
+        run: ./gradlew --no-daemon test :app:lintDebug :app:assembleDebug
+      - name: Debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: readinghisword-debug-apk
+          path: app/build/outputs/apk/debug/*.apk
+          retention-days: 30
+      - name: Lint report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lint-report
+          path: app/build/reports/lint-results-debug.html
+          retention-days: 14

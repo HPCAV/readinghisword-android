@@ -11,13 +11,18 @@ The plan, specs and rules are in [`docs/kit/`](docs/kit/README.md). Work goes ph
 
 | Module | What it is |
 |---|---|
+| `app` | The Android app: theme, the five top-level tabs (bottom bar on phones, rail on tablets), first-run language choice, the site's interface strings in 25 languages |
 | `core/ref` | Passage reference parser: a Kotlin port of the site's `study/ref.js`, checked against ref.js's own answers for 11,168 inputs in all 25 languages |
 
-More modules (app, design, i18n, content, download, userdata, sync, features) arrive in Phase 1 and later.
+More modules (design, content, download, userdata, sync, features) arrive in Phase 1 and later.
 
 ## Building
 
-JDK 17+. `./gradlew test` runs the unit tests.
+JDK 17+ and the Android SDK (platform 37.1). `./gradlew test` runs the unit tests;
+`./gradlew :app:assembleDebug` builds an installable debug APK. CI uploads the APK as an artifact.
+
+Interface strings come from the website's `study/i18n.js`: `node tools/export-strings.mjs tools/reference app/src/main/res`
+regenerates `values*/strings_site.xml` and the language list. Don't edit those files by hand.
 
 ### Parser data and golden tests
 

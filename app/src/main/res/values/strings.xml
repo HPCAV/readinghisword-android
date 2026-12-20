@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings, written in English first (docs/kit/07-LANGUAGES.md). Site strings are in strings_site.xml. -->
+<resources>
+    <string name="app_name" translatable="false">Reading His Word</string>
+    <string name="placeholder_coming">This part of the app is coming in a later phase.</string>
+    <string name="first_run_privacy">Your notes stay on this device. No account. No tracking.</string>
+    <string name="first_run_continue">Continue</string>
+</resources>

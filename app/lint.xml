@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lint>
+    <!-- strings_site.xml carries all of the website's interface strings; features use them as they arrive. -->
+    <issue id="UnusedResources">
+        <ignore path="src/main/res/values*/strings_site.xml" />
+    </issue>
+    <!-- The site's singular strings ("one lesson") may spell out the number; these become plurals later. -->
+    <issue id="StringFormatCount" severity="informational" />
+</lint>
