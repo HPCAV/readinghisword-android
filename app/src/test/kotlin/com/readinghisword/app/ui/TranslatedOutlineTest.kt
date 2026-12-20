@@ -12,7 +12,6 @@ import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
-import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 
 /** A Spanish reader: the lesson's Spanish passage, and the Spanish outline once outlines-es is on the device. */
@@ -63,6 +62,6 @@ class TranslatedOutlineTest : UiTestBase() {
             }
             walk(a.window.decorView)
         }
-        return shadowOf(checkNotNull(found) { "no WebView on screen" }).lastLoadDataWithBaseURL.data
+        return checkNotNull(found) { "no WebView on screen" }.tag as String
     }
 }

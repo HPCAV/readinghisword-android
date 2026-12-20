@@ -41,9 +41,9 @@ class LessonsTest : UiTestBase() {
         shot("05_lesson")
         // The outline went into the WebView, and a verse link in it opens the Bible.
         val web = webView()
-        val loaded = shadowOf(web).lastLoadDataWithBaseURL
-        assertTrue(loaded.data.contains("class=\"outline") || loaded.data.contains("outline"))
-        assertEquals("https://appassets.androidplatform.net/lesson/", loaded.baseUrl)
+        // The page is served from the app's own origin (tag holds the HTML being served).
+        assertTrue((web.tag as String).contains("outline"))
+        assertTrue(shadowOf(web).getLastLoadedUrl().startsWith("https://appassets.androidplatform.net/lesson/"))
         compose.onNode(hasContentDescription(str(R.string.site_mark_read))).performClick()
         waitFor(hasContentDescription(str(R.string.mark_unread)))
         compose.onNode(hasContentDescription(str(R.string.site_bookmark)) and hasClickAction()).performClick()

@@ -28,8 +28,8 @@ android {
         applicationId = "com.readinghisword.app"
         minSdk = 24
         targetSdk = 36
-        versionCode = 4
-        versionName = "0.4.0"
+        versionCode = 5
+        versionName = "0.4.1"
     }
 
     // Release signing (the beta on readinghisword.com and, later, Google Play). The key is never in the repo:

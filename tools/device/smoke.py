@@ -97,6 +97,8 @@ def main():
     tap(r"^Genesis 1$", required=False) or tap(r"^Genesis")
     time.sleep(4)
     shot("05-lesson")
+    if find(r"Webpage not available|ERR_", timeout=2):
+        raise RuntimeError("the lesson outline did not load in the WebView")
     adb("shell", "input", "swipe", "500", "1500", "500", "500", "300")
     time.sleep(1)
     shot("06-lesson-scrolled")

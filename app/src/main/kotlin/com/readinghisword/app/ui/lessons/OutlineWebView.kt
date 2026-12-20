@@ -46,11 +46,18 @@ fun OutlineWebView(
     val dark = isAppInDarkTheme()
     val page = remember(articleHtml, dark, lang, rtl) { pageHtml(articleHtml, dark, lang, rtl) }
     val verseLink by rememberUpdatedState(onVerseLink)
+    // The page is served from the app's own origin rather than loaded as data: on real devices, current
+    // WebViews ask shouldInterceptRequest for the base URL of loadDataWithBaseURL too, and answering that
+    // with our offline 404 showed "Webpage not available" instead of the outline.
+    val current = remember { arrayOf("") }
     AndroidView(
         modifier = modifier,
         factory = { ctx ->
             val loader = WebViewAssetLoader.Builder()
                 .setDomain(HOST)
+                .addPathHandler("/lesson/") { _ ->
+                    WebResourceResponse("text/html", "utf-8", ByteArrayInputStream(current[0].toByteArray(Charsets.UTF_8)))
+                }
                 .addPathHandler("/study/figures/") { path ->
                     content.figureFile("figures/$path")?.let { WebResourceResponse(mimeFor(path), null, ByteArrayInputStream(it)) }
                 }
@@ -104,7 +111,8 @@ fun OutlineWebView(
             wv.settings.textZoom = textZoom
             if (wv.tag != page) {
                 wv.tag = page
-                wv.loadDataWithBaseURL(BASE, page, "text/html", "utf-8", null)
+                current[0] = page
+                wv.loadUrl(BASE + "page-" + Integer.toHexString(page.hashCode()) + ".html")
             }
         },
     )
