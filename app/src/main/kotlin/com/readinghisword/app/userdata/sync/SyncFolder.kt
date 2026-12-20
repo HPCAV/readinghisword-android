@@ -3,9 +3,6 @@ package com.readinghisword.app.userdata.sync
 import java.io.File
 import java.io.IOException
 import java.io.OutputStream
-import java.nio.file.AtomicMoveNotSupportedException
-import java.nio.file.Files
-import java.nio.file.StandardCopyOption
 
 /**
  * The reader's sync folder (docs/kit/05, "Sync through the reader's own storage"), as the sync needs it: list the
@@ -51,11 +48,8 @@ class FileSyncFolder(
         val tmp = File(dir, SyncEngine.tempName(name))
         try {
             wrap(tmp.outputStream()).use { it.write(text.toByteArray()) }
-            try {
-                Files.move(tmp.toPath(), target.toPath(), StandardCopyOption.ATOMIC_MOVE, StandardCopyOption.REPLACE_EXISTING)
-            } catch (_: AtomicMoveNotSupportedException) {
-                Files.move(tmp.toPath(), target.toPath(), StandardCopyOption.REPLACE_EXISTING)
-            }
+            // rename(2): atomic, and replaces the old file, on the file systems Android and the tests use.
+            if (!tmp.renameTo(target)) throw IOException("Can't replace $target")
         } finally {
             tmp.delete()
         }

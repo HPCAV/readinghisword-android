@@ -12,7 +12,7 @@
     <string name="sync_running">Syncing…</string>
     <string name="sync_last">Last synced %1$s</string>
     <string name="sync_never">Not synced yet.</string>
-    <string name="sync_changes">From your other devices: %1$d new, %2$d changed, %3$d deleted.</string>
+    <string name="sync_changes">From your other devices: New: %1$d · Updated: %2$d · Deleted: %3$d</string>
     <string name="sync_stop">Stop syncing</string>
     <string name="sync_stop_q">Stop syncing with this folder? The files stay in the folder, and your data stays on this device.</string>
     <string name="sync_protect">Protect the sync files with a passphrase</string>
