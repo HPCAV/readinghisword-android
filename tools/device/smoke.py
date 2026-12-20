@@ -1,0 +1,131 @@
+#!/usr/bin/env python3
+"""Drives the installed debug app on a connected emulator through its main screens, saves a screenshot of
+each, and fails if the app crashes. Used by CI (.github/workflows/device.yml). No dependencies beyond adb."""
+import os
+import re
+import subprocess
+import sys
+import time
+import xml.etree.ElementTree as ET
+
+PKG = "com.readinghisword.app.debug"
+OUT = sys.argv[1] if len(sys.argv) > 1 else "device-shots"
+os.makedirs(OUT, exist_ok=True)
+log = []
+
+
+def adb(*args, check=True, capture=True):
+    r = subprocess.run(["adb", *args], capture_output=capture, text=True)
+    if check and r.returncode != 0:
+        raise RuntimeError(f"adb {' '.join(args)}: {r.stderr}")
+    return r.stdout
+
+
+def shot(name):
+    path = os.path.join(OUT, name + ".png")
+    with open(path, "wb") as f:
+        f.write(subprocess.run(["adb", "exec-out", "screencap", "-p"], capture_output=True).stdout)
+    log.append(f"shot {name}")
+
+
+def nodes():
+    adb("shell", "uiautomator", "dump", "/sdcard/ui.xml", check=False)
+    xml = adb("shell", "cat", "/sdcard/ui.xml", check=False)
+    try:
+        return list(ET.fromstring(xml[xml.index("<?xml"):] if "<?xml" in xml else xml).iter("node"))
+    except Exception:
+        return []
+
+
+def find(pattern, timeout=15):
+    rx = re.compile(pattern)
+    end = time.time() + timeout
+    while time.time() < end:
+        for n in nodes():
+            for attr in ("text", "content-desc"):
+                if rx.search(n.get(attr, "")):
+                    return n
+        time.sleep(1)
+    return None
+
+
+def tap(pattern, timeout=15, required=True):
+    n = find(pattern, timeout)
+    if n is None:
+        if required:
+            raise RuntimeError("not found: " + pattern)
+        log.append(f"skip (not found) {pattern}")
+        return False
+    x1, y1, x2, y2 = map(int, re.findall(r"\d+", n.get("bounds")))
+    adb("shell", "input", "tap", str((x1 + x2) // 2), str((y1 + y2) // 2))
+    log.append(f"tap {pattern}")
+    time.sleep(1.5)
+    return True
+
+
+def crashed():
+    out = adb("logcat", "-d", "-b", "crash", check=False)
+    return PKG in out and "FATAL EXCEPTION" in out, out
+
+
+def main():
+    adb("logcat", "-c", check=False)
+    adb("shell", "am", "start", "-W", "-n", f"{PKG}/com.readinghisword.app.MainActivity")
+    time.sleep(3)
+    shot("01-first-run")
+    tap(r"^Continue$")
+    time.sleep(2)
+    shot("02-today")
+    tap(r"^Lessons$")
+    shot("03-lessons")
+    tap(r"In the Beginning")
+    shot("04-series")
+    tap(r"^Genesis 1$", required=False) or tap(r"^Genesis")
+    time.sleep(4)
+    shot("05-lesson")
+    adb("shell", "input", "swipe", "500", "1500", "500", "500", "300")
+    time.sleep(1)
+    shot("06-lesson-scrolled")
+    tap(r"^Study$")
+    shot("07-bible-home")
+    tap(r"^John$")
+    shot("08-chapters")
+    tap(r"^3$")
+    time.sleep(2)
+    shot("09-john-3")
+    tap(r"^BSB$", required=False)
+    time.sleep(2)
+    shot("10-john-3-kjv-bsb")
+    tap(r"^16 |^16\. ", required=False)
+    time.sleep(2)
+    shot("11-verse-sheet")
+    adb("shell", "input", "keyevent", "4")
+    tap(r"^Notes$")
+    shot("12-notes")
+    tap(r"^More$")
+    shot("13-more")
+    # Arabic, right to left
+    adb("shell", "cmd", "locale", "set-app-locales", PKG, "--locales", "ar", check=False)
+    time.sleep(3)
+    adb("shell", "am", "start", "-W", "-n", f"{PKG}/com.readinghisword.app.MainActivity")
+    time.sleep(3)
+    shot("14-arabic")
+    bad, out = crashed()
+    with open(os.path.join(OUT, "log.txt"), "w") as f:
+        f.write("\n".join(log) + "\n\n" + out)
+    if bad:
+        print(out)
+        sys.exit("The app crashed")
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except Exception as e:
+        shot("99-failure")
+        bad, out = crashed()
+        with open(os.path.join(OUT, "log.txt"), "w") as f:
+            f.write("\n".join(log) + f"\n\nERROR: {e}\n\n" + out)
+        print("\n".join(log))
+        print(out)
+        sys.exit(str(e))
