@@ -3,10 +3,14 @@ package com.readinghisword.app.ui.lessons
 import android.annotation.SuppressLint
 import android.content.Intent
 import android.net.Uri
+import android.os.Build
+import android.view.ViewGroup
+import android.webkit.RenderProcessGoneDetail
 import android.webkit.WebResourceRequest
 import android.webkit.WebResourceResponse
 import android.webkit.WebView
 import android.webkit.WebViewClient
+import androidx.annotation.RequiresApi
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
@@ -59,6 +63,15 @@ fun OutlineWebView(
                         return WebResourceResponse("text/plain", "utf-8", 404, "Offline", emptyMap(), ByteArrayInputStream(ByteArray(0)))
                     }
 
+                    // Without this, Android ends the whole app when the page's renderer dies (low memory,
+                    // or a WebView update). Drop this WebView instead; the lesson shows again when reopened.
+                    @RequiresApi(Build.VERSION_CODES.O)
+                    override fun onRenderProcessGone(view: WebView, detail: RenderProcessGoneDetail): Boolean {
+                        (view.parent as? ViewGroup)?.removeView(view)
+                        view.destroy()
+                        return true
+                    }
+
                     override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest): Boolean {
                         val url = request.url
                         if (url.host == HOST && url.path?.startsWith("/study") == true) {
@@ -109,7 +122,7 @@ private fun pageHtml(article: String, dark: Boolean, lang: String, rtl: Boolean)
 <style>
 html,body{margin:0;background:$bg;color:$fg}
 body{padding:8px 18px 48px}
-.outline{overflow-wrap:break-word;font-family:'Source Serif 4',Georgia,'Noto Serif',serif;font-size:18px;line-height:1.6}
+.outline{max-width:44em;margin:0 auto;overflow-wrap:break-word;font-family:'Source Serif 4',Georgia,'Noto Serif',serif;font-size:18px;line-height:1.6}
 .outline>p:first-child strong,.outline>h2:first-child{font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;color:$navy;font-weight:600}
 .outline p{margin:0 0 10px}
 .outline .center{text-align:center}

@@ -19,6 +19,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.GridItemSpan
@@ -70,6 +71,8 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -85,6 +88,9 @@ import com.readinghisword.app.ui.common.userDataState
 import com.readinghisword.app.userdata.UserDataStore
 import com.readinghisword.core.ref.RefParser
 import kotlinx.coroutines.launch
+
+/** The widest a column of reading text gets (tablets, Chromebooks). */
+val READING_WIDTH = 760.dp
 
 /** Highlight colors from the site (study-pwa.css .mk-*), with darker equivalents for dark mode. */
 fun highlightColor(name: String, dark: Boolean): Color? = when (name) {
@@ -183,7 +189,7 @@ private fun BookTile(name: String, onClick: () -> Unit) {
         modifier = Modifier.fillMaxWidth().height(56.dp),
     ) {
         Box(contentAlignment = Alignment.Center, modifier = Modifier.padding(6.dp)) {
-            Text(name, style = MaterialTheme.typography.labelLarge, maxLines = 2)
+            Text(name, style = MaterialTheme.typography.labelLarge, maxLines = 2, overflow = TextOverflow.Ellipsis, textAlign = TextAlign.Center)
         }
     }
 }
@@ -245,7 +251,8 @@ fun ChapterScreen(
     val listState = rememberLazyListState()
     LaunchedEffect(bookId, chapter) {
         app.userData.setLastBible(bookId, chapter)
-        if (verse > 1 && verses != null) listState.scrollToItem((verses.indexOfFirst { it.first == verse }).coerceAtLeast(0))
+        // +1: the "Chapter n" heading is the list's first item.
+        if (verse > 1 && verses != null) listState.scrollToItem(verses.indexOfFirst { it.first == verse }.coerceAtLeast(0) + 1)
     }
     var selected by remember(bookId, chapter) { mutableStateOf(if (verse > 0) verse else 0) }
     var sheetFor by remember { mutableStateOf<Int?>(null) }
@@ -278,7 +285,8 @@ fun ChapterScreen(
             EmptyState(stringResource(R.string.chapter_missing))
             return@Column
         }
-        LazyColumn(Modifier.weight(1f).fillMaxWidth(), state = listState, contentPadding = androidx.compose.foundation.layout.PaddingValues(bottom = 32.dp)) {
+        // On tablets and Chromebooks keep lines to a readable length.
+        LazyColumn(Modifier.weight(1f).widthIn(max = READING_WIDTH).fillMaxWidth().align(Alignment.CenterHorizontally), state = listState, contentPadding = androidx.compose.foundation.layout.PaddingValues(bottom = 32.dp)) {
             item {
                 Text(
                     stringResource(R.string.chapter_n, chapter),
@@ -292,12 +300,15 @@ fun ChapterScreen(
                 val m = user.marks[key]
                 val bg = m?.highlight?.let { highlightColor(it, dark) }
                 val isSel = selected == v
+                val bookmarkedLabel = stringResource(R.string.site_bookmarked)
+                val highlightedLabel = stringResource(R.string.site_highlighted)
+                val noteLabel = stringResource(R.string.site_note)
                 val desc = buildString {
                     append("$v. ")
                     append(texts.joinToString(" ") { (d, m) -> (if (texts.size > 1) abbr(d) + ": " else "") + (m[v] ?: "") })
-                    if (m?.bookmarked == true) append(". ").append(context.getString(R.string.site_bookmarked))
-                    if (!m?.highlight.isNullOrEmpty()) append(". ").append(context.getString(R.string.site_highlighted))
-                    if (!m?.note.isNullOrBlank()) append(". ").append(context.getString(R.string.site_note)).append(": ").append(m!!.note)
+                    if (m?.bookmarked == true) append(". ").append(bookmarkedLabel)
+                    if (!m?.highlight.isNullOrEmpty()) append(". ").append(highlightedLabel)
+                    if (!m?.note.isNullOrBlank()) append(". ").append(noteLabel).append(": ").append(m!!.note)
                 }
                 Column(
                     Modifier.fillMaxWidth()

@@ -80,9 +80,9 @@ fun AppScaffold() {
                 item(
                     selected = d == current,
                     onClick = {
-                        if (d == current) {
-                            nav.popBackStack(rootFor(d), inclusive = false)
-                        } else {
+                        // Tapping the current tab goes back to its top. A screen opened from another tab
+                        // (a lesson from Today, a verse from Notes) has no such top below it: go there instead.
+                        if (d != current || !nav.popBackStack(rootFor(d), inclusive = false)) {
                             nav.navigate(rootFor(d)) {
                                 popUpTo(nav.graph.findStartDestination().id) { saveState = true }
                                 launchSingleTop = true
@@ -119,7 +119,7 @@ private fun AppNavHost(nav: NavHostController) {
                 e.arguments?.getString("id").orEmpty(),
                 onBack = { nav.popBackStack() },
                 onLesson = { id ->
-                    nav.navigate(Routes.lesson(id)) { e.destination.route?.let { _ -> popUpTo(e.id) { inclusive = true } } }
+                    nav.navigate(Routes.lesson(id)) { popUpTo(Routes.LESSON) { inclusive = true } }
                 },
                 onPassage = openPassage,
             )
@@ -143,7 +143,7 @@ private fun AppNavHost(nav: NavHostController) {
                 chapter = a?.getInt("chapter") ?: 1,
                 verse = a?.getInt("v") ?: 0,
                 onBack = { nav.popBackStack() },
-                onChapter = { b, c -> nav.navigate(Routes.read(b, c)) { popUpTo(e.id) { inclusive = true } } },
+                onChapter = { b, c -> nav.navigate(Routes.read(b, c)) { popUpTo(Routes.READ) { inclusive = true } } },
                 onBookPicker = { b -> nav.navigate(Routes.chapters(b)) },
             )
         }

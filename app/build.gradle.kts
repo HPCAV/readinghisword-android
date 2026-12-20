@@ -3,6 +3,22 @@ plugins {
     alias(libs.plugins.kotlin.compose)
 }
 
+// UI tests (src/test) run the app under Robolectric on Android 16 (API 36).
+// Screenshots need Robolectric's native graphics (nativeruntime-dist-compat); turn them on with
+// ./gradlew test -Prhw.screenshots=true. Without it the same tests still walk the app and catch crashes.
+val screenshots = providers.gradleProperty("rhw.screenshots").map { it.toBoolean() }.getOrElse(false)
+val robolectricSdk: Configuration by configurations.creating { isTransitive = false }
+val robolectricJars = layout.buildDirectory.dir("robolectric-jars")
+val syncRobolectricSdk = tasks.register<Sync>("syncRobolectricSdk") {
+    from(robolectricSdk)
+    into(robolectricJars)
+}
+if (!screenshots) {
+    configurations.configureEach {
+        if (name.endsWith("UnitTestRuntimeClasspath")) exclude(group = "org.robolectric", module = "nativeruntime-dist-compat")
+    }
+}
+
 android {
     namespace = "com.readinghisword.app"
     compileSdk = 37
@@ -42,6 +58,30 @@ android {
         generateLocaleConfig = false
     }
 
+    testOptions {
+        unitTests {
+            // Robolectric reads the merged resources and assets (bundled content included).
+            isIncludeAndroidResources = true
+            all {
+                // Each test class in its own JVM: DataStore and AppCompat keep process-wide state.
+                it.forkEvery = 1
+                it.maxHeapSize = "2g"
+                // Roborazzi: write screenshots (app/src/test/screenshots) on every test run.
+                it.systemProperty("roborazzi.test.record", "true")
+                // The SDK jar comes through Gradle (robolectricSdk below), not Robolectric's own downloader.
+                it.systemProperty("robolectric.offline", "true")
+                it.systemProperty("robolectric.usePreinstrumentedJars", "false")
+                it.systemProperty("robolectric.dependency.dir", robolectricJars.get().asFile.absolutePath)
+                it.systemProperty("rhw.screenshots", screenshots.toString())
+                if (screenshots) {
+                    it.systemProperty("robolectric.graphicsMode", "NATIVE")
+                    it.systemProperty("robolectric.pixelCopyRenderMode", "hardware")
+                }
+                it.dependsOn(syncRobolectricSdk)
+            }
+        }
+    }
+
     lint {
         // Strings come from the website in 25 languages; English is complete, others may lag a little.
         disable += setOf("MissingTranslation")
@@ -75,4 +115,14 @@ dependencies {
     coreLibraryDesugaring(libs.desugar.jdk.libs)
 
     testImplementation(libs.junit4)
+    testImplementation(libs.robolectric)
+    testImplementation(libs.androidx.test.core)
+    testImplementation(libs.androidx.test.ext.junit)
+    testImplementation(platform(libs.compose.bom))
+    testImplementation(libs.compose.ui.test.junit4)
+    testImplementation(libs.roborazzi)
+    testImplementation(libs.roborazzi.compose)
+    testImplementation(libs.roborazzi.junit.rule)
+    debugImplementation(libs.compose.ui.test.manifest)
+    robolectricSdk(libs.robolectric.android.all)
 }

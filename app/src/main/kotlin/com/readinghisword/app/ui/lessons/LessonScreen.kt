@@ -107,7 +107,7 @@ fun LessonScreen(
                     tint = if (isRead) MaterialTheme.colorScheme.secondary else MaterialTheme.colorScheme.onSurface,
                 )
             }
-            val shareSubject = context.getString(R.string.site_share_lesson, lesson.title)
+            val shareSubject = stringResource(R.string.site_share_lesson, lesson.title)
             IconButton(onClick = { shareText(context, shareSubject, shareSubject + "\n" + lesson.url) }) {
                 Icon(Icons.Filled.Share, contentDescription = stringResource(R.string.site_share))
             }

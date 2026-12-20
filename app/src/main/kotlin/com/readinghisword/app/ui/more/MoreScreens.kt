@@ -40,7 +40,7 @@ fun MoreScreen(onLanguage: () -> Unit, onAbout: () -> Unit, onLicenses: () -> Un
     val lang = remember { Languages.current(context) }
     Column(Modifier.fillMaxSize()) {
         RhwTopBar(stringResource(R.string.site_t_more))
-        Row(context.getString(R.string.settings_language), lang.name, onLanguage)
+        Row(stringResource(R.string.settings_language), lang.name, onLanguage)
         Row(stringResource(R.string.site_about_app), null, onAbout)
         Row(stringResource(R.string.licenses), null, onLicenses)
         Row(stringResource(R.string.website), "readinghisword.com") {
