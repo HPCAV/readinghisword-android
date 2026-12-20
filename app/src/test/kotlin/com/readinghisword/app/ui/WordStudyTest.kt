@@ -91,7 +91,7 @@ class WordStudyTest : UiTestBase() {
         waitFor(hasContentDescription(str(R.string.site_word_study_x, "וַֽיְהִי֙, and it came")) and hasClickAction()).performClick()
         // Words pack not on the device: the panel shows what it can and offers the download.
         waitForText("H1961", substring = true)
-        waitForText(str(R.string.words_download_words_nosize))
+        waitForText(str(R.string.words_download_words_nosize), substring = true)
         shot("53_word_panel_needs_words")
     }
 
@@ -100,16 +100,17 @@ class WordStudyTest : UiTestBase() {
         launch()
         openPassage("John 3:1", "John 3:1")
         val label = str(R.string.words_download_study_nosize, "John")
-        waitFor(button(label))
+        waitFor(button(label, substring = true))
         shot("54_interlinear_download_prompt")
-        node(label).performClick()
+        compose.onNode(button(label, substring = true)).performClick()  // the label gains "(16 MB)" once a manifest is cached
         compose.waitUntil(10_000) {
             WorkManager.getInstance(app).getWorkInfosForUniqueWork("pack-study-john").get().isNotEmpty()
         }
         // Turning the interlinear off removes the prompt.
         node(str(R.string.words_hide_interlinear)).performClick()
-        compose.waitForIdle()
-        assertFalse(WordPrefs.get(app).interlinear.value)
+        // Checked on screen: the card and its button go away (the prefs object is per Application, and the
+        // test's Application reference can differ from the screen's when classes share a JVM).
+        compose.waitUntil(10_000) { compose.onAllNodes(hasText(str(R.string.words_hide_interlinear))).fetchSemanticsNodes().isEmpty() }
         compose.onNode(hasText(str(R.string.words_hide_interlinear))).assertDoesNotExist()
     }
 }

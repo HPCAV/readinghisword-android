@@ -17,13 +17,13 @@ class WordPrefs private constructor(private val app: Context) {
     companion object {
         val EDITIONS = listOf("SBL", "TR", "Byz")
 
-        // Holds only the application context.
-        @SuppressLint("StaticFieldLeak")
-        @Volatile private var instance: WordPrefs? = null
+        // One per application context, held weakly. In the app there is one; under Robolectric each test has its own,
+        // and code that still holds an earlier test's context must not swap the instance the screen is observing.
+        private val instances = java.util.WeakHashMap<Context, WordPrefs>()
 
-        /** One per application (a new one when the application changes, as between Robolectric tests). */
         fun get(context: Context): WordPrefs = synchronized(this) {
-            instance?.takeIf { it.app === context.applicationContext } ?: WordPrefs(context.applicationContext).also { instance = it }
+            val app = context.applicationContext
+            instances.getOrPut(app) { WordPrefs(app) }
         }
     }
 

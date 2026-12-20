@@ -118,11 +118,30 @@ def main():
     tap(r"^16 |^16\. ", required=False)
     time.sleep(2)
     shot("11-verse-sheet")
-    adb("shell", "input", "keyevent", "4")
+    if tap(r"^Study helps$", required=False):
+        time.sleep(2)
+        shot("11b-study-helps")
+        adb("shell", "input", "keyevent", "4")
+    else:
+        adb("shell", "input", "keyevent", "4")
     tap(r"^Notes$", lowest=True)
     shot("12-notes")
     tap(r"^More$", lowest=True)
     shot("13-more")
+    if tap(r"^Your data$", required=False):
+        shot("13b-your-data")
+        adb("shell", "input", "keyevent", "4")
+        time.sleep(1)
+    if tap(r"^Sermons$", required=False):
+        time.sleep(2)
+        shot("13c-sermons")
+        adb("shell", "input", "keyevent", "4")
+        time.sleep(1)
+    tap(r"^Plan$", lowest=True, required=False)
+    if tap(r"Start a reading plan", required=False):
+        time.sleep(1)
+        shot("13d-plan-setup")
+        adb("shell", "input", "keyevent", "4")
     # Arabic, right to left
     adb("shell", "cmd", "locale", "set-app-locales", PKG, "--locales", "ar", check=False)
     time.sleep(3)
