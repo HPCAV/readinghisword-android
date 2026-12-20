@@ -104,6 +104,9 @@ class UserDataStore(context: Context) {
         d.copy(read = if (read) d.read + (lessonId to LocalDate.now().toString()) else d.read - lessonId)
     }
 
+    /** The reading plan, in the website's shape: {series, start, cadence, startDate, remind, created}, or JsonNull. */
+    suspend fun setPlan(plan: JsonElement) = change { it.copy(plan = plan) }
+
     suspend fun setLastLesson(id: String) = change { it.copy(lastLesson = id) }
     suspend fun setLastBible(bookId: String, chapter: Int) = change { it.copy(lastBible = "$bookId $chapter") }
 
