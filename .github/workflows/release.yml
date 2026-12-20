@@ -1,0 +1,169 @@
+# Beta release: builds the signed release APK, runs it on an emulator, and publishes it as a GitHub Release
+# that readinghisword.com picks up (see docs/beta-release.md for the files and their fixed addresses).
+#
+# Run it from the Actions tab ("Beta release" → "Run workflow"), or push a tag v<versionName>.
+# The release is tagged v<versionName> from app/build.gradle.kts, so bump versionCode and versionName first;
+# the workflow stops if that release already exists.
+#
+# Secrets (Settings → Secrets and variables → Actions):
+#   RHW_KEYSTORE_BASE64   the release keystore (.jks), base64-encoded
+#   RHW_KEYSTORE_PASSWORD its password
+#   RHW_KEY_ALIAS         the key's alias
+#   RHW_KEY_PASSWORD      the key's password (same as the keystore's for a PKCS12 keystore)
+name: Beta release
+
+on:
+  workflow_dispatch:
+    inputs:
+      notes:
+        description: "What's new (one or two sentences, shown on the download page)"
+        required: false
+        default: ""
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Version
+        id: v
+        run: |
+          name=$(sed -n 's/^ *versionName = "\(.*\)"/\1/p' app/build.gradle.kts | head -1)
+          code=$(sed -n 's/^ *versionCode = \([0-9]*\)/\1/p' app/build.gradle.kts | head -1)
+          min=$(sed -n 's/^ *minSdk = \([0-9]*\)/\1/p' app/build.gradle.kts | head -1)
+          [ -n "$name" ] && [ -n "$code" ] || { echo "::error::Could not read versionName/versionCode"; exit 1; }
+          if [ "${{ github.ref_type }}" = "tag" ] && [ "${{ github.ref_name }}" != "v$name" ]; then
+            echo "::error::Tag ${{ github.ref_name }} does not match versionName $name"; exit 1
+          fi
+          if [ "${{ github.ref_type }}" != "tag" ] && gh release view "v$name" >/dev/null 2>&1; then
+            echo "::error::Release v$name already exists. Bump versionCode and versionName in app/build.gradle.kts."; exit 1
+          fi
+          echo "name=$name" >> "$GITHUB_OUTPUT"
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          echo "min=$min" >> "$GITHUB_OUTPUT"
+
+      - name: Signing key
+        env:
+          KEYSTORE_B64: ${{ secrets.RHW_KEYSTORE_BASE64 }}
+        run: |
+          if [ -z "$KEYSTORE_B64" ]; then
+            echo "::error::Secret RHW_KEYSTORE_BASE64 is missing (see docs/beta-release.md)"; exit 1
+          fi
+          echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/rhw-release.jks"
+          echo "RHW_KEYSTORE_FILE=$RUNNER_TEMP/rhw-release.jks" >> "$GITHUB_ENV"
+
+      - name: Bundled content from readinghisword.com
+        run: node tools/fetch-content.mjs app/src/main/assets/content
+
+      - name: Signed release APK
+        env:
+          RHW_KEYSTORE_PASSWORD: ${{ secrets.RHW_KEYSTORE_PASSWORD }}
+          RHW_KEY_ALIAS: ${{ secrets.RHW_KEY_ALIAS }}
+          RHW_KEY_PASSWORD: ${{ secrets.RHW_KEY_PASSWORD }}
+        run: ./gradlew --no-daemon :app:assembleRelease
+
+      - name: Check the signature and write the release files
+        id: files
+        env:
+          NOTES: ${{ inputs.notes }}
+        run: |
+          apk=app/build/outputs/apk/release/app-release.apk
+          [ -f "$apk" ] || { echo "::error::No signed APK (is signing configured?)"; ls -R app/build/outputs/apk; exit 1; }
+          apksigner=$(ls -d "$ANDROID_HOME"/build-tools/*/ | sort -V | tail -1)apksigner
+          "$apksigner" verify --verbose --print-certs "$apk" | tee "$RUNNER_TEMP/certs.txt"
+          cert=$(sed -n 's/^Signer #1 certificate SHA-256 digest: //p' "$RUNNER_TEMP/certs.txt" | head -1)
+          [ -n "$cert" ] || { echo "::error::No signer certificate"; exit 1; }
+          cert=$(echo "$cert" | tr 'a-f' 'A-F' | sed 's/../&:/g; s/:$//')
+          mkdir -p dist
+          name=${{ steps.v.outputs.name }}
+          file="readinghisword-$name.apk"
+          cp "$apk" "dist/$file"
+          cp "$apk" dist/readinghisword-beta.apk
+          sha=$(sha256sum "dist/$file" | cut -d' ' -f1)
+          size=$(stat -c %s "dist/$file")
+          echo "$sha  $file" > "dist/$file.sha256"
+          base="https://github.com/${{ github.repository }}/releases/download/v$name"
+          NAME="$name" CODE="${{ steps.v.outputs.code }}" MIN="${{ steps.v.outputs.min }}" FILE="$file" SHA="$sha" \
+          SIZE="$size" CERT="$cert" BASE="$base" COMMIT="$GITHUB_SHA" node -e '
+            const e = process.env;
+            const out = {
+              format: 1,
+              channel: "beta",
+              applicationId: "com.readinghisword.app",
+              versionName: e.NAME,
+              versionCode: Number(e.CODE),
+              minSdk: Number(e.MIN),
+              published: new Date().toISOString().replace(/\.\d+Z$/, "Z"),
+              file: e.FILE,
+              url: `${e.BASE}/${e.FILE}`,
+              size: Number(e.SIZE),
+              sha256: e.SHA,
+              certSha256: e.CERT,
+              notes: (e.NOTES || "").trim(),
+              commit: e.COMMIT,
+            };
+            require("fs").writeFileSync("dist/latest.json", JSON.stringify(out, null, 2) + "\n");
+          '
+          cat dist/latest.json
+          echo "file=$file" >> "$GITHUB_OUTPUT"
+
+      # Catch R8/minify crashes before anyone downloads the APK: install it and walk the main screens.
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Smoke test the release APK on an emulator (API 35)
+        uses: reactivecircus/android-emulator-runner@v2
+        env:
+          RHW_PKG: com.readinghisword.app
+        with:
+          api-level: 35
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disable-animations: true
+          script: |
+            adb install -r dist/readinghisword-beta.apk
+            python3 tools/device/smoke.py device-shots/release
+      - name: Screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-screenshots
+          path: device-shots/
+          retention-days: 30
+
+      - name: Publish the GitHub Release
+        env:
+          NOTES: ${{ inputs.notes }}
+        run: |
+          name=${{ steps.v.outputs.name }}
+          body=$(printf 'Beta %s for Android 7.0 and newer.\n\n%s\n\nSHA-256 of %s: `%s`\nSigning certificate SHA-256: `%s`\n' \
+            "$name" "${NOTES:-}" "${{ steps.files.outputs.file }}" \
+            "$(cut -d' ' -f1 dist/*.apk.sha256)" "$(node -p 'require("./dist/latest.json").certSha256')")
+          if [ "${{ github.ref_type }}" = "tag" ]; then target=(); else target=(--target "$GITHUB_SHA"); fi
+          # Not marked as a pre-release, so that /releases/latest/download/... always points at the newest beta.
+          gh release create "v$name" "${target[@]}" --title "Reading His Word $name (beta)" --notes "$body" \
+            dist/*.apk dist/*.sha256 dist/latest.json

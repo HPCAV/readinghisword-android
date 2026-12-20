@@ -8,7 +8,7 @@ import sys
 import time
 import xml.etree.ElementTree as ET
 
-PKG = "com.readinghisword.app.debug"
+PKG = os.environ.get("RHW_PKG", "com.readinghisword.app.debug")
 OUT = sys.argv[1] if len(sys.argv) > 1 else "device-shots"
 os.makedirs(OUT, exist_ok=True)
 log = []

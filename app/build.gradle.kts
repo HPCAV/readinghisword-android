@@ -32,6 +32,21 @@ android {
         versionName = "0.3.0"
     }
 
+    // Release signing (the beta on readinghisword.com and, later, Google Play). The key is never in the repo:
+    // the release workflow (.github/workflows/release.yml) writes it from GitHub secrets and passes these
+    // environment variables. Without them, assembleRelease still builds, unsigned (CI checks R8 that way).
+    val releaseKeystore = System.getenv("RHW_KEYSTORE_FILE")?.takeIf { it.isNotBlank() }
+    signingConfigs {
+        if (releaseKeystore != null) {
+            create("release") {
+                storeFile = file(releaseKeystore)
+                storePassword = System.getenv("RHW_KEYSTORE_PASSWORD")
+                keyAlias = System.getenv("RHW_KEY_ALIAS")
+                keyPassword = System.getenv("RHW_KEY_PASSWORD")
+            }
+        }
+    }
+
     buildTypes {
         debug {
             applicationIdSuffix = ".debug"
@@ -40,6 +55,7 @@ android {
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
+            if (releaseKeystore != null) signingConfig = signingConfigs.getByName("release")
         }
     }
 
