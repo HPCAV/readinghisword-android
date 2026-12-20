@@ -75,10 +75,10 @@ File URLs are `base + p` (so most packs point at the existing `/study/…` files
 | `dict` | `/study/data/dict/**` | ? (measure) | Reader chooses |
 | `topics` | `/study/data/topics/**`, `/study/data/extra/harmony.json` | ? | Reader chooses |
 | `images-<book-slug>` | `/study/data/images/bypassage/<book>.json` + the thumbs it lists | ? | Reader chooses |
-| `sermons-index` | `/study/data/sermons/*.json` | ~3 MB | Bundled or auto |
-| `sermons-<preacher or collection>` | `/study/sermons/<id>.html` | ? | Reader chooses |
-| `sermons-<lang>` | `/study/sermons/<lang>/*.html` | ? | Reader chooses |
-| `bios` | `/study/commentators/**`, `/study/preachers/**` (HTML + portraits) | ? | Auto (small) |
+| `sermons-index` | `/study/data/sermons/*.json` (66 books + `<lang>.json` lists of translated ids) | 3.0 MB | Auto: the app queues it once on launch |
+| `sermons-by-<id prefix>` (~95) | `/study/sermons/<id>.html` (`spurgeon-0660` → `sermons-by-spurgeon`) | 0.04–52 MB (Spurgeon 52 MB, Maclaren 25 MB) | Reader chooses (offered when a sermon isn't on the device) |
+| `sermons-<lang>` (23) | `/study/sermons/<lang>/*.html` | 2.5–19 MB | Reader chooses |
+| `bios` | `/study/commentators/**`, `/study/preachers/**` (HTML in 25 languages + 8.7 MB of portraits) | 33.5 MB | Feed says auto; the app offers it when a bio is opened (too big to fetch unasked) |
 | `plans` | `/app/v1/plans/mcheyne.json` (new, from the M'Cheyne page's data) | < 0.1 MB | Bundled |
 | `ui` | `/app/v1/ui/strings-<lang>.json` (new, generated from `study/i18n.js`, so string fixes reach the app without a release) | ~60 KB per language | Bundled; refreshed |
 

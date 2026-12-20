@@ -99,7 +99,7 @@ fun SermonsHomeScreen(onBack: () -> Unit, onBook: (String) -> Unit, onPacks: () 
                 AllLanguagesSwitch(all) { options.setAllLanguages(it) }
             }
             if (!hasIndex) {
-                item { PackPrompt(SermonRepository.INDEX, stringResource(R.string.sermons_index_download), stringResource(R.string.sermons_index_missing)) }
+                item { PackPrompt(SermonRepository.INDEX, stringResource(R.string.sermons_index_download), message = stringResource(R.string.sermons_index_missing)) }
             }
             items(counts ?: emptyList(), key = { it.first }) { (bookId, n) ->
                 NavRow(names[bookId] ?: app.content.book(bookId)?.name ?: bookId, pluralStringResource(R.plurals.sermons_count, n, n)) { onBook(bookId) }
@@ -176,7 +176,7 @@ fun SermonListScreen(bookId: String, chapter: Int, verse: Int, onBack: () -> Uni
         RhwTopBar(stringResource(R.string.site_sermons_on, shownRef), onBack = onBack)
         LazyColumn(Modifier.weight(1f).widthIn(max = READING_WIDTH).fillMaxWidth().align(Alignment.CenterHorizontally), contentPadding = PaddingValues(bottom = 24.dp)) {
             if (!hasIndex) {
-                item { PackPrompt(SermonRepository.INDEX, stringResource(R.string.sermons_index_download), stringResource(R.string.sermons_index_missing)) }
+                item { PackPrompt(SermonRepository.INDEX, stringResource(R.string.sermons_index_download), message = stringResource(R.string.sermons_index_missing)) }
                 return@LazyColumn
             }
             if (g == null) return@LazyColumn
@@ -325,7 +325,7 @@ fun SermonReaderScreen(id: String, bookId: String?, chapter: Int, lang: String?,
                         } else {
                             stringResource(R.string.sermons_pack_download, s?.by ?: id.substringBeforeLast('-'))
                         }
-                        PackPrompt(src.pack, label, stringResource(R.string.sermons_not_here))
+                        PackPrompt(src.pack, label, message = stringResource(R.string.sermons_not_here))
                     }
                 }
             }

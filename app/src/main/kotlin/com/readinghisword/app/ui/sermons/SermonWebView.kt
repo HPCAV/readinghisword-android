@@ -105,7 +105,8 @@ fun SermonWebView(
                 wv.tag = page
                 current[0] = page
                 current[1] = Uri.parse(pageUrl).path.orEmpty()
-                wv.loadUrl(pageUrl)
+                // A new query each time, so a changed page (theme, language) is never served from the WebView's cache.
+                wv.loadUrl(pageUrl + "?v=" + Integer.toHexString(page.hashCode()))
             }
         },
     )

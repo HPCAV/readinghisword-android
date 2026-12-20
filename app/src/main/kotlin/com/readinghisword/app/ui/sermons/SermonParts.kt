@@ -57,7 +57,7 @@ object SermonOptions {
  * engine's progress. The size comes from the feed's last manifest; when the app has none yet it asks the feed once.
  */
 @Composable
-fun PackPrompt(packId: String, label: String, message: String? = null, modifier: Modifier = Modifier) {
+fun PackPrompt(packId: String, label: String, modifier: Modifier = Modifier, message: String? = null) {
     val context = LocalContext.current
     val engine = remember { ContentEngine.get(context) }
     val work by engine.work.collectAsState(initial = emptyList())
