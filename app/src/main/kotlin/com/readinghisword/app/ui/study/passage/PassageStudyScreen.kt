@@ -137,7 +137,7 @@ fun PassageStudyScreen(
         value = withContext(Dispatchers.IO) { repo.chapter(slug, chapter) }
     }
     val verseCount = remember(bookId, chapter, studyCh) {
-        (studyCh as? com.readinghisword.app.content.study.StudyChapter)?.verses?.maxOfOrNull { it.v }
+        (studyCh as? com.readinghisword.app.content.study.PassageChapter)?.verses?.maxOfOrNull { it.v }
             ?: app.content.chapter("kjv", bookId, chapter)?.maxOfOrNull { it.first } ?: 0
     }
     val place = if (v > 0) "$bookName $chapter:$v" else "$bookName $chapter"
@@ -166,7 +166,7 @@ fun PassageStudyScreen(
                 .widthIn(max = READING_WIDTH).align(Alignment.CenterHorizontally).padding(horizontal = 20.dp, vertical = 12.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp),
         ) {
-            val ch = studyCh as? com.readinghisword.app.content.study.StudyChapter
+            val ch = studyCh as? com.readinghisword.app.content.study.PassageChapter
             when (tab) {
                 PassageTab.Commentary, PassageTab.CrossRefs -> when {
                     studyCh === LOADING -> Text(stringResource(R.string.site_loading))
@@ -270,7 +270,7 @@ fun PackPrompt(repo: PassageRepository, pack: String, why: String, action: @Comp
 @Composable
 private fun CommentaryTab(
     repo: PassageRepository,
-    ch: com.readinghisword.app.content.study.StudyChapter,
+    ch: com.readinghisword.app.content.study.PassageChapter,
     testament: String,
     bookName: String,
     chapter: Int,
@@ -336,7 +336,7 @@ private fun CommentaryTab(
 
 @Composable
 private fun CrossRefsTab(
-    ch: com.readinghisword.app.content.study.StudyChapter,
+    ch: com.readinghisword.app.content.study.PassageChapter,
     v: Int,
     chapter: Int,
     bookName: String,

@@ -20,7 +20,7 @@ class PassageRepository(private val context: Context, private val content: Conte
 
     private inner class Caches {
         val commentaries by lazy { files.text("study-core", "meta.json")?.let { runCatching { PassageStudy.parseCommentaries(it) }.getOrNull() } ?: emptyList() }
-        val chapters = ConcurrentHashMap<String, StudyChapter>()
+        val chapters = ConcurrentHashMap<String, PassageChapter>()
         val outlines = ConcurrentHashMap<String, List<DickSection>>()
         val texts = ConcurrentHashMap<String, String>()
         val topicNames by lazy { files.text(PassageFiles.TOPICS, "topics/nave/index.json")?.let { runCatching { PassageExtras.topicNames(it) }.getOrNull() } ?: emptyMap() }
@@ -54,7 +54,7 @@ class PassageRepository(private val context: Context, private val content: Conte
     fun hasStudy(slug: String) = files.has(PassageFiles.studyPack(slug))
 
     /** The study chapter, or null when the book's study pack isn't on the device (or the chapter is missing). */
-    fun chapter(slug: String, c: Int): StudyChapter? {
+    fun chapter(slug: String, c: Int): PassageChapter? {
         val key = "$slug/$c"
         val cache = caches.chapters
         cache[key]?.let { return it }

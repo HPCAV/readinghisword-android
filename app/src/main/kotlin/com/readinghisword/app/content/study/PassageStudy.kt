@@ -12,7 +12,7 @@ import kotlinx.serialization.json.intOrNull
 data class CrossRef(val r: String, val label: String, val src: String, val keyword: String, val votes: Int)
 
 /** One verse of a study chapter, without its texts and words (the word-study tools read those). */
-data class StudyVerse(
+data class PassageVerse(
     val v: Int,
     val xref: List<CrossRef>,
     val comm: Map<String, String>,
@@ -20,13 +20,13 @@ data class StudyVerse(
 )
 
 /** A study chapter file (`/study/data/<slug>/<c>.json`): the commentaries' chapter introductions, book prologues (chapter 1) and verse notes. */
-data class StudyChapter(
+data class PassageChapter(
     val chapter: Int,
     val intro: Map<String, String>,
     val prologue: Map<String, String>,
-    val verses: List<StudyVerse>,
+    val verses: List<PassageVerse>,
 ) {
-    fun verse(v: Int): StudyVerse? = verses.firstOrNull { it.v == v }
+    fun verse(v: Int): PassageVerse? = verses.firstOrNull { it.v == v }
 }
 
 /** A commentary from study-core's meta.json. [scope] `ot`/`nt` or null (both); [lang] null means English. */
@@ -54,16 +54,16 @@ data class CommItem(val kind: Kind, val html: String, val range: String, val sta
 object PassageStudy {
     private val json = Json { ignoreUnknownKeys = true }
 
-    fun parseChapter(text: String): StudyChapter {
+    fun parseChapter(text: String): PassageChapter {
         val o = json.parseToJsonElement(text) as JsonObject
-        return StudyChapter(
+        return PassageChapter(
             chapter = (o["chapter"] as? JsonPrimitive)?.intOrNull ?: 0,
             intro = strMap(o["intro"]),
             prologue = strMap(o["prologue"]),
             verses = (o["verses"] as? JsonArray)?.mapNotNull { el ->
                 val x = el as? JsonObject ?: return@mapNotNull null
                 val v = (x["v"] as? JsonPrimitive)?.intOrNull ?: return@mapNotNull null
-                StudyVerse(
+                PassageVerse(
                     v = v,
                     xref = (x["xref"] as? JsonArray)?.mapNotNull { r ->
                         val ro = r as? JsonObject ?: return@mapNotNull null
@@ -94,7 +94,7 @@ object PassageStudy {
     }
 
     /** Whether [ch] has anything from commentary [cid] (the site's hasCommHere). */
-    fun hasComm(ch: StudyChapter, cid: String): Boolean =
+    fun hasComm(ch: PassageChapter, cid: String): Boolean =
         ch.intro.containsKey(cid) || ch.prologue.containsKey(cid) || ch.verses.any { it.comm.containsKey(cid) }
 
     /**
@@ -102,7 +102,7 @@ object PassageStudy {
      * first, then English, then the rest, each group in the site's order (study/app.js commsHere). Commentaries
      * the chapter file has but meta.json doesn't list are added at the end under their id.
      */
-    fun commentariesHere(all: List<Commentary>, ch: StudyChapter, testament: String, uiLang: String): List<Commentary> {
+    fun commentariesHere(all: List<Commentary>, ch: PassageChapter, testament: String, uiLang: String): List<Commentary> {
         val known = all.map { it.id }.toSet()
         val extra = (ch.intro.keys + ch.prologue.keys + ch.verses.flatMap { it.comm.keys }).distinct()
             .filter { it !in known }.map { Commentary(it, it, it, "", null, null) }
@@ -112,8 +112,8 @@ object PassageStudy {
     }
 
     /** The note of [cid] in force at verse [v] of chapter [ch] (study/app.js commForIn). */
-    fun commFor(ch: StudyChapter, cid: String, v: Int): CommNote? {
-        var best: StudyVerse? = null
+    fun commFor(ch: PassageChapter, cid: String, v: Int): CommNote? {
+        var best: PassageVerse? = null
         for (x in ch.verses) {
             if (x.v > v) break
             if (x.comm.containsKey(cid)) best = x
@@ -136,7 +136,7 @@ object PassageStudy {
     }
 
     /** The commentator's whole chapter, prologue (chapter 1) and introduction first (study/app.js renderCommList). */
-    fun commList(ch: StudyChapter, cid: String): List<CommItem> {
+    fun commList(ch: PassageChapter, cid: String): List<CommItem> {
         val c = ch.chapter
         val out = mutableListOf<CommItem>()
         if (c == 1) ch.prologue[cid]?.let { out += CommItem(CommItem.Kind.PROLOGUE, it, "", c * 1000, c * 1000) }
@@ -166,7 +166,7 @@ object PassageStudy {
     }
 
     /** A verse's cross-references, most votes first (study/app.js renderVerseXref). */
-    fun crossRefs(v: StudyVerse?): List<CrossRef> = v?.xref?.sortedByDescending { it.votes } ?: emptyList()
+    fun crossRefs(v: PassageVerse?): List<CrossRef> = v?.xref?.sortedByDescending { it.votes } ?: emptyList()
 
     private val RANGE = Regex("""(\d+):(\d+)(?:\s*[-–]\s*(?:(\d+):)?(\d+))?""")
 
