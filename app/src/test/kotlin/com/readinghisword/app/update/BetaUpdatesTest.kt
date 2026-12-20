@@ -20,6 +20,10 @@ class BetaUpdatesTest {
         assertEquals(BetaUpdates.DOWNLOAD_PAGE, BetaUpdates.parse(latest.replace("https://readinghisword", "http://readinghisword"), sdk = 30)?.url)
     }
 
+    @Test fun sendsReadersToTheSiteForOtherHosts() {
+        assertEquals(BetaUpdates.DOWNLOAD_PAGE, BetaUpdates.parse(latest.replace("https://readinghisword.com/app/beta", "https://github.com/x/releases/download/v0.4.0"), sdk = 30)?.url)
+    }
+
     @Test fun ignoresBrokenFiles() {
         assertNull(BetaUpdates.parse("<html>not found</html>", sdk = 30))
         assertNull(BetaUpdates.parse("{\"versionName\":\"1\"}", sdk = 30))

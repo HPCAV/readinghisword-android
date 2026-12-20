@@ -68,7 +68,8 @@ class BetaUpdates(private val context: Context, private val feedUrl: String = LA
             val code = o.getValue("versionCode").jsonPrimitive.int
             val minSdk = o["minSdk"]?.jsonPrimitive?.intOrNull ?: 0
             if (minSdk > sdk) return null
-            val url = o["url"]?.jsonPrimitive?.content?.takeIf { it.startsWith("https://") } ?: DOWNLOAD_PAGE
+            // Only a download on the site itself (the GitHub release behind it is private).
+            val url = o["url"]?.jsonPrimitive?.content?.takeIf { it.startsWith("https://readinghisword.com/") } ?: DOWNLOAD_PAGE
             BetaUpdate(o["versionName"]?.jsonPrimitive?.content ?: code.toString(), code, url)
         }.getOrNull()
     }

@@ -103,9 +103,13 @@ jobs:
           [ -f "$apk" ] || { echo "::error::No signed APK (is signing configured?)"; ls -R app/build/outputs/apk; exit 1; }
           apksigner=$(ls -d "$ANDROID_HOME"/build-tools/*/ | sort -V | tail -1)apksigner
           "$apksigner" verify --verbose --print-certs "$apk" | tee "$RUNNER_TEMP/certs.txt"
-          cert=$(sed -nE 's/^(Signer #1|V[0-9.]+ Signer):? certificate SHA-256 digest: //p' "$RUNNER_TEMP/certs.txt" | head -1)
+          # apksigner prints "Signer #1 certificate SHA-256 digest:" or, for v2-only APKs (minSdk 24+),
+          # "V2 Signer: certificate SHA-256 digest:".
+          cert=$(grep -m1 'certificate SHA-256 digest:' "$RUNNER_TEMP/certs.txt" | sed 's/.*digest: //' | tr -d ' :')
           [ -n "$cert" ] || { echo "::error::No signer certificate"; exit 1; }
           cert=$(echo "$cert" | tr 'a-f' 'A-F' | sed 's/../&:/g; s/:$//')
+          expected="29:8F:15:CF:75:40:76:AF:A4:98:E2:E6:F0:DB:7C:72:F8:45:69:73:F2:04:EB:22:C2:90:B9:93:C4:BF:85:4B"
+          [ "$cert" = "$expected" ] || { echo "::error::Signed with $cert, not the release key $expected"; exit 1; }
           mkdir -p dist
           name=${{ steps.v.outputs.name }}
           file="readinghisword-$name.apk"
