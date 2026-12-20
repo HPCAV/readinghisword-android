@@ -28,6 +28,9 @@ import com.readinghisword.app.ui.more.LanguageScreen
 import com.readinghisword.app.ui.more.LicensesScreen
 import com.readinghisword.app.ui.more.MoreScreen
 import com.readinghisword.app.ui.notes.NotesScreen
+import com.readinghisword.app.ui.today.McheyneScreen
+import com.readinghisword.app.ui.today.PlanSetupScreen
+import com.readinghisword.app.ui.today.SeriesPlanScreen
 import com.readinghisword.app.ui.today.TodayScreen
 
 private object Routes {
@@ -45,11 +48,15 @@ private object Routes {
     const val DOWNLOADS = "more/downloads"
     const val ABOUT = "more/about"
     const val LICENSES = "more/licenses"
+    const val PLAN = "plan"
+    const val PLAN_SETUP = "plan/setup?series={series}"
+    const val MCHEYNE = "plan/mcheyne"
 
     fun series(slug: String) = "series/$slug"
     fun lesson(id: String) = "lesson/$id"
     fun chapters(book: String) = "chapters/$book"
     fun read(book: String, chapter: Int, v: Int = 0) = "read/$book/$chapter?v=$v"
+    fun planSetup(series: String? = null) = "plan/setup" + (series?.let { "?series=$it" } ?: "")
 }
 
 private fun tabFor(route: String?): Destination = when {
@@ -112,11 +119,45 @@ private fun AppNavHost(nav: NavHostController) {
     val openPassage: (String, Int, Int) -> Unit = { b, c, v -> nav.navigate(Routes.read(b, c, v)) }
     NavHost(nav, startDestination = Routes.TODAY) {
         composable(Routes.TODAY) {
-            TodayScreen(onLesson = openLesson, onChapter = { b, c -> openPassage(b, c, 0) }, onSeries = openSeries)
+            TodayScreen(
+                onLesson = openLesson,
+                onChapter = { b, c -> openPassage(b, c, 0) },
+                onSeries = openSeries,
+                onPlan = { nav.navigate(Routes.PLAN) },
+                onMcheyne = { nav.navigate(Routes.MCHEYNE) },
+            )
         }
+        // Reading plans, under Today (the website's #/app/today).
+        composable(Routes.PLAN) {
+            SeriesPlanScreen(
+                onBack = { nav.popBackStack() },
+                onChange = { nav.navigate(Routes.planSetup()) },
+                onLesson = openLesson,
+                onPassage = openPassage,
+                onMcheyne = { nav.navigate(Routes.MCHEYNE) },
+            )
+        }
+        composable(Routes.PLAN_SETUP, listOf(navArgument("series") { type = NavType.StringType; nullable = true; defaultValue = null })) { e ->
+            PlanSetupScreen(
+                preSeries = e.arguments?.getString("series"),
+                onBack = { nav.popBackStack() },
+                onDone = {
+                    // Back to the plan: the one below, or a new one when setup came from a series page.
+                    if (!nav.popBackStack(Routes.PLAN, inclusive = false)) {
+                        nav.navigate(Routes.PLAN) { popUpTo(Routes.PLAN_SETUP) { inclusive = true } }
+                    }
+                },
+            )
+        }
+        composable(Routes.MCHEYNE) { McheyneScreen(onBack = { nav.popBackStack() }, onPassage = openPassage) }
         composable(Routes.LESSONS) { LessonsHomeScreen(onSeries = openSeries, onLesson = openLesson, onPassage = openPassage) }
         composable(Routes.SERIES, listOf(navArgument("slug") { type = NavType.StringType })) { e ->
-            SeriesScreen(e.arguments?.getString("slug").orEmpty(), onBack = { nav.popBackStack() }, onLesson = openLesson)
+            SeriesScreen(
+                e.arguments?.getString("slug").orEmpty(),
+                onBack = { nav.popBackStack() },
+                onLesson = openLesson,
+                onStartPlan = { slug -> nav.navigate(Routes.planSetup(slug)) },
+            )
         }
         composable(Routes.LESSON, listOf(navArgument("id") { type = NavType.StringType })) { e ->
             LessonScreen(
@@ -172,6 +213,7 @@ private fun AppNavHost(nav: NavHostController) {
                 onDownloads = { nav.navigate(Routes.DOWNLOADS) },
                 onAbout = { nav.navigate(Routes.ABOUT) },
                 onLicenses = { nav.navigate(Routes.LICENSES) },
+                onMcheyne = { nav.navigate(Routes.MCHEYNE) },
             )
         }
         composable(Routes.LANGUAGE) { LanguageScreen(onBack = { nav.popBackStack() }) }

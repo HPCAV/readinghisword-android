@@ -4,6 +4,8 @@
 
     <!-- Content downloads from readinghisword.com only. No other network use, no analytics. -->
     <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Reading-plan reminders, only if the reader turns them on (Android 13+ asks). -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
     <application
         android:name=".RhwApplication"

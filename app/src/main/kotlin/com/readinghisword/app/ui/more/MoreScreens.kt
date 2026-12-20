@@ -47,7 +47,7 @@ import com.readinghisword.app.ui.common.rhwApp
 import kotlinx.coroutines.launch
 
 @Composable
-fun MoreScreen(onLanguage: () -> Unit, onDisplay: () -> Unit, onDownloads: () -> Unit, onAbout: () -> Unit, onLicenses: () -> Unit) {
+fun MoreScreen(onLanguage: () -> Unit, onDisplay: () -> Unit, onDownloads: () -> Unit, onAbout: () -> Unit, onLicenses: () -> Unit, onMcheyne: () -> Unit = {}) {
     val context = LocalContext.current
     val lang = remember { Languages.current(context) }
     Column(Modifier.fillMaxSize()) {
@@ -61,6 +61,7 @@ fun MoreScreen(onLanguage: () -> Unit, onDisplay: () -> Unit, onDownloads: () ->
         Row(stringResource(R.string.settings_language), lang.name, onLanguage)
         Row(stringResource(R.string.display_title), stringResource(R.string.display_summary), onDisplay)
         Row(stringResource(R.string.downloads_title), stringResource(R.string.downloads_summary), onDownloads)
+        Row(stringResource(R.string.site_plan_mcheyne), stringResource(R.string.mcheyne_intro), onMcheyne)
         Row(stringResource(R.string.site_about_app), null, onAbout)
         Row(stringResource(R.string.licenses), null, onLicenses)
         Row(stringResource(R.string.website), "readinghisword.com") {
