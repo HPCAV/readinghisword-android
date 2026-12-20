@@ -14,7 +14,7 @@ data class DickOnChapter(val here: List<DickSection>, val parallel: List<Pair<Le
  * dictionaries, topics, the harmony and teaching pictures. Blocking reads (call off the main thread);
  * parsed files are cached until the content engine installs, updates or removes a pack.
  */
-class PassageRepository(context: Context, private val content: ContentRepository) {
+class PassageRepository(private val context: Context, private val content: ContentRepository) {
     val files = PassageFiles(context)
 
     private inner class Caches {
@@ -121,8 +121,13 @@ class PassageRepository(context: Context, private val content: ContentRepository
     companion object {
         @Volatile private var instance: PassageRepository? = null
 
-        fun get(context: Context, content: ContentRepository): PassageRepository = instance ?: synchronized(this) {
-            instance ?: PassageRepository(context.applicationContext, content).also { instance = it }
+        /** One per application (a new one if the application object changed, as between Robolectric tests). */
+        fun get(context: Context, content: ContentRepository): PassageRepository {
+            val app = context.applicationContext
+            instance?.takeIf { it.context === app && it.content === content }?.let { return it }
+            return synchronized(this) {
+                instance?.takeIf { it.context === app && it.content === content } ?: PassageRepository(app, content).also { instance = it }
+            }
         }
     }
 }

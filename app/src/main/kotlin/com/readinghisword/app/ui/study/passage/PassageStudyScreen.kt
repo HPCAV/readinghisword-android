@@ -33,6 +33,7 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
@@ -111,7 +112,7 @@ fun PassageStudyScreen(
     val names = rememberBookNames()
     val bookName = names[bookId] ?: book?.name ?: bookId
     val generation by ContentEvents.generation.collectAsState()
-    var v by rememberSaveable(bookId, chapter) { mutableStateOf(verse) }
+    var v by rememberSaveable(bookId, chapter) { mutableIntStateOf(verse) }
     var tab by rememberSaveable { mutableStateOf(initialTab) }
     var dictOpen by rememberSaveable(bookId, chapter) { mutableStateOf<String?>(null) }   // "slug|src|base"
     var topicOpen by rememberSaveable(bookId, chapter) { mutableStateOf<String?>(null) }
@@ -353,7 +354,7 @@ private fun CrossRefsTab(
         Note(stringResource(R.string.site_no_xref))
         return
     }
-    var shown by rememberSaveable(v) { mutableStateOf(30) }
+    var shown by rememberSaveable(v) { mutableIntStateOf(30) }
     list.take(shown).forEach { x ->
         val t = StudyRefs.parseDataR(x.r) ?: return@forEach
         val label = StudyRefs.label(x.r) { id -> names[id] ?: id }

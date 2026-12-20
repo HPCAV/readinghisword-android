@@ -3,12 +3,15 @@ package com.readinghisword.app.ui
 import androidx.compose.ui.test.hasClickAction
 import androidx.compose.ui.test.hasContentDescription
 import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.hasSetTextAction
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performTextReplacement
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.work.Configuration
 import androidx.work.WorkManager
 import com.readinghisword.app.R
 import org.junit.Assert.assertTrue
+import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.annotation.Config
@@ -17,11 +20,27 @@ import org.robolectric.annotation.Config
 @RunWith(AndroidJUnit4::class)
 @Config(sdk = [36], qualifiers = PHONE)
 class PassageStudyUiTest : UiTestBase() {
+    // The app's WorkManager starts through androidx.startup, which Robolectric doesn't run. Nothing runs a download
+    // here (and nothing is fetched): the tests only check that a missing pack is queued through the content engine.
+    @Before
+    fun workManager() {
+        if (!WorkManager.isInitialized()) WorkManager.initialize(app, Configuration.Builder().setExecutor { }.build())
+    }
+
+    /** installTestPack, again if the app's start-up recovery (content-recover thread) cleared the half-written folder. */
+    private fun install(id: String, base: String, files: Map<String, String>) {
+        repeat(5) {
+            if (runCatching { installTestPack(app, id, base, files) }.isSuccess && java.io.File(app.filesDir, "content/$id/pack.json").isFile) return
+            Thread.sleep(200)
+        }
+        error("could not install $id")
+    }
+
     private fun fixture(name: String) = javaClass.getResourceAsStream("/passage/$name")!!.use { it.readBytes().decodeToString() }
 
     @Test
     fun studyAVerseWithItsPackInstalled() {
-        installTestPack(app, "study-jude", "/study/data/jude/", mapOf("1.json" to fixture("jude-1.json")))
+        install("study-jude", "/study/data/jude/", mapOf("1.json" to fixture("jude-1.json")))
         launch()
         openPassage("Jude 1:3", "Jude 1:3")
         waitFor(descStartsWith("3. ")).performClick()
@@ -55,9 +74,6 @@ class PassageStudyUiTest : UiTestBase() {
 
     @Test
     fun missingPackOffersItsDownload() {
-        // The app's WorkManager starts through androidx.startup, which Robolectric doesn't run. Nothing runs the
-        // download here (and nothing is fetched): the test only checks it is queued through the content engine.
-        WorkManager.initialize(app, Configuration.Builder().setExecutor { }.build())
         launch()
         openPassage("Genesis 1", "Genesis 1")
         waitFor(hasContentDescription(str(R.string.site_study_helps)) and hasClickAction()).performClick()
@@ -71,5 +87,49 @@ class PassageStudyUiTest : UiTestBase() {
         // Dick Clark's outlines are bundled: his tab works without the pack.
         node(str(R.string.passage_tab_dick)).performClick()
         waitForText(str(R.string.site_dick_all, "Genesis 1"))
+    }
+
+    @Test
+    fun dictionaryTopicsAndHarmony() {
+        install(
+            "dict", "/study/data/dict/",
+            mapOf("alias.json" to fixture("alias.json"), "links/jude.json" to fixture("links-jude.json"), "easton/j.json" to fixture("easton-j.json")),
+        )
+        install(
+            "topics", "/study/data/",
+            mapOf(
+                "topics/byverse/jude.json" to fixture("topics-byverse-jude.json"),
+                "topics/nave/b.json" to fixture("nave-b.json"),
+                "topics/nave/index.json" to """[["balaam","Balaam"],["blessing","Blessing"]]""",
+                "extra/harmony.json" to fixture("harmony.json"),
+            ),
+        )
+        launch()
+        openPassage("Jude 1:1", "Jude 1:1")
+        waitFor(descStartsWith("1. ")).performClick()
+        waitFor(button(str(R.string.site_study_helps))).performClick()
+        node(str(R.string.passage_tab_dict)).performClick()
+        // The words of the verse with entries (dict/links), then Easton's entry with Smith's and the ISBE beside it.
+        waitFor(button("James")).performClick()
+        waitForText("Smith")
+        waitForText("ISBE")
+        waitForText(str(R.string.passage_all_words), substring = true)
+        shot("44_study_dictionary")
+        node(str(R.string.passage_tab_topics)).performClick()
+        waitFor(button("Balaam")).performClick()
+        waitForText("A prophet", substring = true)
+        waitForText(str(R.string.passage_nave_license))
+        shot("45_study_topic")
+        back()
+        // The harmony of the Gospels on Matthew 5:5.
+        back()
+        tab(R.string.site_t_study)
+        waitFor(hasSetTextAction()).performTextReplacement("Matthew 5:5")
+        waitFor(button("Matthew 5:5")).performClick()
+        waitFor(descStartsWith("5. ")).performClick()
+        waitFor(button(str(R.string.site_study_helps))).performClick()
+        node(str(R.string.passage_tab_topics)).performClick()
+        waitForText("§54", substring = true)
+        waitForText("Luke 6:20–26", substring = true)
     }
 }
