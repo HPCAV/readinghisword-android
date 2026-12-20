@@ -392,8 +392,10 @@ private fun DickTab(
     onLink: (String) -> Unit,
     onLesson: (String) -> Unit,
 ) {
+    val context = LocalContext.current
+    val lang = remember { com.readinghisword.app.ui.Languages.current(context).code }
     val data by produceState<com.readinghisword.app.content.study.DickOnChapter?>(null, slug, chapter, generation) {
-        value = withContext(Dispatchers.IO) { repo.dickOn(slug, chapter) }
+        value = withContext(Dispatchers.IO) { repo.dickOn(slug, chapter, lang) }
     }
     val d = data
     if (d == null) {
@@ -432,7 +434,8 @@ private fun DickTab(
         Note(stringResource(R.string.site_lesson_of, fmtDate(l.date), l.passage))
         secs.forEach { DickSectionView(it, it.ref.book.name, false, onLink, onLesson) }
     }
-    License("Dick Clark · " + stringResource(R.string.site_pd_cc0))
+    val tr = (d.here + d.parallel.flatMap { it.second }).any { it.translated }
+    License("Dick Clark · " + stringResource(R.string.site_pd_cc0) + if (tr) " · " + stringResource(R.string.site_dick_tr_note) else "")
 }
 
 private fun DickClark_pick(all: List<DickSection>, c: Int, v: Int) = com.readinghisword.app.content.study.DickClark.pick(all, c, v)

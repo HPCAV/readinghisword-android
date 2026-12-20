@@ -64,14 +64,19 @@ class PassageRepository(private val context: Context, private val content: Conte
         return ch
     }
 
-    /** Dick Clark's outline sections on chapter [c] of the book [slug] (from the bundled lessons and English outlines). */
-    fun dickOn(slug: String, c: Int): DickOnChapter {
+    /**
+     * Dick Clark's outline sections on chapter [c] of the book [slug], from the bundled lessons and English outlines;
+     * in the reader's interface language [lang] where its translated outlines (outlines-<lang>) are on the device.
+     */
+    fun dickOn(slug: String, c: Int, lang: String = "en"): DickOnChapter {
         val books = content.books
         val cands = DickClark.lessonsForChapter(content.lessons, slug, c, books)
         val per = linkedMapOf<Lesson, List<DickSection>>()
         for (l in cands) {
-            per[l] = caches.outlines.getOrPut(l.id) {
-                content.outlineHtml(l.id)?.let { runCatching { DickClark.segment(it, l, books) }.getOrNull() } ?: emptyList()
+            per[l] = caches.outlines.getOrPut(l.id + "|" + lang) {
+                val o = if (lang == "en") null else content.outline(l.id, lang)
+                val en = o?.english ?: content.outlineHtml(l.id)
+                en?.let { runCatching { DickClark.segment(it, l, books, if (o?.english != null) o.html else null) }.getOrNull() } ?: emptyList()
             }
         }
         val here = DickClark.sectionsOn(per.values.flatten(), slug, c)

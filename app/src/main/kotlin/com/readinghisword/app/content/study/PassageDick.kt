@@ -24,8 +24,11 @@ data class SectionRef(val book: BibleBook, val c1: Int, val v1: Int, val c2: Int
     }
 }
 
-/** One section of one of Dick's outlines: a top-level item or paragraph, with the verses it's on. [n]: its place in the outline. */
-data class DickSection(val ref: SectionRef, val html: String, val lesson: Lesson, val n: Int)
+/**
+ * One section of one of Dick's outlines: a top-level item or paragraph, with the verses it's on. [n]: its place in
+ * the outline. [translated]: [html] is from the reader's language's outline (the verses are found from the English).
+ */
+data class DickSection(val ref: SectionRef, val html: String, val lesson: Lesson, val n: Int, val translated: Boolean = false)
 
 /** The sections to show for a verse, and why: [how] NEAREST when none covers it and the nearest before it is shown. */
 data class DickPick(val list: List<DickSection>, val how: How) {
@@ -122,16 +125,28 @@ object DickClark {
     private val CLASS_CENTER = Regex("""\bclass\s*=\s*["'][^"']*\bcenter\b""")
     private val TYPE_ATTR = Regex("""\btype\s*=\s*["']([^"']*)["']""")
 
-    /** [html]'s outline cut into sections, each with the verses it is on (study/app.js segmentOutline). */
-    fun segment(html: String, lesson: Lesson, books: List<BibleBook>): List<DickSection> {
+    private val BLOCKS = setOf("p", "li", "ol", "ul", "div", "table", "figure", "blockquote", "h1", "h2", "h3", "h4", "h5", "h6")
+
+    /**
+     * [html]'s outline cut into sections, each with the verses it is on (study/app.js segmentOutline). With
+     * [translated] (the same outline in the reader's language, block for block), sections show the translation.
+     */
+    fun segment(html: String, lesson: Lesson, books: List<BibleBook>, translated: String? = null): List<DickSection> {
         val root = OutlineHtml.parse(html)
         val art = root.descendants().firstOrNull { it.name == "article" } ?: return emptyList()
         val secs = mutableListOf<DickSection>()
+        // English block -> translated block, when both have the same blocks (the site's tmap).
+        val trMap: Map<OutlineHtml.Node, OutlineHtml.Node>? = translated?.let { tr ->
+            val tart = OutlineHtml.parse(tr).let { r -> r.descendants().firstOrNull { it.name == "article" } ?: r }
+            val eb = art.descendants().filter { it.name in BLOCKS }.toList()
+            val tb = tart.descendants().filter { it.name in BLOCKS }.toList()
+            if (eb.isNotEmpty() && eb.size == tb.size) eb.zip(tb).toMap() else null
+        }
         val r0 = parsePassage(lesson.passage, books).firstOrNull()
         var book = r0?.let { r -> books.firstOrNull { it.slug == r.b } }
         var c = r0?.c1 ?: 1
         var prev: SectionRef? = null
-        fun outer(n: OutlineHtml.Node) = html.substring(n.start, if (n.end >= 0) n.end else html.length)
+        fun outer(n: OutlineHtml.Node, src: String = html) = src.substring(n.start, if (n.end >= 0) n.end else src.length)
         fun add(node: OutlineHtml.Node, header: String, wrap: String?) {
             val full = node.text(html).replace(Regex("\\s+"), " ")
             var ref = headingRef(header, book, books)
@@ -152,8 +167,9 @@ object DickClark {
             book = ref.book
             c = ref.c2
             prev = ref
-            val body = outer(node)
-            secs += DickSection(ref, if (wrap != null) "<$wrap>$body</${wrap.substringBefore(' ')}>" else body, lesson, secs.size)
+            val tNode = trMap?.get(node)
+            val body = if (tNode != null) outer(tNode, translated!!) else outer(node)
+            secs += DickSection(ref, if (wrap != null) "<$wrap>$body</${wrap.substringBefore(' ')}>" else body, lesson, secs.size, tNode != null)
         }
         for (el in art.children) {
             val openTag = html.substring(el.start, el.contentStart)

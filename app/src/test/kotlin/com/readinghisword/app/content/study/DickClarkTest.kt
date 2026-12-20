@@ -94,4 +94,17 @@ class DickClarkTest {
         assertEquals("Genesis 3:5", SectionRef(g, 3, 5, 3, 5).label())
         assertEquals("Genesis 3", SectionRef(g, 3, 5, 3, 5, weak = true).label())
     }
+
+    @Test fun translatedOutlinesShowTheTranslationWithTheEnglishReferences() {
+        val en = Fixtures.text("outline-jude-1.html")
+        // The translation has the same blocks; its headings needn't carry references the English way.
+        val es = en.replace("Greetings", "Saludos").replace("(<em>Read</em> Jude 1:1–2)", "(<em>Lea</em> Judas 1)")
+        val secs = DickClark.segment(en, Fixtures.judeLesson, books, es)
+        val greet = secs.first { "Saludos" in it.html }
+        assertEquals("Jude 1:1–2", greet.ref.label())
+        assertTrue(greet.translated)
+        // Blocks that don't line up: the English, as on the site.
+        val off = DickClark.segment(en, Fixtures.judeLesson, books, es.replaceFirst("<ol>", "<ol><li>extra</li>"))
+        assertTrue(off.none { it.translated || "Saludos" in it.html })
+    }
 }
