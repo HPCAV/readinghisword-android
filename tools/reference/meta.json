@@ -1,0 +1,762 @@
+{
+ "books": [
+  {
+   "id": "Gen",
+   "slug": "genesis",
+   "name": "Genesis",
+   "chapters": 50,
+   "t": "ot"
+  },
+  {
+   "id": "Exo",
+   "slug": "exodus",
+   "name": "Exodus",
+   "chapters": 40,
+   "t": "ot"
+  },
+  {
+   "id": "Lev",
+   "slug": "leviticus",
+   "name": "Leviticus",
+   "chapters": 27,
+   "t": "ot"
+  },
+  {
+   "id": "Num",
+   "slug": "numbers",
+   "name": "Numbers",
+   "chapters": 36,
+   "t": "ot"
+  },
+  {
+   "id": "Deu",
+   "slug": "deuteronomy",
+   "name": "Deuteronomy",
+   "chapters": 34,
+   "t": "ot"
+  },
+  {
+   "id": "Jos",
+   "slug": "joshua",
+   "name": "Joshua",
+   "chapters": 24,
+   "t": "ot"
+  },
+  {
+   "id": "Jdg",
+   "slug": "judges",
+   "name": "Judges",
+   "chapters": 21,
+   "t": "ot"
+  },
+  {
+   "id": "Rut",
+   "slug": "ruth",
+   "name": "Ruth",
+   "chapters": 4,
+   "t": "ot"
+  },
+  {
+   "id": "1Sa",
+   "slug": "1-samuel",
+   "name": "1 Samuel",
+   "chapters": 31,
+   "t": "ot"
+  },
+  {
+   "id": "2Sa",
+   "slug": "2-samuel",
+   "name": "2 Samuel",
+   "chapters": 24,
+   "t": "ot"
+  },
+  {
+   "id": "1Ki",
+   "slug": "1-kings",
+   "name": "1 Kings",
+   "chapters": 22,
+   "t": "ot"
+  },
+  {
+   "id": "2Ki",
+   "slug": "2-kings",
+   "name": "2 Kings",
+   "chapters": 25,
+   "t": "ot"
+  },
+  {
+   "id": "1Ch",
+   "slug": "1-chronicles",
+   "name": "1 Chronicles",
+   "chapters": 29,
+   "t": "ot"
+  },
+  {
+   "id": "2Ch",
+   "slug": "2-chronicles",
+   "name": "2 Chronicles",
+   "chapters": 36,
+   "t": "ot"
+  },
+  {
+   "id": "Ezr",
+   "slug": "ezra",
+   "name": "Ezra",
+   "chapters": 10,
+   "t": "ot"
+  },
+  {
+   "id": "Neh",
+   "slug": "nehemiah",
+   "name": "Nehemiah",
+   "chapters": 13,
+   "t": "ot"
+  },
+  {
+   "id": "Est",
+   "slug": "esther",
+   "name": "Esther",
+   "chapters": 10,
+   "t": "ot"
+  },
+  {
+   "id": "Job",
+   "slug": "job",
+   "name": "Job",
+   "chapters": 42,
+   "t": "ot"
+  },
+  {
+   "id": "Psa",
+   "slug": "psalms",
+   "name": "Psalms",
+   "chapters": 150,
+   "t": "ot"
+  },
+  {
+   "id": "Pro",
+   "slug": "proverbs",
+   "name": "Proverbs",
+   "chapters": 31,
+   "t": "ot"
+  },
+  {
+   "id": "Ecc",
+   "slug": "ecclesiastes",
+   "name": "Ecclesiastes",
+   "chapters": 12,
+   "t": "ot"
+  },
+  {
+   "id": "Sng",
+   "slug": "song-of-songs",
+   "name": "Song of Songs",
+   "chapters": 8,
+   "t": "ot"
+  },
+  {
+   "id": "Isa",
+   "slug": "isaiah",
+   "name": "Isaiah",
+   "chapters": 66,
+   "t": "ot"
+  },
+  {
+   "id": "Jer",
+   "slug": "jeremiah",
+   "name": "Jeremiah",
+   "chapters": 52,
+   "t": "ot"
+  },
+  {
+   "id": "Lam",
+   "slug": "lamentations",
+   "name": "Lamentations",
+   "chapters": 5,
+   "t": "ot"
+  },
+  {
+   "id": "Ezk",
+   "slug": "ezekiel",
+   "name": "Ezekiel",
+   "chapters": 48,
+   "t": "ot"
+  },
+  {
+   "id": "Dan",
+   "slug": "daniel",
+   "name": "Daniel",
+   "chapters": 12,
+   "t": "ot"
+  },
+  {
+   "id": "Hos",
+   "slug": "hosea",
+   "name": "Hosea",
+   "chapters": 14,
+   "t": "ot"
+  },
+  {
+   "id": "Jol",
+   "slug": "joel",
+   "name": "Joel",
+   "chapters": 3,
+   "t": "ot"
+  },
+  {
+   "id": "Amo",
+   "slug": "amos",
+   "name": "Amos",
+   "chapters": 9,
+   "t": "ot"
+  },
+  {
+   "id": "Oba",
+   "slug": "obadiah",
+   "name": "Obadiah",
+   "chapters": 1,
+   "t": "ot"
+  },
+  {
+   "id": "Jon",
+   "slug": "jonah",
+   "name": "Jonah",
+   "chapters": 4,
+   "t": "ot"
+  },
+  {
+   "id": "Mic",
+   "slug": "micah",
+   "name": "Micah",
+   "chapters": 7,
+   "t": "ot"
+  },
+  {
+   "id": "Nam",
+   "slug": "nahum",
+   "name": "Nahum",
+   "chapters": 3,
+   "t": "ot"
+  },
+  {
+   "id": "Hab",
+   "slug": "habakkuk",
+   "name": "Habakkuk",
+   "chapters": 3,
+   "t": "ot"
+  },
+  {
+   "id": "Zep",
+   "slug": "zephaniah",
+   "name": "Zephaniah",
+   "chapters": 3,
+   "t": "ot"
+  },
+  {
+   "id": "Hag",
+   "slug": "haggai",
+   "name": "Haggai",
+   "chapters": 2,
+   "t": "ot"
+  },
+  {
+   "id": "Zec",
+   "slug": "zechariah",
+   "name": "Zechariah",
+   "chapters": 14,
+   "t": "ot"
+  },
+  {
+   "id": "Mal",
+   "slug": "malachi",
+   "name": "Malachi",
+   "chapters": 4,
+   "t": "ot"
+  },
+  {
+   "id": "Mat",
+   "slug": "matthew",
+   "name": "Matthew",
+   "chapters": 28,
+   "t": "nt"
+  },
+  {
+   "id": "Mrk",
+   "slug": "mark",
+   "name": "Mark",
+   "chapters": 16,
+   "t": "nt"
+  },
+  {
+   "id": "Luk",
+   "slug": "luke",
+   "name": "Luke",
+   "chapters": 24,
+   "t": "nt"
+  },
+  {
+   "id": "Jhn",
+   "slug": "john",
+   "name": "John",
+   "chapters": 21,
+   "t": "nt"
+  },
+  {
+   "id": "Act",
+   "slug": "acts",
+   "name": "Acts",
+   "chapters": 28,
+   "t": "nt"
+  },
+  {
+   "id": "Rom",
+   "slug": "romans",
+   "name": "Romans",
+   "chapters": 16,
+   "t": "nt"
+  },
+  {
+   "id": "1Co",
+   "slug": "1-corinthians",
+   "name": "1 Corinthians",
+   "chapters": 16,
+   "t": "nt"
+  },
+  {
+   "id": "2Co",
+   "slug": "2-corinthians",
+   "name": "2 Corinthians",
+   "chapters": 13,
+   "t": "nt"
+  },
+  {
+   "id": "Gal",
+   "slug": "galatians",
+   "name": "Galatians",
+   "chapters": 6,
+   "t": "nt"
+  },
+  {
+   "id": "Eph",
+   "slug": "ephesians",
+   "name": "Ephesians",
+   "chapters": 6,
+   "t": "nt"
+  },
+  {
+   "id": "Php",
+   "slug": "philippians",
+   "name": "Philippians",
+   "chapters": 4,
+   "t": "nt"
+  },
+  {
+   "id": "Col",
+   "slug": "colossians",
+   "name": "Colossians",
+   "chapters": 4,
+   "t": "nt"
+  },
+  {
+   "id": "1Th",
+   "slug": "1-thessalonians",
+   "name": "1 Thessalonians",
+   "chapters": 5,
+   "t": "nt"
+  },
+  {
+   "id": "2Th",
+   "slug": "2-thessalonians",
+   "name": "2 Thessalonians",
+   "chapters": 3,
+   "t": "nt"
+  },
+  {
+   "id": "1Ti",
+   "slug": "1-timothy",
+   "name": "1 Timothy",
+   "chapters": 6,
+   "t": "nt"
+  },
+  {
+   "id": "2Ti",
+   "slug": "2-timothy",
+   "name": "2 Timothy",
+   "chapters": 4,
+   "t": "nt"
+  },
+  {
+   "id": "Tit",
+   "slug": "titus",
+   "name": "Titus",
+   "chapters": 3,
+   "t": "nt"
+  },
+  {
+   "id": "Phm",
+   "slug": "philemon",
+   "name": "Philemon",
+   "chapters": 1,
+   "t": "nt"
+  },
+  {
+   "id": "Heb",
+   "slug": "hebrews",
+   "name": "Hebrews",
+   "chapters": 13,
+   "t": "nt"
+  },
+  {
+   "id": "Jas",
+   "slug": "james",
+   "name": "James",
+   "chapters": 5,
+   "t": "nt"
+  },
+  {
+   "id": "1Pe",
+   "slug": "1-peter",
+   "name": "1 Peter",
+   "chapters": 5,
+   "t": "nt"
+  },
+  {
+   "id": "2Pe",
+   "slug": "2-peter",
+   "name": "2 Peter",
+   "chapters": 3,
+   "t": "nt"
+  },
+  {
+   "id": "1Jn",
+   "slug": "1-john",
+   "name": "1 John",
+   "chapters": 5,
+   "t": "nt"
+  },
+  {
+   "id": "2Jn",
+   "slug": "2-john",
+   "name": "2 John",
+   "chapters": 1,
+   "t": "nt"
+  },
+  {
+   "id": "3Jn",
+   "slug": "3-john",
+   "name": "3 John",
+   "chapters": 1,
+   "t": "nt"
+  },
+  {
+   "id": "Jud",
+   "slug": "jude",
+   "name": "Jude",
+   "chapters": 1,
+   "t": "nt"
+  },
+  {
+   "id": "Rev",
+   "slug": "revelation",
+   "name": "Revelation",
+   "chapters": 22,
+   "t": "nt"
+  }
+ ],
+ "translations": [
+  {
+   "id": "KJV",
+   "name": "King James Version (1769)",
+   "license": "Public domain"
+  },
+  {
+   "id": "BSB",
+   "name": "Berean Standard Bible",
+   "license": "Public domain"
+  },
+  {
+   "id": "WEB",
+   "name": "World English Bible",
+   "license": "Public domain"
+  },
+  {
+   "id": "ASV",
+   "name": "American Standard Version (1901)",
+   "license": "Public domain"
+  },
+  {
+   "id": "YLT",
+   "name": "Young's Literal Translation (1898)",
+   "license": "Public domain"
+  },
+  {
+   "id": "Darby",
+   "name": "Darby Translation (1890)",
+   "license": "Public domain"
+  },
+  {
+   "id": "Geneva",
+   "name": "Geneva Bible (1599)",
+   "license": "Public domain"
+  },
+  {
+   "id": "DRC",
+   "name": "Douay-Rheims Challoner (traditional Vulgate numbering in brackets where it differs)",
+   "license": "Public domain",
+   "note": "The Douay-Rheims follows the traditional Vulgate numbering (for example, its Psalm 22 is Psalm 23 here, and it counts psalm titles as verses). It is lined up here with the other translations and the interlinear; its own chapter and verse numbers appear in brackets where they differ. Verses found only in the Vulgate, such as Daniel 3:24-90, appear in brackets beside the nearest verse."
+  }
+ ],
+ "commentaries": [
+  {
+   "id": "henry",
+   "name": "Matthew Henry",
+   "license": "Public domain",
+   "author": "Matthew Henry",
+   "bio": "commentators/henry.html"
+  },
+  {
+   "id": "jfb",
+   "name": "Jamieson-Fausset-Brown",
+   "license": "Public domain",
+   "author": "Jamieson, Fausset & Brown",
+   "bio": "commentators/jfb.html"
+  },
+  {
+   "id": "clarke",
+   "name": "Adam Clarke",
+   "license": "Public domain",
+   "author": "Adam Clarke",
+   "bio": "commentators/clarke.html"
+  },
+  {
+   "id": "gill",
+   "name": "John Gill",
+   "license": "Public domain",
+   "author": "John Gill",
+   "bio": "commentators/gill.html"
+  },
+  {
+   "id": "barnes",
+   "name": "Albert Barnes",
+   "license": "Public domain",
+   "author": "Albert Barnes",
+   "bio": "commentators/barnes.html",
+   "scope": "nt"
+  },
+  {
+   "id": "kd",
+   "name": "Keil & Delitzsch",
+   "license": "Public domain",
+   "author": "Keil & Delitzsch",
+   "bio": "commentators/kd.html",
+   "scope": "ot"
+  },
+  {
+   "id": "scofield",
+   "name": "Scofield Reference Notes",
+   "license": "Public domain",
+   "author": "C. I. Scofield",
+   "bio": "commentators/scofield.html"
+  },
+  {
+   "id": "calvin",
+   "name": "John Calvin",
+   "license": "Public domain",
+   "author": "John Calvin",
+   "bio": "commentators/calvin.html"
+  },
+  {
+   "id": "rieger",
+   "name": "Rieger (Deutsch)",
+   "license": "Public domain",
+   "author": "Carl Heinrich Rieger",
+   "bio": "commentators/rieger.html",
+   "lang": "de"
+  },
+  {
+   "id": "kant",
+   "name": "Kanttekeningen (Nederlands)",
+   "license": "Public domain",
+   "author": "the Statenvertaling translators",
+   "bio": "commentators/kant.html",
+   "lang": "nl"
+  },
+  {
+   "id": "burkitt",
+   "name": "William Burkitt",
+   "license": "Public domain",
+   "author": "William Burkitt",
+   "bio": "commentators/burkitt.html",
+   "scope": "nt"
+  },
+  {
+   "id": "catena",
+   "name": "Catena Aurea (Aquinas)",
+   "license": "Public domain",
+   "author": "Thomas Aquinas",
+   "bio": "commentators/catena.html",
+   "scope": "nt"
+  },
+  {
+   "id": "geneva",
+   "name": "Geneva Bible Notes (1599)",
+   "license": "Public domain",
+   "author": "the Geneva Bible translators",
+   "bio": "commentators/geneva.html"
+  },
+  {
+   "id": "lightfoot",
+   "name": "John Lightfoot",
+   "license": "Public domain",
+   "author": "John Lightfoot",
+   "bio": "commentators/lightfoot.html",
+   "scope": "nt"
+  },
+  {
+   "id": "luther",
+   "name": "Martin Luther (selected passages)",
+   "license": "Public domain",
+   "author": "Martin Luther",
+   "bio": "commentators/luther.html"
+  },
+  {
+   "id": "family",
+   "name": "Family Bible Notes",
+   "license": "Public domain",
+   "author": "Justin Edwards",
+   "bio": "commentators/family.html",
+   "scope": "nt"
+  },
+  {
+   "id": "pnt",
+   "name": "People's New Testament (B. W. Johnson)",
+   "license": "Public domain",
+   "author": "B. W. Johnson",
+   "bio": "commentators/pnt.html",
+   "scope": "nt"
+  },
+  {
+   "id": "tfg",
+   "name": "The Fourfold Gospel (McGarvey & Pendleton)",
+   "license": "Public domain",
+   "author": "J. W. McGarvey and Philip Y. Pendleton",
+   "bio": "commentators/tfg.html",
+   "scope": "nt"
+  },
+  {
+   "id": "tod",
+   "name": "Treasury of David (Spurgeon)",
+   "license": "Public domain",
+   "author": "C. H. Spurgeon",
+   "bio": "commentators/tod.html",
+   "scope": "ot"
+  },
+  {
+   "id": "rashi",
+   "name": "Rashi",
+   "license": "Public domain (CC0)",
+   "scope": "ot",
+   "rtl": true,
+   "author": "Rashi",
+   "bio": "commentators/rashi.html"
+  }
+ ],
+ "lexicons": [
+  {
+   "id": "tbesg",
+   "name": "STEPBible Translators Brief Lexicon of Extended Strongs for Greek (TBESG)",
+   "license": "CC BY 4.0"
+  },
+  {
+   "id": "strongs",
+   "name": "Strong's Greek Dictionary (1890; Open Scriptures XML)",
+   "license": "Public domain"
+  },
+  {
+   "id": "abbott",
+   "name": "Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922)",
+   "license": "Public domain"
+  },
+  {
+   "id": "thayer",
+   "name": "Thayer's Greek Definitions (abridged from Thayer's Greek-English Lexicon, 1889)",
+   "license": "Public domain"
+  },
+  {
+   "id": "lsj",
+   "name": "Liddell-Scott-Jones (STEPBible TFLSJ formatting)",
+   "license": "CC BY 4.0 (formatting); LSJ text public domain"
+  }
+ ],
+ "hebrewLexicons": [
+  {
+   "id": "tbesh",
+   "name": "STEPBible Translators Brief Lexicon of Extended Strongs for Hebrew (TBESH)",
+   "license": "CC BY 4.0"
+  },
+  {
+   "id": "strongs",
+   "name": "Strong's Hebrew and Chaldee Dictionary (1890; Open Scriptures XML)",
+   "license": "Public domain"
+  },
+  {
+   "id": "bdb",
+   "name": "Brown-Driver-Briggs Hebrew Lexicon (abridged, Open Scriptures)",
+   "license": "CC BY 4.0 (markup); BDB text public domain"
+  },
+  {
+   "id": "gesenius",
+   "name": "Gesenius' Hebrew and Chaldee Lexicon (Tregelles, 1857)",
+   "license": "Public domain"
+  }
+ ],
+ "greekTexts": [
+  {
+   "id": "SBL",
+   "name": "SBLGNT / MGNT"
+  },
+  {
+   "id": "TR",
+   "name": "Textus Receptus (Scrivener 1894)"
+  },
+  {
+   "id": "Byz",
+   "name": "Byzantine (Robinson-Pierpont 2005)"
+  }
+ ],
+ "xrefSources": [
+  {
+   "id": "TSK",
+   "name": "Treasury of Scripture Knowledge",
+   "license": "Public domain"
+  },
+  {
+   "id": "OpenBible",
+   "name": "OpenBible.info Cross References",
+   "license": "CC BY"
+  }
+ ],
+ "credits": [
+  "Hebrew text, interlinear glosses, morphology and Hebrew brief lexicon: STEPBible TAHOT, TBESH and TEHMC, data created by <a href=\"https://www.STEPBible.org\">www.STEPBible.org</a> based on work at Tyndale House Cambridge (<a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>). The Hebrew text derives from the Westminster Leningrad Codex (public domain).",
+  "Rashi's commentary: Hebrew text with a new English translation, and new Korean, German, Spanish, French and Ukrainian translations (Hindi and Chinese for Genesis to Deuteronomy), dedicated to the public domain (CC0).",
+  "Keil &amp; Delitzsch, <i>Biblical Commentary on the Old Testament</i> (public domain), via the <a href=\"https://bible.helloao.org\">Free Use Bible API</a>.",
+  "Strong's Hebrew Dictionary and Brown-Driver-Briggs (abridged) from the <a href=\"https://github.com/openscriptures/HebrewLexicon\">Open Scriptures Hebrew Lexicon</a> (BDB and Strong's texts public domain; markup CC BY 4.0).",
+  "Gesenius, <i>Hebrew and Chaldee Lexicon to the Old Testament Scriptures</i>, tr. S. P. Tregelles (1857), public domain; transcribed from the <a href=\"https://archive.org/details/hebrewchaldeelex00geseuoft\">Internet Archive scan</a> (University of Toronto copy). Letters not yet transcribed show the page scan.",
+  "Greek text, interlinear glosses, morphology and brief lexicon: Data created by <a href=\"https://www.STEPBible.org\">www.STEPBible.org</a> based on work at Tyndale House Cambridge (<a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>). Source: <a href=\"https://STEPBible.github.io/STEPBible-Data\">STEPBible.github.io/STEPBible-Data</a> (TAGNT, TBESG, TBESH, TFLSJ, TEGMC). Reformatted for this site; content otherwise unchanged.",
+  "Septuagint renderings: Greek lemmas from the <a href=\"https://github.com/openscriptures/GreekResources\">Open Scriptures Septuagint Project</a> (CC BY 4.0), matched by computer with the Hebrew text (STEPBible TAHOT). The Septuagint is shown as a historical witness, not as Scripture; apocryphal books are left out.",
+  "Thayer's Greek Definitions (abridged from J. H. Thayer, <i>A Greek-English Lexicon of the New Testament</i>, 1889; public domain), formatting by Timothy S. Morton (<a href=\"https://www.bibleanalyzer.com\">Bible Analyzer</a>) as distributed by <a href=\"https://mysword.info\">MySword</a>.",
+  "SBLGNT text © 2010 Society of Biblical Literature and Logos Bible Software, freely distributable (<a href=\"https://sblgnt.com\">sblgnt.com</a>). Edition markers derived from STEPBible TAGNT.",
+  "Cross references from <a href=\"https://www.openbible.info/labs/cross-references/\">OpenBible.info</a> (<a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY</a>).",
+  "Treasury of Scripture Knowledge (public domain), via the CrossWire TSK module as published by the <a href=\"https://bible.helloao.org\">Free Use Bible API (bible.helloao.org)</a>.",
+  "Commentaries of Matthew Henry, Jamieson-Fausset-Brown, Adam Clarke, John Gill and Albert Barnes and the Scofield Reference Notes (1917 edition) are in the public domain; texts obtained from the <a href=\"https://bible.helloao.org\">Free Use Bible API</a> (sourced from CrossWire/public-domain editions).",
+  "Geneva Bible notes (1560/1599), John Lightfoot, <i>Horae Hebraicae et Talmudicae</i>, Martin Luther (selected passages), the American Tract Society's <i>Family Bible Notes</i>, B. W. Johnson, <i>The People's New Testament</i> (1891), and J. W. McGarvey and P. Y. Pendleton, <i>The Fourfold Gospel</i> (1914): public domain (CrossWire modules), via the <a href=\"https://bible.helloao.org\">Free Use Bible API</a>.",
+  "C. H. Spurgeon, <i>The Treasury of David</i> (1869–1885), public domain (CrossWire TDavid module).",
+  "Name and place identifications for the dictionary links: STEPBible TIPNR (CC BY 4.0). Easton's Bible Dictionary (1897), Smith's Bible Dictionary (1863), the International Standard Bible Encyclopedia (1915) and Nave's Topical Bible: public domain (CrossWire modules).",
+  "John Calvin, <i>Commentaries</i> (Calvin Translation Society English translation, public domain, via <a href=\"https://www.ccel.org/ccel/calvin/commentaries.html\">CCEL</a>); Carl Heinrich Rieger, <i>Betrachtungen über das Neue Testament</i> (1833) and <i>Kurze Betrachtungen über die Psalmen und die zwölf kleinen Propheten</i> (1835), public domain (CrossWire Rieger module); the <i>Kanttekeningen</i> (annotations) of the Statenvertaling (1637), public domain (CrossWire DutKant module); all via the <a href=\"https://bible.helloao.org\">Free Use Bible API</a>.",
+  "Abbott-Smith, <i>A Manual Greek Lexicon of the New Testament</i> (1922), public domain; TEI markup by the <a href=\"https://github.com/translatable-exegetical-tools/Abbott-Smith\">Abbott-Smith project</a>, released into the public domain.",
+  "Strong's Greek Dictionary (public domain), XML by Ulrik Sandborg-Petersen and <a href=\"https://github.com/openscriptures/strongs\">Open Scriptures</a>.",
+  "KJV, ASV, YLT, Darby, Geneva 1599 and Douay-Rheims texts (public domain) via <a href=\"https://github.com/scrollmapper/bible_databases\">scrollmapper/bible_databases</a>.",
+  "Berean Standard Bible: dedicated to the public domain by <a href=\"https://berean.bible\">BereanBible.com</a>.",
+  "World English Bible: public domain, from <a href=\"https://ebible.org/web/\">eBible.org</a>."
+ ]
+}
