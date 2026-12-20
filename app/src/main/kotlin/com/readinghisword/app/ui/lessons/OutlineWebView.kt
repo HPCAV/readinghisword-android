@@ -11,13 +11,16 @@ import android.webkit.WebResourceResponse
 import android.webkit.WebView
 import android.webkit.WebViewClient
 import androidx.annotation.RequiresApi
-import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.webkit.WebViewAssetLoader
+import com.readinghisword.app.R
 import com.readinghisword.app.content.ContentRepository
+import com.readinghisword.app.ui.theme.isAppInDarkTheme
 import java.io.ByteArrayInputStream
 
 private const val HOST = "appassets.androidplatform.net"
@@ -39,8 +42,9 @@ fun OutlineWebView(
     onVerseLink: (String) -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    val dark = isSystemInDarkTheme()
+    val dark = isAppInDarkTheme()
     val page = remember(articleHtml, dark, lang, rtl) { pageHtml(articleHtml, dark, lang, rtl) }
+    val verseLink by rememberUpdatedState(onVerseLink)
     AndroidView(
         modifier = modifier,
         factory = { ctx ->
@@ -48,6 +52,10 @@ fun OutlineWebView(
                 .setDomain(HOST)
                 .addPathHandler("/study/figures/") { path ->
                     content.figureFile("figures/$path")?.let { WebResourceResponse(mimeFor(path), null, ByteArrayInputStream(it)) }
+                }
+                // The app's own brand fonts (res/font), so the outline matches the rest of the app.
+                .addPathHandler("/fonts/") { path ->
+                    WEB_FONTS[path]?.let { id -> WebResourceResponse("font/ttf", null, ctx.resources.openRawResource(id)) }
                 }
                 .build()
             WebView(ctx).apply {
@@ -75,7 +83,7 @@ fun OutlineWebView(
                     override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest): Boolean {
                         val url = request.url
                         if (url.host == HOST && url.path?.startsWith("/study") == true) {
-                            url.getQueryParameter("ref")?.let { onVerseLink(it) }
+                            url.getQueryParameter("ref")?.let { verseLink(it) }
                             return true
                         }
                         if (url.scheme == "https" || url.scheme == "http") {
@@ -96,6 +104,34 @@ fun OutlineWebView(
             }
         },
     )
+}
+
+/** Fonts the outline page may load, by file name (see [FONT_FACES]). */
+private val WEB_FONTS = mapOf(
+    "source_serif_4_regular.ttf" to R.font.source_serif_4_regular,
+    "source_serif_4_italic.ttf" to R.font.source_serif_4_italic,
+    "source_serif_4_semibold.ttf" to R.font.source_serif_4_semibold,
+    "source_serif_4_bold.ttf" to R.font.source_serif_4_bold,
+    "cormorant_garamond_semibold.ttf" to R.font.cormorant_garamond_semibold,
+    "inter_regular.ttf" to R.font.inter_regular,
+)
+
+// Greek and Hebrew are left out of the unicode-range on purpose: Greek words (often polytonic) and Hebrew (with
+// points and cantillation) then come whole from the system's Noto fonts instead of mixing two typefaces.
+private const val LATIN_CYRILLIC = "U+0000-036F,U+0400-052F,U+1E00-1EFF,U+2000-206F,U+20A0-20CF,U+2100-215F,U+2190-21FF,U+2212,U+2215,U+FB00-FB06"
+
+private class Face(val family: String, val file: String, val weight: Int, val style: String = "normal")
+
+private val FONT_FACES = listOf(
+    Face("Source Serif 4", "source_serif_4_regular.ttf", 400),
+    Face("Source Serif 4", "source_serif_4_italic.ttf", 400, "italic"),
+    Face("Source Serif 4", "source_serif_4_semibold.ttf", 600),
+    Face("Source Serif 4", "source_serif_4_bold.ttf", 700),
+    Face("Cormorant Garamond", "cormorant_garamond_semibold.ttf", 600),
+    Face("Inter", "inter_regular.ttf", 400),
+).joinToString("\n") { f ->
+    "@font-face{font-family:'${f.family}';src:url(/fonts/${f.file}) format('truetype');" +
+        "font-weight:${f.weight};font-style:${f.style};unicode-range:$LATIN_CYRILLIC}"
 }
 
 private fun mimeFor(path: String) = when (path.substringAfterLast('.').lowercase()) {
@@ -120,6 +156,7 @@ private fun pageHtml(article: String, dark: Boolean, lang: String, rtl: Boolean)
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="${if (dark) "dark" else "light"}">
 <style>
+$FONT_FACES
 html,body{margin:0;background:$bg;color:$fg}
 body{padding:8px 18px 48px}
 .outline{max-width:44em;margin:0 auto;overflow-wrap:break-word;font-family:'Source Serif 4',Georgia,'Noto Serif',serif;font-size:18px;line-height:1.6}
@@ -140,7 +177,7 @@ body{padding:8px 18px 48px}
 .outline td{border:1px solid $line;padding:6px 10px;vertical-align:top}
 .outline figure{margin:12px 0 16px}
 .outline figure img,.outline figure svg{display:block;max-width:100%;height:auto;border:1px solid $line;border-radius:6px;background:#fff}
-.outline figcaption{font:13px/1.4 system-ui,sans-serif;color:$muted;margin-top:5px}
+.outline figcaption{font:13px/1.4 'Inter',system-ui,sans-serif;color:$muted;margin-top:5px}
 .outline li>figure{margin-inline-start:0}
 </style></head><body>$article</body></html>"""
 }

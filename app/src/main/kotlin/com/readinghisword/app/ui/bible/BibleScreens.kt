@@ -6,6 +6,7 @@ import android.content.Context
 import android.widget.Toast
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.focusable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -62,8 +63,20 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.input.key.Key
+import androidx.compose.ui.input.key.KeyEventType
+import androidx.compose.ui.input.key.isAltPressed
+import androidx.compose.ui.input.key.isCtrlPressed
+import androidx.compose.ui.input.key.isMetaPressed
+import androidx.compose.ui.input.key.isShiftPressed
+import androidx.compose.ui.input.key.key
+import androidx.compose.ui.input.key.onPreviewKeyEvent
+import androidx.compose.ui.input.key.type
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
@@ -75,6 +88,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.withStyle
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.readinghisword.app.R
@@ -82,10 +96,13 @@ import com.readinghisword.app.content.BibleBook
 import com.readinghisword.app.settings.BUNDLED_VERSIONS
 import com.readinghisword.app.ui.Languages
 import com.readinghisword.app.ui.common.EmptyState
+import com.readinghisword.app.ui.common.ReadingSizeButton
+import com.readinghisword.app.ui.common.readingSizePercent
 import com.readinghisword.app.ui.common.RhwTopBar
 import com.readinghisword.app.ui.common.rhwApp
 import com.readinghisword.app.ui.common.shareText
 import com.readinghisword.app.ui.common.userDataState
+import com.readinghisword.app.ui.theme.isAppInDarkTheme
 import com.readinghisword.app.userdata.UserDataStore
 import com.readinghisword.core.ref.RefParser
 import kotlinx.coroutines.launch
@@ -224,16 +241,20 @@ fun ChapterGridScreen(bookId: String, onBack: () -> Unit, onChapter: (Int) -> Un
     }
 }
 
-/** One chapter of the KJV. Tap a verse for bookmark, highlight, note, copy and share. */
+/**
+ * One chapter in the reader's versions. Tap a verse for bookmark, highlight, note, copy and share.
+ * Also the passage pane beside a lesson on tablets ([onBack] null there). ←/→ on a keyboard: previous/next chapter.
+ */
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
 fun ChapterScreen(
     bookId: String,
     chapter: Int,
     verse: Int,
-    onBack: () -> Unit,
+    onBack: (() -> Unit)?,
     onChapter: (String, Int) -> Unit,
     onBookPicker: (String) -> Unit,
+    modifier: Modifier = Modifier,
 ) {
     val app = rhwApp()
     val context = LocalContext.current
@@ -251,21 +272,46 @@ fun ChapterScreen(
     val bookName = names[bookId] ?: book?.name ?: bookId
     val enName = book?.name ?: bookId
     val listState = rememberLazyListState()
-    LaunchedEffect(bookId, chapter) {
+    LaunchedEffect(bookId, chapter, verse) {
         app.userData.setLastBible(bookId, chapter)
         // +1: the "Chapter n" heading is the list's first item.
         if (verse > 1 && verses != null) listState.scrollToItem(verses.indexOfFirst { it.first == verse }.coerceAtLeast(0) + 1)
     }
-    var selected by remember(bookId, chapter) { mutableStateOf(if (verse > 0) verse else 0) }
+    var selected by remember(bookId, chapter, verse) { mutableStateOf(if (verse > 0) verse else 0) }
     var sheetFor by remember { mutableStateOf<Int?>(null) }
-    val dark = androidx.compose.foundation.isSystemInDarkTheme()
+    val dark = isAppInDarkTheme()
+    val scale = readingSizePercent() / 100f
+    val hasPrev = chapter > 1
+    val hasNext = book != null && chapter < book.chapters
+    val rtl = LocalLayoutDirection.current == LayoutDirection.Rtl
+    val keys = remember { FocusRequester() }
+    LaunchedEffect(Unit) { runCatching { keys.requestFocus() } }
 
-    Column(Modifier.fillMaxSize()) {
+    Column(
+        modifier.fillMaxSize()
+            // Keyboards on tablets and Chromebooks: ←/→ go to the previous/next chapter (mirrored in RTL like the arrows).
+            .onPreviewKeyEvent { e ->
+                if (e.type != KeyEventType.KeyDown || e.isAltPressed || e.isCtrlPressed || e.isMetaPressed || e.isShiftPressed) return@onPreviewKeyEvent false
+                val step = when (e.key) {
+                    Key.DirectionLeft -> if (rtl) 1 else -1
+                    Key.DirectionRight -> if (rtl) -1 else 1
+                    else -> 0
+                }
+                when {
+                    step < 0 && hasPrev -> { onChapter(bookId, chapter - 1); true }
+                    step > 0 && hasNext -> { onChapter(bookId, chapter + 1); true }
+                    else -> false
+                }
+            }
+            .focusRequester(keys)
+            .focusable(),
+    ) {
         RhwTopBar("$bookName $chapter", onBack = onBack, subtitle = chosen.joinToString(" · ") { abbr(it) }) {
-            IconButton(onClick = { onChapter(bookId, chapter - 1) }, enabled = chapter > 1) {
+            ReadingSizeButton()
+            IconButton(onClick = { onChapter(bookId, chapter - 1) }, enabled = hasPrev) {
                 Icon(Icons.AutoMirrored.Filled.KeyboardArrowLeft, contentDescription = stringResource(R.string.site_prev_ch))
             }
-            IconButton(onClick = { onChapter(bookId, chapter + 1) }, enabled = book != null && chapter < book.chapters) {
+            IconButton(onClick = { onChapter(bookId, chapter + 1) }, enabled = hasNext) {
                 Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = stringResource(R.string.site_next_ch))
             }
         }
@@ -322,15 +368,15 @@ fun ChapterScreen(
                     Row(verticalAlignment = Alignment.Top) {
                         Text(
                             buildAnnotatedString {
-                                withStyle(SpanStyle(color = MaterialTheme.colorScheme.secondary, fontWeight = FontWeight.Bold, fontSize = 13.sp)) { append("$v ") }
+                                withStyle(SpanStyle(color = MaterialTheme.colorScheme.secondary, fontWeight = FontWeight.Bold, fontSize = 13.sp * scale)) { append("$v ") }
                                 if (texts.size == 1) append(t)
                                 else texts.forEachIndexed { i, (d, m) ->
                                     if (i > 0) append("\n")
-                                    withStyle(SpanStyle(color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 12.sp, fontWeight = FontWeight.SemiBold)) { append(abbr(d) + "  ") }
+                                    withStyle(SpanStyle(color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 12.sp * scale, fontWeight = FontWeight.SemiBold)) { append(abbr(d) + "  ") }
                                     append(m[v] ?: "—")
                                 }
                             },
-                            style = MaterialTheme.typography.bodyLarge.copy(lineHeight = 28.sp),
+                            style = MaterialTheme.typography.bodyLarge.let { it.copy(fontSize = it.fontSize * scale, lineHeight = 28.sp * scale) },
                             modifier = Modifier.weight(1f),
                         )
                         if (m?.bookmarked == true) {
@@ -372,7 +418,10 @@ fun ChapterScreen(
             Column(Modifier.fillMaxWidth().padding(horizontal = 20.dp).padding(bottom = 24.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 Text("$bookName $chapter:$v", style = MaterialTheme.typography.titleLarge)
                 texts.forEach { (d, m) ->
-                    Text((if (texts.size > 1) abbr(d) + "  " else "") + (m[v] ?: ""), style = MaterialTheme.typography.bodyLarge)
+                    Text(
+                        (if (texts.size > 1) abbr(d) + "  " else "") + (m[v] ?: ""),
+                        style = MaterialTheme.typography.bodyLarge.let { it.copy(fontSize = it.fontSize * scale, lineHeight = it.lineHeight * scale) },
+                    )
                 }
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     val bm = m?.bookmarked == true

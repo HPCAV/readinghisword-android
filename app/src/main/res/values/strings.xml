@@ -35,7 +35,9 @@ King James Version (1769): public domain.\n\nBerean Standard Bible: public domai
 
 Maps and figures in the outlines: public domain unless the caption names another license.
 
-Libraries: AndroidX (including WorkManager), Jetpack Compose, Kotlin, kotlinx.serialization, OkHttp and Okio (Apache License 2.0).</string>
+Libraries: AndroidX (including WorkManager), Jetpack Compose, Kotlin, kotlinx.serialization, OkHttp and Okio (Apache License 2.0).
+
+Fonts: Cormorant Garamond (the Cormorant Project Authors), Source Serif 4 (the Source Serif 4 Project Authors) and Inter (the Inter Project Authors), SIL Open Font License 1.1, printed in full below.</string>
     <string name="export_done">Exported.</string>
     <string name="import_failed">That file couldn’t be read.</string>
     <string name="website">Website</string>
@@ -84,4 +86,17 @@ Libraries: AndroidX (including WorkManager), Jetpack Compose, Kotlin, kotlinx.se
     <string name="pack_name_lessons_index">Lesson list</string>
     <string name="pack_name_figures">Figures for the outlines</string>
     <string name="pack_name_meta">Bible books</string>
+    <string name="display_title">Display</string>
+    <string name="display_summary">Text size and light or dark theme</string>
+    <string name="text_size">Text size</string>
+    <string name="text_smaller">Smaller text</string>
+    <string name="text_larger">Larger text</string>
+    <string name="text_size_value">%1$d%%</string>
+    <string name="text_size_reset">Normal size</string>
+    <string name="text_size_sample">In the beginning was the Word, and the Word was with God, and the Word was God.</string>
+    <string name="theme_title">Theme</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="passage_pane_empty">Tap a verse reference in the outline, or “Study the passage”, to read it here.</string>
 </resources>

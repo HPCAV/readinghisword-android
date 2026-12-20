@@ -1,8 +1,10 @@
 package com.readinghisword.app.ui.lessons
 
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -20,18 +22,31 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
+import androidx.compose.material3.VerticalDivider
+import androidx.compose.material3.adaptive.currentWindowAdaptiveInfo
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.paneTitle
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
+import androidx.window.core.layout.WindowSizeClass
 import com.readinghisword.app.R
+import com.readinghisword.app.ui.bible.ChapterScreen
 import com.readinghisword.app.ui.common.EmptyState
+import com.readinghisword.app.ui.common.ReadingSizeButton
 import com.readinghisword.app.ui.common.RhwTopBar
+import com.readinghisword.app.ui.common.readingSizePercent
 import com.readinghisword.app.ui.common.rhwApp
 import com.readinghisword.app.ui.common.shareText
 import com.readinghisword.app.ui.common.userDataState
@@ -40,13 +55,18 @@ import com.readinghisword.core.ref.ParseResult
 import com.readinghisword.core.ref.RefParser
 import kotlinx.coroutines.launch
 
-/** Lesson reader: the outline as published, with bookmark, read mark, share and the passage in the Bible. */
+/**
+ * Lesson reader: the outline as published, with bookmark, read mark, share and the passage in the Bible.
+ * On expanded windows (tablets, Chromebooks: 840dp and wider) the passage sits beside the outline, and verse
+ * links and "Study the passage" change that pane instead of leaving the lesson.
+ */
 @Composable
 fun LessonScreen(
     id: String,
     onBack: () -> Unit,
     onLesson: (String) -> Unit,
     onPassage: (String, Int, Int) -> Unit,
+    onBookPicker: (String) -> Unit = {},
 ) {
     val app = rhwApp()
     val context = LocalContext.current
@@ -76,73 +96,109 @@ fun LessonScreen(
     val key = UserDataStore.lessonKey(id)
     val mark = user.marks[key]
     val isRead = id in user.read
+    val textZoom = readingSizePercent()
+    val twoPane = currentWindowAdaptiveInfo().windowSizeClass.isWidthAtLeastBreakpoint(WindowSizeClass.WIDTH_DP_EXPANDED_LOWER_BOUND)
+    // The passage pane's place, "book/chapter/verse"; it starts at the lesson's passage.
+    var pane by rememberSaveable(id) { mutableStateOf(passageRef?.let { "${it.id}/${it.c1!!.toInt()}/${it.v1!!.toInt()}" }) }
+    val showPassage: (String, Int, Int) -> Unit = if (twoPane) { b, c, v -> pane = "$b/$c/$v" } else onPassage
 
-    Column(Modifier.fillMaxSize()) {
-        RhwTopBar(
-            lesson.passage,
-            onBack = onBack,
-            subtitle = listOfNotNull(
-                lesson.heading.takeIf { it.isNotEmpty() },
-                if (pos >= 0) stringResource(R.string.lesson_n_of, pos + 1, inSeries.size) else null,
-            ).joinToString(" · "),
-        ) {
-            val bm = mark?.bookmarked == true
-            IconButton(onClick = {
-                scope.launch {
-                    app.userData.setMark(
-                        key,
-                        mapOf("t" to "lesson", "lesson" to id, "label" to lesson.title, "href" to "#/app/lesson/$id"),
-                        bookmarked = !bm,
+    val lessonPane: @Composable (Modifier) -> Unit = { paneModifier ->
+        Column(paneModifier) {
+            RhwTopBar(
+                lesson.passage,
+                onBack = onBack,
+                subtitle = listOfNotNull(
+                    lesson.heading.takeIf { it.isNotEmpty() },
+                    if (pos >= 0) stringResource(R.string.lesson_n_of, pos + 1, inSeries.size) else null,
+                ).joinToString(" · "),
+            ) {
+                val bm = mark?.bookmarked == true
+                IconButton(onClick = {
+                    scope.launch {
+                        app.userData.setMark(
+                            key,
+                            mapOf("t" to "lesson", "lesson" to id, "label" to lesson.title, "href" to "#/app/lesson/$id"),
+                            bookmarked = !bm,
+                        )
+                    }
+                }) {
+                    Icon(
+                        if (bm) Icons.Filled.Star else Icons.Outlined.Star,
+                        contentDescription = stringResource(if (bm) R.string.site_bookmarked else R.string.site_bookmark),
+                        tint = if (bm) MaterialTheme.colorScheme.secondary else MaterialTheme.colorScheme.onSurface,
                     )
                 }
-            }) {
-                Icon(
-                    if (bm) Icons.Filled.Star else Icons.Outlined.Star,
-                    contentDescription = stringResource(if (bm) R.string.site_bookmarked else R.string.site_bookmark),
-                    tint = if (bm) MaterialTheme.colorScheme.secondary else MaterialTheme.colorScheme.onSurface,
+                IconButton(onClick = { scope.launch { app.userData.setRead(id, !isRead) } }) {
+                    Icon(
+                        if (isRead) Icons.Filled.CheckCircle else Icons.Outlined.CheckCircle,
+                        contentDescription = stringResource(if (isRead) R.string.mark_unread else R.string.site_mark_read),
+                        tint = if (isRead) MaterialTheme.colorScheme.secondary else MaterialTheme.colorScheme.onSurface,
+                    )
+                }
+                val shareSubject = stringResource(R.string.site_share_lesson, lesson.title)
+                IconButton(onClick = { shareText(context, shareSubject, shareSubject + "\n" + lesson.url) }) {
+                    Icon(Icons.Filled.Share, contentDescription = stringResource(R.string.site_share))
+                }
+                ReadingSizeButton()
+            }
+            if (html == null) {
+                EmptyState(stringResource(R.string.outline_missing), Modifier.weight(1f))
+            } else {
+                OutlineWebView(
+                    content = content,
+                    articleHtml = html,
+                    lang = "en",
+                    rtl = false,
+                    textZoom = textZoom,
+                    onVerseLink = { ref -> parseRef(ref)?.let { showPassage(it.id!!, it.c1!!.toInt(), it.v1!!.toInt()) } },
+                    modifier = Modifier.weight(1f).fillMaxWidth(),
                 )
             }
-            IconButton(onClick = { scope.launch { app.userData.setRead(id, !isRead) } }) {
-                Icon(
-                    if (isRead) Icons.Filled.CheckCircle else Icons.Outlined.CheckCircle,
-                    contentDescription = stringResource(if (isRead) R.string.mark_unread else R.string.site_mark_read),
-                    tint = if (isRead) MaterialTheme.colorScheme.secondary else MaterialTheme.colorScheme.onSurface,
-                )
-            }
-            val shareSubject = stringResource(R.string.site_share_lesson, lesson.title)
-            IconButton(onClick = { shareText(context, shareSubject, shareSubject + "\n" + lesson.url) }) {
-                Icon(Icons.Filled.Share, contentDescription = stringResource(R.string.site_share))
-            }
-        }
-        if (html == null) {
-            EmptyState(stringResource(R.string.outline_missing), Modifier.weight(1f))
-        } else {
-            OutlineWebView(
-                content = content,
-                articleHtml = html,
-                lang = "en",
-                rtl = false,
-                textZoom = 100,
-                onVerseLink = { ref -> parseRef(ref)?.let { onPassage(it.id!!, it.c1!!.toInt(), it.v1!!.toInt()) } },
-                modifier = Modifier.weight(1f).fillMaxWidth(),
-            )
-        }
-        HorizontalDivider()
-        Row(Modifier.fillMaxWidth().padding(horizontal = 4.dp), horizontalArrangement = Arrangement.SpaceBetween) {
-            val prev = inSeries.getOrNull(pos - 1)
-            val next = inSeries.getOrNull(pos + 1)
-            TextButton(onClick = { prev?.let { onLesson(it.id) } }, enabled = prev != null) {
-                Icon(Icons.AutoMirrored.Filled.KeyboardArrowLeft, contentDescription = null)
-                Text(stringResource(R.string.site_prev))
-            }
-            if (passageRef != null) {
-                TextButton(onClick = { onPassage(passageRef.id!!, passageRef.c1!!.toInt(), passageRef.v1!!.toInt()) }) {
-                    Text(stringResource(R.string.site_study_passage))
+            HorizontalDivider()
+            Row(Modifier.fillMaxWidth().padding(horizontal = 4.dp), horizontalArrangement = Arrangement.SpaceBetween) {
+                val prev = inSeries.getOrNull(pos - 1)
+                val next = inSeries.getOrNull(pos + 1)
+                TextButton(onClick = { prev?.let { onLesson(it.id) } }, enabled = prev != null) {
+                    Icon(Icons.AutoMirrored.Filled.KeyboardArrowLeft, contentDescription = null)
+                    Text(stringResource(R.string.site_prev))
+                }
+                if (passageRef != null) {
+                    TextButton(onClick = { showPassage(passageRef.id!!, passageRef.c1!!.toInt(), passageRef.v1!!.toInt()) }) {
+                        Text(stringResource(R.string.site_study_passage))
+                    }
+                }
+                TextButton(onClick = { next?.let { onLesson(it.id) } }, enabled = next != null) {
+                    Text(stringResource(R.string.site_next))
+                    Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = null)
                 }
             }
-            TextButton(onClick = { next?.let { onLesson(it.id) } }, enabled = next != null) {
-                Text(stringResource(R.string.site_next))
-                Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = null)
+        }
+    }
+
+    if (!twoPane) {
+        lessonPane(Modifier.fillMaxSize())
+        return
+    }
+    val passageTitle = stringResource(R.string.site_passage)
+    Row(Modifier.fillMaxSize()) {
+        lessonPane(Modifier.weight(1f).fillMaxHeight())
+        VerticalDivider()
+        val at = pane?.split("/")
+        Box(Modifier.weight(1f).fillMaxHeight().semantics { paneTitle = passageTitle }) {
+            if (at == null || at.size != 3) {
+                EmptyState(stringResource(R.string.passage_pane_empty))
+            } else {
+                // A fresh reader for each place, so it scrolls to the verse like the Bible screen does.
+                key(pane) {
+                    ChapterScreen(
+                        bookId = at[0],
+                        chapter = at[1].toIntOrNull() ?: 1,
+                        verse = at[2].toIntOrNull() ?: 0,
+                        onBack = null,
+                        onChapter = { b, c -> pane = "$b/$c/0" },
+                        onBookPicker = onBookPicker,
+                    )
+                }
             }
         }
     }

@@ -1,17 +1,22 @@
 package com.readinghisword.app
 
+import android.graphics.Color
 import android.os.Bundle
+import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
+import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.material3.Surface
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Modifier
+import com.readinghisword.app.settings.ThemeMode
 import com.readinghisword.app.ui.firstrun.FirstRunScreen
 import com.readinghisword.app.ui.nav.AppScaffold
 import com.readinghisword.app.ui.theme.RhwTheme
@@ -24,7 +29,20 @@ class MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         val settings = (application as RhwApplication).settings
         setContent {
-            RhwTheme {
+            val mode by settings.themeMode.collectAsState(initial = ThemeMode.System)
+            val dark = when (mode) {
+                ThemeMode.System -> isSystemInDarkTheme()
+                ThemeMode.Light -> false
+                ThemeMode.Dark -> true
+            }
+            // Status and navigation bar icons follow the app's theme, which may differ from the system's.
+            LaunchedEffect(dark) {
+                enableEdgeToEdge(
+                    statusBarStyle = SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT) { dark },
+                    navigationBarStyle = SystemBarStyle.auto(LIGHT_SCRIM, DARK_SCRIM) { dark },
+                )
+            }
+            RhwTheme(dark = dark) {
                 Surface(Modifier.fillMaxSize()) {
                     val done by settings.isFirstRunDone.collectAsState(initial = null)
                     val scope = rememberCoroutineScope()
@@ -40,3 +58,7 @@ class MainActivity : AppCompatActivity() {
         }
     }
 }
+
+// androidx.activity's default scrims behind 3-button navigation.
+private val LIGHT_SCRIM = Color.argb(0xe6, 0xFF, 0xFF, 0xFF)
+private val DARK_SCRIM = Color.argb(0x80, 0x1b, 0x1b, 0x1b)
