@@ -76,6 +76,8 @@ class UserDataStore(
     context: Context,
     private val clock: () -> Long = System::currentTimeMillis,
     dbName: String = UserDataDb.NAME,
+    /** True while a sync folder is set: old tombstones then wait for sync's own rule (every device has seen them). */
+    private val keepTombstones: () -> Boolean = { false },
 ) {
     private val dir = File(context.filesDir, "userdata")
     private val legacyFile = File(dir, "userdata.json")
@@ -106,7 +108,7 @@ class UserDataStore(
                 }
             var d = Rows.load(dao, ExportFormat.DEVICE_PREFIX)
             d = migrateLegacyFile(d, id)
-            val compacted = compact(d, clock())
+            val compacted = compact(d, clock(), dropTombstones = !keepTombstones())
             if (compacted != d) dao.apply(Rows.diff(d, compacted))
             id to compacted
         }
@@ -387,6 +389,20 @@ class UserDataStore(
         }
     }
 
+    /**
+     * Sync (docs/kit/05): merges what the sync folder holds into the reader's data, then lets [finish] tidy the
+     * result (tombstone compaction) before it is written. No Undo snapshot: sync is not an import the reader
+     * started. Returns what is now in the database, which is what this device's sync file should carry.
+     */
+    suspend fun mergeFromSync(incoming: ReaderData, finish: (ReaderData) -> ReaderData = { it }): Pair<ReaderData, UserDataMerge.Summary> =
+        mutex.withLock {
+            val before = _data.value
+            val outcome = UserDataMerge.merge(before, incoming)
+            val after = capHistory(finish(outcome.data))
+            publishAndWrite(before, after)
+            after to outcome.summary
+        }
+
     /** Merges a website or app export (not protected). Returns (added, updated). */
     suspend fun import(text: String): Pair<Int, Int> = importFile(text).let { it.added to it.updated }
 
@@ -404,7 +420,7 @@ class UserDataStore(
     companion object {
         val COLORS = ExportFormat.COLORS
         const val RECENTLY_DELETED_DAYS = 30
-        /** Bare tombstones are dropped after this long (Phase 5 sync will only drop those every device has seen). */
+        /** Bare tombstones are dropped after this long (while syncing, only those every device has seen: SyncEngine). */
         const val TOMBSTONE_DAYS = 90
         const val HISTORY_CAP = 500
         const val LEGACY_BACKUP = "userdata.before-db.json"
@@ -445,8 +461,8 @@ class UserDataStore(
          * Housekeeping at start: deleted marks older than 30 days lose their content (as if purged); bare
          * tombstones older than 90 days are dropped.
          */
-        internal fun compact(d: ReaderData, now: Long): ReaderData {
-            fun old(r: Versioned, days: Int) = r.deletedAt != null && now - r.deletedAt!! > days * DAY
+        internal fun compact(d: ReaderData, now: Long, dropTombstones: Boolean = true): ReaderData {
+            fun old(r: Versioned, days: Int) = (dropTombstones || days != TOMBSTONE_DAYS) && r.deletedAt != null && now - r.deletedAt!! > days * DAY
             val marks = d.marks.mapNotNull { (k, m) ->
                 when {
                     old(m, TOMBSTONE_DAYS) -> null

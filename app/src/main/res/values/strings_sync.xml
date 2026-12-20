@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sync through the reader's own folder, and saving several packs to one file (Phase 5). English only for now;
+     other languages fall back to English. -->
+<resources>
+    <string name="sync_h">Sync between your devices</string>
+    <string name="sync_p">Keep your notes, highlights, read lessons and plans the same on your phones and tablets through a folder you choose: in Google Drive, Dropbox, OneDrive, Nextcloud, a Syncthing folder or a memory card. Each device keeps its own file there. Nothing goes anywhere else.</string>
+    <string name="sync_choose">Choose a sync folder</string>
+    <string name="sync_change">Change folder</string>
+    <string name="sync_folder">Folder: %1$s</string>
+    <string name="sync_folder_unnamed">the folder you chose</string>
+    <string name="sync_now">Sync now</string>
+    <string name="sync_running">Syncing…</string>
+    <string name="sync_last">Last synced %1$s</string>
+    <string name="sync_never">Not synced yet.</string>
+    <string name="sync_changes">From your other devices: %1$d new, %2$d changed, %3$d deleted.</string>
+    <string name="sync_stop">Stop syncing</string>
+    <string name="sync_stop_q">Stop syncing with this folder? The files stay in the folder, and your data stays on this device.</string>
+    <string name="sync_protect">Protect the sync files with a passphrase</string>
+    <string name="sync_protect_p">Use the same passphrase on every device. It stays on this device and is never written to the folder. Without it the files can\'t be read.</string>
+    <string name="sync_protected">The sync files are protected with a passphrase.</string>
+    <string name="sync_change_pass">Change passphrase</string>
+    <string name="sync_remove_pass">Remove passphrase</string>
+    <string name="sync_save_pass">Save</string>
+    <string name="sync_err_access">The app can no longer open the sync folder. Choose it again.</string>
+    <string name="sync_err_unreachable">The sync folder couldn\'t be reached just now. Your data is safe on this device; the app will try again.</string>
+    <string name="sync_err_need_pass">Some files in the folder are protected with a passphrase. Enter it here to bring them in.</string>
+    <string name="sync_err_wrong_pass">A file from another device is protected with a different passphrase. Use the same passphrase on every device.</string>
+    <string name="sync_err_damaged">A file in the folder couldn\'t be read and was skipped. Syncing on that device again will rewrite it.</string>
+
+    <string name="pack_export_many">Save packs to one file…</string>
+    <string name="pack_export_many_p">Choose the packs to put in one .rhwpack file. On another device, open it with “Import a pack file” — no internet needed.</string>
+    <string name="pack_export_many_btn">Save</string>
+</resources>

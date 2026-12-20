@@ -143,3 +143,26 @@ Tables `mark`, `read`, `plan`, `history` (last 500 screens), `collection`, `sett
 `files/userdata/userdata.json`; the first start of a newer version moves it into the database and keeps
 the file as `files/userdata/userdata.before-db.json`. The database is excluded from Google's automatic
 backup like the rest of the app's files.
+
+## Sync folder (Phase 5)
+
+Settings › Your data › **Sync between your devices**: the reader picks a folder with the system picker (any
+document provider: Google Drive, Dropbox, OneDrive, Nextcloud, Syncthing, an SD card); the app keeps a
+persistable permission to it and nothing else. Code: `app/…/userdata/sync/`.
+
+- Each device writes only its own file, **`rhw-sync-<deviceId>.json`**: the format-2 export above, in the
+  passphrase envelope when the reader set a sync passphrase (kept in the app's private preferences on each
+  device, never in the folder; the same passphrase on every device). Other devices' files are only read.
+- **A sync** reads every `rhw-sync-*.json`, merges them in memory with the rule above, writes the result into
+  `userdata.db` in one transaction, then replaces the own file: a temporary `rhw-tmp-<deviceId>.part` is
+  written and read back, then renamed into place (or, where the provider can't rename, the file is rewritten
+  and read back). The own file isn't rewritten when nothing changed. A file that can't be read (damaged,
+  another passphrase) is skipped and named in the status; the rest still sync.
+- **When:** the app opens; the app goes to the background after changes (3 s later); "Sync now".
+- **Tombstones** older than 90 days are dropped only when every device's file has the tombstone too or has no
+  copy of the record (and every file could be read), so a stale device can't bring a deleted record back.
+  While a folder is set, the start-up housekeeping keeps old tombstones for this rule.
+- **Stop syncing** gives the folder permission back to Android and leaves every file where it is.
+
+Tests: `SyncEngineTest` (three devices in every order through a plain directory behind the same `SyncFolder`
+interface the SAF folder implements; a write cut off half-way; passphrases right and wrong; compaction).

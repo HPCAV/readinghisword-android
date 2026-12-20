@@ -86,7 +86,8 @@ fun DownloadsScreen(onBack: () -> Unit) {
     var checking by remember { mutableStateOf(false) }
     var message by remember { mutableStateOf<String?>(null) }
     var confirmRemove by remember { mutableStateOf<PackStatus?>(null) }
-    var exportId by remember { mutableStateOf<String?>(null) }
+    var exportIds by remember { mutableStateOf<List<String>>(emptyList()) }
+    var chooseExport by remember { mutableStateOf(false) }
 
     val finishedWork = work.count { it.state == WorkInfo.State.SUCCEEDED }
     LaunchedEffect(generation, refresh, finishedWork) {
@@ -101,10 +102,10 @@ fun DownloadsScreen(onBack: () -> Unit) {
     }
 
     val exporter = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/octet-stream")) { uri ->
-        val id = exportId
-        if (uri != null && id != null) scope.launch {
+        val ids = exportIds
+        if (uri != null && ids.isNotEmpty()) scope.launch {
             val ok = withContext(Dispatchers.IO) {
-                runCatching { context.contentResolver.openOutputStream(uri)!!.use { engine.rhwPack.export(listOf(id), it) } }.isSuccess
+                runCatching { context.contentResolver.openOutputStream(uri, "wt")!!.use { engine.rhwPack.export(ids, it) } }.isSuccess
             }
             Toast.makeText(context, if (ok) R.string.export_done else R.string.site_err_storage, Toast.LENGTH_SHORT).show()
         }
@@ -178,6 +179,11 @@ fun DownloadsScreen(onBack: () -> Unit) {
                     }) { Text(stringResource(if (checking) R.string.checking_updates else R.string.check_updates)) }
                     OutlinedButton(onClick = { importer.launch(arrayOf("*/*")) }) { Text(stringResource(R.string.import_pack)) }
                 }
+                if (packs.size > 1) {
+                    TextButton(onClick = { chooseExport = true }, modifier = Modifier.padding(start = 8.dp)) {
+                        Text(stringResource(R.string.pack_export_many))
+                    }
+                }
                 message?.let {
                     Text(it, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.padding(horizontal = 20.dp, vertical = 4.dp))
                 }
@@ -200,7 +206,7 @@ fun DownloadsScreen(onBack: () -> Unit) {
                             engine.enqueueInstall(p.id, bytes)
                         }) { Text(stringResource(R.string.pack_download)) }
                     }
-                    TextButton(onClick = { exportId = p.id; exporter.launch("${p.id}.rhwpack") }) { Text(stringResource(R.string.pack_export)) }
+                    TextButton(onClick = { exportIds = listOf(p.id); exporter.launch("${p.id}.rhwpack") }) { Text(stringResource(R.string.pack_export)) }
                     if (p.installed) TextButton(onClick = { confirmRemove = p }) { Text(stringResource(R.string.pack_remove)) }
                 }
             }
@@ -215,6 +221,17 @@ fun DownloadsScreen(onBack: () -> Unit) {
         }
     }
 
+    if (chooseExport) {
+        PackExportDialog(
+            packs = packs.map { it.id to packName(resources, it.id, it.title) },
+            onDismiss = { chooseExport = false },
+            onSave = { ids ->
+                chooseExport = false
+                exportIds = ids
+                exporter.launch(if (ids.size == 1) "${ids[0]}.rhwpack" else "readinghisword-packs-${java.time.LocalDate.now()}.rhwpack")
+            },
+        )
+    }
     confirmRemove?.let { p ->
         AlertDialog(
             onDismissRequest = { confirmRemove = null },

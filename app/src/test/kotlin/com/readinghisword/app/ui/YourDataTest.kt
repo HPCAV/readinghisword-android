@@ -1,6 +1,7 @@
 package com.readinghisword.app.ui
 
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.readinghisword.app.R
 import kotlinx.coroutines.runBlocking
@@ -28,7 +29,7 @@ class YourDataTest : UiTestBase() {
         waitForText(str(R.string.data_deleted_h))
         waitForText("Ruth 1:16")
         shot("40_your_data")
-        waitFor(button(str(R.string.data_restore))).performClick()
+        waitFor(button(str(R.string.data_restore))).performScrollTo().performClick()   // below the sync section
         waitForText(str(R.string.data_deleted_empty))
         assertEquals("Your people shall be my people", app.userData.state.value.marks["v:ruth/1/16"]?.note)
         assertTrue(app.userData.state.value.deleted.isEmpty())

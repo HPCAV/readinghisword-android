@@ -154,9 +154,15 @@ fun YourDataScreen(onBack: () -> Unit) {
     Column(Modifier.fillMaxSize()) {
         RhwTopBar(stringResource(R.string.data_title), onBack = onBack)
         LazyColumn(Modifier.weight(1f)) {
+            // ---- sync (Phase 5): its own item, so the rest of the screen stays as it was ----
+            item {
+                Column(Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 20.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                    Text(stringResource(R.string.privacy_body), style = MaterialTheme.typography.bodyMedium)
+                    SyncSection()
+                }
+            }
             item {
                 Column(Modifier.fillMaxWidth().padding(20.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    Text(stringResource(R.string.privacy_body), style = MaterialTheme.typography.bodyMedium)
 
                     // ---- export ----
                     Text(stringResource(R.string.data_export_h), style = MaterialTheme.typography.titleMedium, modifier = Modifier.padding(top = 8.dp))

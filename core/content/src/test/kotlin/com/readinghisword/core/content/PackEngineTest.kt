@@ -327,6 +327,34 @@ class PackEngineTest {
         assertFalse(File(other.root, ".import").exists())
     }
 
+    @Test fun rhwpackWithSeveralPacksRoundTrips() {
+        val x = mapOf("Gen.json" to bytes(4_000, 21), "img/a.png" to bytes(700, 22))
+        val y = mapOf("Exo.json" to bytes(3_000, 23))
+        val z = mapOf("z.json" to bytes(100, 24))
+        feed.publish("bible-x", "v1", x)
+        feed.publish("bible-y", "v2", y)
+        feed.publish("notes-z", "v3", z)
+        install("bible-x")
+        install("bible-y")
+        install("notes-z")
+        val out = ByteArrayOutputStream()
+        RhwPack(store).export(listOf("bible-x", "bible-y", "bible-x"), out)   // a repeated id is written once
+
+        val other = PackStore(tmp.newFolder("several"))
+        val r = RhwPack(other).import(ByteArrayInputStream(out.toByteArray()))
+        assertEquals(listOf("bible-x", "bible-y"), r.installed.sorted())
+        assertEquals("v1", other.installed("bible-x")!!.version)
+        assertEquals("v2", other.installed("bible-y")!!.version)
+        assertNull(other.installed("notes-z"))
+        x.forEach { (p, b) -> assertArrayEquals(b, File(other.packDir("bible-x"), p).readBytes()) }
+        y.forEach { (p, b) -> assertArrayEquals(b, File(other.packDir("bible-y"), p).readBytes()) }
+        // And that device can pass them on in turn.
+        val again = ByteArrayOutputStream()
+        RhwPack(other).export(listOf("bible-x", "bible-y"), again)
+        val third = PackStore(tmp.newFolder("third"))
+        assertEquals(listOf("bible-x", "bible-y"), RhwPack(third).import(ByteArrayInputStream(again.toByteArray())).installed.sorted())
+    }
+
     @Test fun rhwpackExportHasTheFeedLayout() {
         val content = mapOf("Gen.json" to bytes(50, 21), "x/y.svg" to bytes(20, 22))
         feed.publish("bible-y", "v1", content)
