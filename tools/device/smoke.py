@@ -37,26 +37,40 @@ def nodes():
         return []
 
 
-def find(pattern, timeout=15):
+def bounds(n):
+    return tuple(map(int, re.findall(r"\d+", n.get("bounds"))))
+
+
+def find(pattern, timeout=15, lowest=False):
+    """First node whose text or description matches; with lowest, the one nearest the bottom (the nav bar)."""
     rx = re.compile(pattern)
     end = time.time() + timeout
     while time.time() < end:
-        for n in nodes():
-            for attr in ("text", "content-desc"):
-                if rx.search(n.get(attr, "")):
-                    return n
+        hits = [n for n in nodes() if any(rx.search(n.get(a, "")) for a in ("text", "content-desc"))]
+        if hits:
+            return max(hits, key=lambda n: bounds(n)[3]) if lowest else hits[0]
         time.sleep(1)
     return None
 
 
-def tap(pattern, timeout=15, required=True):
-    n = find(pattern, timeout)
+def scroll_to(pattern, swipes=12):
+    """Swipes up until pattern is on screen."""
+    for _ in range(swipes):
+        if find(pattern, timeout=2):
+            return True
+        adb("shell", "input", "swipe", "500", "1600", "500", "700", "400")
+        time.sleep(0.8)
+    return find(pattern, timeout=2) is not None
+
+
+def tap(pattern, timeout=15, required=True, lowest=False):
+    n = find(pattern, timeout, lowest)
     if n is None:
         if required:
             raise RuntimeError("not found: " + pattern)
         log.append(f"skip (not found) {pattern}")
         return False
-    x1, y1, x2, y2 = map(int, re.findall(r"\d+", n.get("bounds")))
+    x1, y1, x2, y2 = bounds(n)
     adb("shell", "input", "tap", str((x1 + x2) // 2), str((y1 + y2) // 2))
     log.append(f"tap {pattern}")
     time.sleep(1.5)
@@ -76,7 +90,7 @@ def main():
     tap(r"^Continue$")
     time.sleep(2)
     shot("02-today")
-    tap(r"^Lessons$")
+    tap(r"^Lessons$", lowest=True)
     shot("03-lessons")
     tap(r"In the Beginning")
     shot("04-series")
@@ -86,8 +100,10 @@ def main():
     adb("shell", "input", "swipe", "500", "1500", "500", "500", "300")
     time.sleep(1)
     shot("06-lesson-scrolled")
-    tap(r"^Study$")
+    tap(r"^Study$", lowest=True)
+    time.sleep(1)
     shot("07-bible-home")
+    scroll_to(r"^John$")
     tap(r"^John$")
     shot("08-chapters")
     tap(r"^3$")
@@ -100,9 +116,9 @@ def main():
     time.sleep(2)
     shot("11-verse-sheet")
     adb("shell", "input", "keyevent", "4")
-    tap(r"^Notes$")
+    tap(r"^Notes$", lowest=True)
     shot("12-notes")
-    tap(r"^More$")
+    tap(r"^More$", lowest=True)
     shot("13-more")
     # Arabic, right to left
     adb("shell", "cmd", "locale", "set-app-locales", PKG, "--locales", "ar", check=False)

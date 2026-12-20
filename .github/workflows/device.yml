@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write  # to keep the latest screenshots on the device-shots branch
 
 jobs:
   emulator:
@@ -61,3 +61,14 @@ jobs:
           name: device-screenshots
           path: device-shots/
           retention-days: 30
+      - name: Keep the latest screenshots on the device-shots branch
+        if: always() && github.ref == 'refs/heads/main'
+        run: |
+          [ -d device-shots ] || exit 0
+          cd device-shots
+          git init -q -b device-shots
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "Screenshots from ${GITHUB_SHA::7} (${{ job.status }})"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" device-shots

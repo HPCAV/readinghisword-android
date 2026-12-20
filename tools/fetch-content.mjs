@@ -37,6 +37,18 @@ async function get(url, { binary = false, tries = 4 } = {}) {
     }
   }
 }
+// JSON from the site. A page of HTML instead (a deploy in progress, or an error page served with 200) is
+// retried like a network error, and the message names the URL.
+async function getJson(url, { tries = 4 } = {}) {
+  for (let i = 1; ; i++) {
+    const t = await get(url);
+    if (t == null) return null;
+    try { return { text: t, value: JSON.parse(t) }; } catch (e) {
+      if (i >= tries) throw new Error(`${url}: not JSON (starts ${JSON.stringify(t.slice(0, 40))})`);
+      await new Promise((res) => setTimeout(res, 5000 * i));
+    }
+  }
+}
 async function pool(items, n, fn) {
   let i = 0;
   await Promise.all(Array.from({ length: n }, async () => { while (i < items.length) { const k = i++; await fn(items[k], k); } }));
@@ -77,8 +89,10 @@ function writePack(id, list, listText, files) {
 fs.rmSync(out, { recursive: true, force: true });
 fs.mkdirSync(out, { recursive: true });
 
-const manifestText = await get(FEED + "manifest.json").catch(() => null);
-const manifest = manifestText ? JSON.parse(manifestText) : null;
+const manifest = await getJson(FEED + "manifest.json").then((r) => r?.value ?? null).catch((e) => {
+  console.warn(`manifest not usable, building packs from the site's files instead: ${e.message}`);
+  return null;
+});
 const entries = [];
 
 if (manifest && manifest.format === 1) {
@@ -86,8 +100,10 @@ if (manifest && manifest.format === 1) {
   for (const id of BUNDLED) {
     const entry = manifest.packs.find((p) => p.id === id && !p.retired);
     if (!entry) throw new Error(`The feed has no pack ${id}`);
-    const listText = await get(new URL(entry.list, FEED).href);
-    const list = JSON.parse(listText);
+    const listUrl = new URL(entry.list, FEED).href;
+    const got = await getJson(listUrl);
+    if (!got) throw new Error(`${listUrl} missing`);
+    const { text: listText, value: list } = got;
     const files = new Map();
     await pool(list.files, 6, async (f) => {
       const b = await fetchFile(list.base, f.p, f);
@@ -99,7 +115,7 @@ if (manifest && manifest.format === 1) {
   }
 } else {
   // Not live yet: the same packs from the same files (the site build's /app/v1/ files and /study/).
-  const json = async (u) => { const t = await get(SITE + u); if (!t) throw new Error(`${u} missing`); return JSON.parse(t); };
+  const json = async (u) => { const r = await getJson(SITE + u); if (!r) throw new Error(`${u} missing`); return r.value; };
   const lessonIndex = await json("/app/v1/lessons/index.json");
   const ui = await json("/app/v1/ui/index.json");
   const bibles = (await json("/app/v1/bibles.json")).bibles;
