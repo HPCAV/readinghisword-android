@@ -21,8 +21,9 @@ about a newer version (compare `versionCode` with `BuildConfig.VERSION_CODE`).
 
 ## Signing
 
-The release key is never in the repo. The workflow reads four repository secrets:
-`RHW_KEYSTORE_BASE64`, `RHW_KEYSTORE_PASSWORD`, `RHW_KEY_ALIAS`, `RHW_KEY_PASSWORD`, and Gradle
+The release key is never in the repo. The workflow reads two repository secrets,
+`RHW_KEYSTORE_BASE64` and `RHW_KEYSTORE_PASSWORD` (optional: `RHW_KEY_ALIAS`, default `readinghisword`, and
+`RHW_KEY_PASSWORD`, default the keystore password), and Gradle
 signs when `RHW_KEYSTORE_FILE` is set. Without it, `assembleRelease` builds an unsigned APK
 (CI does this to check R8).
 

@@ -8,8 +8,8 @@
 # Secrets (Settings → Secrets and variables → Actions):
 #   RHW_KEYSTORE_BASE64   the release keystore (.jks), base64-encoded
 #   RHW_KEYSTORE_PASSWORD its password
-#   RHW_KEY_ALIAS         the key's alias
-#   RHW_KEY_PASSWORD      the key's password (same as the keystore's for a PKCS12 keystore)
+#   RHW_KEY_ALIAS         optional, default "readinghisword"
+#   RHW_KEY_PASSWORD      optional, default the keystore password (they are the same in a PKCS12 keystore)
 name: Beta release
 
 on:
@@ -79,8 +79,8 @@ jobs:
       - name: Signed release APK
         env:
           RHW_KEYSTORE_PASSWORD: ${{ secrets.RHW_KEYSTORE_PASSWORD }}
-          RHW_KEY_ALIAS: ${{ secrets.RHW_KEY_ALIAS }}
-          RHW_KEY_PASSWORD: ${{ secrets.RHW_KEY_PASSWORD }}
+          RHW_KEY_ALIAS: ${{ secrets.RHW_KEY_ALIAS || 'readinghisword' }}
+          RHW_KEY_PASSWORD: ${{ secrets.RHW_KEY_PASSWORD || secrets.RHW_KEYSTORE_PASSWORD }}
         run: ./gradlew --no-daemon :app:assembleRelease
 
       - name: Check the signature and write the release files
