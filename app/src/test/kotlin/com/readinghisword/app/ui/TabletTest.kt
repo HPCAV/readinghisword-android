@@ -1,10 +1,15 @@
 package com.readinghisword.app.ui
 
+import androidx.compose.ui.input.key.Key
+import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.hasClickAction
 import androidx.compose.ui.test.hasContentDescription
 import androidx.compose.ui.test.hasSetTextAction
 import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.onRoot
+import androidx.compose.ui.test.performKeyInput
+import androidx.compose.ui.test.pressKey
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performTextInput
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -33,5 +38,17 @@ class TabletTest : UiTestBase() {
         val verse = waitFor(descStartsWith("1. ")).fetchSemanticsNode()
         val widthDp = verse.size.width / context.resources.displayMetrics.density
         assertTrue("verse is ${'$'}widthDp dp wide", widthDp <= 760f)
+    }
+
+    @OptIn(ExperimentalTestApi::class)
+    @Test
+    fun arrowKeysChangeChapter() {
+        launch()
+        openPassage("Psalm 23", "Psalm 23")
+        waitForText(str(R.string.chapter_n, 23))
+        compose.onRoot().performKeyInput { pressKey(Key.DirectionRight) }
+        waitForText(str(R.string.chapter_n, 24))
+        compose.onRoot().performKeyInput { pressKey(Key.DirectionLeft) }
+        waitForText(str(R.string.chapter_n, 23))
     }
 }

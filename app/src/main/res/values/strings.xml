@@ -27,7 +27,7 @@
     <string name="privacy_title">Your data</string>
     <string name="privacy_body">Your bookmarks, highlights, notes and reading history stay on this device. There is no account and no tracking, and the app sends nothing about you to anyone. Copies leave the device only when you export them. The app doesn’t use Google’s automatic backup, so export your notes before you change phones.</string>
     <string name="about_body">Reading His Word is Dick Clark’s free library of verse-by-verse Sunday School lesson outlines, with the Bible and study tools around them. Everything the app and the website publish of their own is public domain (CC0 1.0): copy, print and share freely.</string>
-    <string name="licenses_body">The app’s code and text: public domain (CC0 1.0).\n\nLesson outlines by Dick Clark: public domain (CC0 1.0).\n\nKing James Version (1769): public domain.\n\nBerean Standard Bible: public domain (dedicated 2023).\n\nMaps and figures in the outlines: public domain unless the caption names another license.\n\nLibraries: AndroidX (including WorkManager), Jetpack Compose, Kotlin, kotlinx.serialization, OkHttp and Okio (Apache License 2.0).</string>
+    <string name="licenses_body">The app’s code and text: public domain (CC0 1.0).\n\nLesson outlines by Dick Clark: public domain (CC0 1.0).\n\nKing James Version (1769): public domain.\n\nBerean Standard Bible: public domain (dedicated 2023).\n\nMaps and figures in the outlines: public domain unless the caption names another license.\n\nLibraries: AndroidX (including WorkManager), Jetpack Compose, Kotlin, kotlinx.serialization, OkHttp and Okio (Apache License 2.0).\n\nFonts: Cormorant Garamond (the Cormorant Project Authors), Source Serif 4 (the Source Serif 4 Project Authors) and Inter (the Inter Project Authors), SIL Open Font License 1.1, printed in full below.</string>
     <string name="export_done">Exported.</string>
     <string name="import_failed">That file couldn’t be read.</string>
     <string name="website">Website</string>
@@ -76,4 +76,17 @@
     <string name="pack_name_lessons_index">Lesson list</string>
     <string name="pack_name_figures">Figures for the outlines</string>
     <string name="pack_name_meta">Bible books</string>
+    <string name="display_title">Display</string>
+    <string name="display_summary">Text size and light or dark theme</string>
+    <string name="text_size">Text size</string>
+    <string name="text_smaller">Smaller text</string>
+    <string name="text_larger">Larger text</string>
+    <string name="text_size_value">%1$d%%</string>
+    <string name="text_size_reset">Normal size</string>
+    <string name="text_size_sample">In the beginning was the Word, and the Word was with God, and the Word was God.</string>
+    <string name="theme_title">Theme</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="passage_pane_empty">Tap a verse reference in the outline, or “Study the passage”, to read it here.</string>
 </resources>

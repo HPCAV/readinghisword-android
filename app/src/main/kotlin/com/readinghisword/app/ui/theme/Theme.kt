@@ -5,6 +5,9 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.ReadOnlyComposable
+import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.graphics.Color
 
 /** Brand colors (docs/kit/01-PRODUCT-BRIEF.md, 06-UI-SPEC.md). */
@@ -54,7 +57,16 @@ private val Dark = darkColorScheme(
     onSurfaceVariant = Color(0xFFC9C3B6),
 )
 
+private val LocalDarkTheme = staticCompositionLocalOf<Boolean?> { null }
+
+/** Whether the app shows its dark theme: the reader's choice in Display settings, else the system's. */
+@Composable
+@ReadOnlyComposable
+fun isAppInDarkTheme(): Boolean = LocalDarkTheme.current ?: isSystemInDarkTheme()
+
 @Composable
 fun RhwTheme(dark: Boolean = isSystemInDarkTheme(), content: @Composable () -> Unit) {
-    MaterialTheme(colorScheme = if (dark) Dark else Light, typography = RhwTypography, content = content)
+    CompositionLocalProvider(LocalDarkTheme provides dark) {
+        MaterialTheme(colorScheme = if (dark) Dark else Light, typography = RhwTypography, content = content)
+    }
 }

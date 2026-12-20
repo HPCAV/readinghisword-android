@@ -44,6 +44,7 @@ import com.readinghisword.app.ui.bible.highlightColor
 import com.readinghisword.app.ui.common.RhwTopBar
 import com.readinghisword.app.ui.common.rhwApp
 import com.readinghisword.app.ui.common.userDataState
+import com.readinghisword.app.ui.theme.isAppInDarkTheme
 import com.readinghisword.app.userdata.Mark
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -155,7 +156,7 @@ fun NotesScreen(onOpen: (Mark) -> Unit) {
 
 @Composable
 private fun MarkRow(m: Mark, onClick: () -> Unit, onDelete: () -> Unit) {
-    val dark = androidx.compose.foundation.isSystemInDarkTheme()
+    val dark = isAppInDarkTheme()
     val bg = highlightColor(m.highlight, dark)
     Row(Modifier.fillMaxWidth().clickable(onClick = onClick).padding(start = 20.dp, top = 10.dp, bottom = 10.dp, end = 4.dp)) {
         Column(Modifier.weight(1f)) {

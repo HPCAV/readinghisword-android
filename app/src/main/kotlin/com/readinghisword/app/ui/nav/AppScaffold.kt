@@ -22,6 +22,7 @@ import com.readinghisword.app.ui.lessons.LessonScreen
 import com.readinghisword.app.ui.lessons.LessonsHomeScreen
 import com.readinghisword.app.ui.lessons.SeriesScreen
 import com.readinghisword.app.ui.more.AboutScreen
+import com.readinghisword.app.ui.more.DisplayScreen
 import com.readinghisword.app.ui.more.DownloadsScreen
 import com.readinghisword.app.ui.more.LanguageScreen
 import com.readinghisword.app.ui.more.LicensesScreen
@@ -40,6 +41,7 @@ private object Routes {
     const val NOTES = "notes"
     const val MORE = "more"
     const val LANGUAGE = "more/language"
+    const val DISPLAY = "more/display"
     const val DOWNLOADS = "more/downloads"
     const val ABOUT = "more/about"
     const val LICENSES = "more/licenses"
@@ -124,6 +126,7 @@ private fun AppNavHost(nav: NavHostController) {
                     nav.navigate(Routes.lesson(id)) { popUpTo(Routes.LESSON) { inclusive = true } }
                 },
                 onPassage = openPassage,
+                onBookPicker = { b -> nav.navigate(Routes.chapters(b)) },
             )
         }
         composable(Routes.BIBLE) { BibleHomeScreen(onBook = { nav.navigate(Routes.chapters(it)) }, onPassage = openPassage) }
@@ -165,12 +168,14 @@ private fun AppNavHost(nav: NavHostController) {
         composable(Routes.MORE) {
             MoreScreen(
                 onLanguage = { nav.navigate(Routes.LANGUAGE) },
+                onDisplay = { nav.navigate(Routes.DISPLAY) },
                 onDownloads = { nav.navigate(Routes.DOWNLOADS) },
                 onAbout = { nav.navigate(Routes.ABOUT) },
                 onLicenses = { nav.navigate(Routes.LICENSES) },
             )
         }
         composable(Routes.LANGUAGE) { LanguageScreen(onBack = { nav.popBackStack() }) }
+        composable(Routes.DISPLAY) { DisplayScreen(onBack = { nav.popBackStack() }) }
         composable(Routes.DOWNLOADS) { DownloadsScreen(onBack = { nav.popBackStack() }) }
         composable(Routes.ABOUT) { AboutScreen(onBack = { nav.popBackStack() }) }
         composable(Routes.LICENSES) { LicensesScreen(onBack = { nav.popBackStack() }) }

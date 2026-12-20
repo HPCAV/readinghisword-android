@@ -7,5 +7,10 @@ Third-party material keeps its own license:
   ReadingHisWord.com (CC0 1.0).
 - Libraries (Kotlin, kotlinx.serialization, AndroidX incl. WorkManager, OkHttp, Okio, JUnit): Apache License 2.0 /
   Eclipse Public License 2.0.
-- Fonts (Cormorant Garamond, Source Serif 4, Inter), once bundled: SIL Open Font License 1.1.
+- Fonts in app/src/main/res/font (subset static instances, made with tools/fonts/make-fonts.sh), all under the
+  SIL Open Font License 1.1 (full text: tools/fonts/OFL-1.1.txt, and in the app under More > Licenses):
+  - Cormorant Garamond: Copyright 2015 the Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)
+  - Source Serif 4: Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-fonts/source-serif)
+  - Inter: Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+  The fonts were subset (glyphs and hinting removed); the Reserved Font Names, where any, are not used for them.
 - Bible texts: each version keeps its own notice; see docs/kit/03-CONTENT-SOURCES.md.
