@@ -40,9 +40,9 @@ android {
         if (releaseKeystore != null) {
             create("release") {
                 storeFile = file(releaseKeystore)
-                storePassword = System.getenv("RHW_KEYSTORE_PASSWORD")
-                keyAlias = System.getenv("RHW_KEY_ALIAS")
-                keyPassword = System.getenv("RHW_KEY_PASSWORD")
+                storePassword = System.getenv("RHW_KEYSTORE_PASSWORD")?.trim()
+                keyAlias = System.getenv("RHW_KEY_ALIAS")?.trim()
+                keyPassword = System.getenv("RHW_KEY_PASSWORD")?.trim()
             }
         }
     }

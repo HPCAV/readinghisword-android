@@ -66,11 +66,22 @@ jobs:
       - name: Signing key
         env:
           KEYSTORE_B64: ${{ secrets.RHW_KEYSTORE_BASE64 }}
+          RHW_KEYSTORE_PASSWORD: ${{ secrets.RHW_KEYSTORE_PASSWORD }}
         run: |
           if [ -z "$KEYSTORE_B64" ]; then
             echo "::error::Secret RHW_KEYSTORE_BASE64 is missing (see docs/beta-release.md)"; exit 1
           fi
-          echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/rhw-release.jks"
+          # Pasted secrets can pick up spaces or Windows line breaks; base64 -d rejects them, so strip them.
+          if ! printf '%s' "$KEYSTORE_B64" | tr -d ' \t\r\n' | base64 -d > "$RUNNER_TEMP/rhw-release.jks" 2>"$RUNNER_TEMP/b64.err"; then
+            echo "::error::Secret RHW_KEYSTORE_BASE64 is not valid base64 ($(head -c 200 "$RUNNER_TEMP/b64.err")). Paste the whole text of RHW_KEYSTORE_BASE64.txt again."
+            exit 1
+          fi
+          export RHW_KEYSTORE_PASSWORD="$(printf '%s' "$RHW_KEYSTORE_PASSWORD" | tr -d '\r\n' | sed 's/^ *//; s/ *$//')"
+          if ! keytool -list -keystore "$RUNNER_TEMP/rhw-release.jks" -storetype PKCS12 -storepass:env RHW_KEYSTORE_PASSWORD >"$RUNNER_TEMP/kt.err" 2>&1; then
+            echo "::error::The keystore does not open with RHW_KEYSTORE_PASSWORD: $(grep -m1 -i 'error\|exception' "$RUNNER_TEMP/kt.err" | head -c 200). Check both secrets (whole base64 text; password without spaces)."
+            exit 1
+          fi
+          echo "Keystore OK ($(stat -c %s "$RUNNER_TEMP/rhw-release.jks") bytes)"
           echo "RHW_KEYSTORE_FILE=$RUNNER_TEMP/rhw-release.jks" >> "$GITHUB_ENV"
 
       - name: Bundled content from readinghisword.com
