@@ -41,6 +41,10 @@ Settings › Your data › **Export**. Produces, via the Storage Access Framewor
 ```
    `format: 2` adds fields; a format-1 reader (the website) ignores unknown fields, and the app imports
    format-1 files from the website. Document both in `docs/export-format.md` in the app repo.
+   *As built (Phase 4, see `docs/export-format.md`):* the website reads `marks` and `read` as they are, so
+   tombstones go in a separate `deleted` map (in `marks` the website would show them as empty notes), and
+   `read` keeps the website's bare lesson ids (`"<docId>": "2026-12-14"`, chapters as `ch:…`), with every
+   read record's metadata and un-read tombstones in `readInfo`. Marks carry their device as `dev`.
 2. **Optionally `readinghisword-notes-<date>.md`** — human-readable: grouped by book and lesson, each
    note under a heading with its reference, the quoted text, highlight color and date.
 3. **Optional encryption:** "Protect with a passphrase" wraps the JSON in a documented envelope:

@@ -1,6 +1,13 @@
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
+    alias(libs.plugins.ksp)
+    alias(libs.plugins.androidx.room)
+}
+
+// Reader data (userdata.db): Room writes each schema version here; the migration tests read them as test assets.
+room {
+    schemaDirectory("$projectDir/schemas")
 }
 
 // UI tests (src/test) run the app under Robolectric on Android 16 (API 36).
@@ -98,6 +105,10 @@ android {
         }
     }
 
+    // The exported Room schemas, for MigrationTestHelper. Robolectric reads the variant's merged assets (unit tests
+    // have no assets of their own), so they go into debug builds only (a few KB); release builds never carry them.
+    sourceSets.getByName("debug").assets.directories.add("$projectDir/schemas")
+
     lint {
         // Strings come from the website in 25 languages; English is complete, others may lag a little.
         disable += setOf("MissingTranslation")
@@ -119,6 +130,8 @@ dependencies {
     implementation(libs.androidx.datastore.preferences)
     implementation(libs.androidx.webkit)
     implementation(libs.kotlinx.serialization.json)
+    implementation(libs.androidx.room.runtime)
+    ksp(libs.androidx.room.compiler)
 
     implementation(platform(libs.compose.bom))
     implementation(libs.compose.ui)
@@ -134,6 +147,7 @@ dependencies {
     testImplementation(libs.junit4)
     testImplementation(libs.robolectric)
     testImplementation(libs.androidx.test.core)
+    testImplementation(libs.androidx.room.testing)
     testImplementation(libs.androidx.test.ext.junit)
     testImplementation(platform(libs.compose.bom))
     testImplementation(libs.compose.ui.test.junit4)

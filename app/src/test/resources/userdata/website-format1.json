@@ -1,0 +1,61 @@
+{
+ "app": "readinghisword",
+ "format": 1,
+ "exported": "2026-12-14T18:22:05.112Z",
+ "license": "Your own notes. The app is public domain (CC0).",
+ "marks": {
+  "v:genesis/1/3": {
+   "t": "verse",
+   "ref": "genesis/1/3",
+   "label": "Genesis 1:3",
+   "href": "#/genesis/1/3",
+   "text": "And God said, Let there be light: and there was light.",
+   "textId": "KJV",
+   "hl": "yellow",
+   "note": "Light before the sun.",
+   "bm": true,
+   "ts": 1797000000000
+  },
+  "l:1AbCdEfGhIjKlMnOpQrStUvWxYz012345": {
+   "t": "lesson",
+   "lesson": "1AbCdEfGhIjKlMnOpQrStUvWxYz012345",
+   "label": "Genesis 1:1–2:3 — In the beginning",
+   "href": "#/app/lesson/1AbCdEfGhIjKlMnOpQrStUvWxYz012345",
+   "bm": true,
+   "ts": 1797000100000
+  },
+  "o:1AbCdEfGhIjKlMnOpQrStUvWxYz012345:2": {
+   "t": "outline",
+   "lesson": "1AbCdEfGhIjKlMnOpQrStUvWxYz012345",
+   "sec": 2,
+   "snip": "God creates by His word (1:3, 6, 9)",
+   "label": "Genesis 1:1–2:3 — In the beginning",
+   "href": "#/app/lesson/1AbCdEfGhIjKlMnOpQrStUvWxYz012345",
+   "hl": "purple",
+   "note": "Compare John 1:1-3.",
+   "bm": false,
+   "ts": 1797000200000
+  },
+  "v:john/3/16": {
+   "t": "verse",
+   "label": "John 3:16",
+   "href": "https://example.com/not-in-app",
+   "note": "For God so loved",
+   "evil": "<script>alert(1)</script>",
+   "ts": 1797000300000
+  },
+  "broken": "not an object"
+ },
+ "read": {
+  "1AbCdEfGhIjKlMnOpQrStUvWxYz012345": "2026-12-14",
+  "2ZyXwVuTsRqPoNmLkJiHgFeDcBa987654": "2026-12-15T08:00:00.000Z"
+ },
+ "plan": {
+  "series": "genesis",
+  "start": "1AbCdEfGhIjKlMnOpQrStUvWxYz012345",
+  "cadence": "daily",
+  "startDate": "2026-12-14",
+  "remind": null,
+  "created": 1797000000500
+ }
+}

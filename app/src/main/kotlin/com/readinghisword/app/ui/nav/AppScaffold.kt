@@ -28,6 +28,7 @@ import com.readinghisword.app.ui.more.LanguageScreen
 import com.readinghisword.app.ui.more.LicensesScreen
 import com.readinghisword.app.ui.more.MoreScreen
 import com.readinghisword.app.ui.notes.NotesScreen
+import com.readinghisword.app.ui.notes.YourDataScreen
 import com.readinghisword.app.ui.today.TodayScreen
 
 private object Routes {
@@ -45,6 +46,8 @@ private object Routes {
     const val DOWNLOADS = "more/downloads"
     const val ABOUT = "more/about"
     const val LICENSES = "more/licenses"
+    const val DATA_FROM_NOTES = "notes/data"
+    const val DATA_FROM_MORE = "more/data"
 
     fun series(slug: String) = "series/$slug"
     fun lesson(id: String) = "lesson/$id"
@@ -163,8 +166,10 @@ private fun AppNavHost(nav: NavHostController) {
                     m.key.startsWith("l:") -> openLesson(m.key.removePrefix("l:"))
                     m.key.startsWith("o:") -> openLesson(m.key.removePrefix("o:").substringBefore(":"))
                 }
-            })
+            }, onYourData = { nav.navigate(Routes.DATA_FROM_NOTES) })
         }
+        composable(Routes.DATA_FROM_NOTES) { YourDataScreen(onBack = { nav.popBackStack() }) }
+        composable(Routes.DATA_FROM_MORE) { YourDataScreen(onBack = { nav.popBackStack() }) }
         composable(Routes.MORE) {
             MoreScreen(
                 onLanguage = { nav.navigate(Routes.LANGUAGE) },
@@ -172,6 +177,7 @@ private fun AppNavHost(nav: NavHostController) {
                 onDownloads = { nav.navigate(Routes.DOWNLOADS) },
                 onAbout = { nav.navigate(Routes.ABOUT) },
                 onLicenses = { nav.navigate(Routes.LICENSES) },
+                onYourData = { nav.navigate(Routes.DATA_FROM_MORE) },
             )
         }
         composable(Routes.LANGUAGE) { LanguageScreen(onBack = { nav.popBackStack() }) }

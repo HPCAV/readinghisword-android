@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Your data: export, import, Recently deleted (Phase 4). English only for now; other languages fall back to English. -->
+<resources>
+    <string name="data_title">Your data</string>
+    <string name="data_summary">Export, import, recently deleted</string>
+    <string name="data_open">Your data…</string>
+    <string name="data_export_h">Export</string>
+    <string name="data_export_p">Save everything you made in this app (bookmarks, highlights, notes, what you’ve read and your reading plan) to a file in a place you choose: your phone, an SD card, or a cloud folder such as Google Drive. The website can import this file too.</string>
+    <string name="data_export_md">Also save my notes as a Markdown file, to read or print</string>
+    <string name="data_export_protect">Protect with a passphrase</string>
+    <string name="data_passphrase">Passphrase</string>
+    <string name="data_passphrase_again">Passphrase again</string>
+    <string name="data_passphrase_warn">There is no way to recover a forgotten passphrase. Without it, nobody (not even you) can open the file.</string>
+    <string name="data_passphrase_mismatch">The two passphrases are not the same.</string>
+    <string name="data_passphrase_short">Use at least 8 characters.</string>
+    <string name="data_export_btn">Export…</string>
+    <string name="data_exporting">Exporting…</string>
+    <string name="data_export_md_next">Now choose where to save the Markdown file.</string>
+    <string name="data_import_h">Import</string>
+    <string name="data_import_p">Bring in an export from the website or from another phone. Your newer changes are kept; nothing is lost, and you can undo the import.</string>
+    <string name="data_import_btn">Import…</string>
+    <string name="data_importing">Importing…</string>
+    <string name="data_import_protected">This file is protected. Enter its passphrase.</string>
+    <string name="data_wrong_passphrase">That passphrase doesn’t open this file.</string>
+    <string name="data_open_btn">Open</string>
+    <string name="data_import_summary">New: %1$d · Updated: %2$d · Deleted: %3$d · Conflicts: %4$d</string>
+    <string name="data_import_conflicts_note">Where both copies changed the same item, the newer change was kept.</string>
+    <string name="data_import_nothing">Nothing new in that file.</string>
+    <string name="data_undo">Undo</string>
+    <string name="data_undone">The import was undone.</string>
+    <string name="data_deleted_h">Recently deleted</string>
+    <string name="data_deleted_p">Deleted bookmarks, highlights and notes stay here for 30 days.</string>
+    <string name="data_deleted_empty">Nothing deleted in the last 30 days.</string>
+    <string name="data_deleted_on">Deleted %1$s</string>
+    <string name="data_restore">Restore</string>
+    <string name="data_restored">Restored.</string>
+    <string name="data_delete_forever">Delete forever</string>
+    <string name="data_delete_forever_q">Delete this for good? It can’t be restored.</string>
+    <string name="data_empty_deleted">Empty Recently deleted</string>
+    <string name="data_empty_deleted_q">Delete all of these for good? They can’t be restored.</string>
+    <string name="data_deleted_count">Recently deleted (%1$d)</string>
+</resources>

@@ -1,8 +1,5 @@
 package com.readinghisword.app.ui.notes
 
-import android.widget.Toast
-import androidx.activity.compose.rememberLauncherForActivityResult
-import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -35,8 +32,6 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.readinghisword.app.R
@@ -46,43 +41,19 @@ import com.readinghisword.app.ui.common.rhwApp
 import com.readinghisword.app.ui.common.userDataState
 import com.readinghisword.app.ui.theme.isAppInDarkTheme
 import com.readinghisword.app.userdata.Mark
-import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
-import kotlinx.coroutines.withContext
-import java.time.LocalDate
 
 private enum class Filter { All, Bookmarks, Highlights, Notes }
 
-/** Bookmarks, highlights and notes on this device, with export and import in the website's file format. */
+/** Bookmarks, highlights and notes on this device; export, import and Recently deleted are in [YourDataScreen]. */
 @Composable
-fun NotesScreen(onOpen: (Mark) -> Unit) {
+fun NotesScreen(onOpen: (Mark) -> Unit, onYourData: () -> Unit = {}) {
     val app = rhwApp()
-    val context = LocalContext.current
-    val res = LocalResources.current
     val user = userDataState()
     val scope = rememberCoroutineScope()
     var filter by rememberSaveable { mutableStateOf(Filter.All) }
     var query by rememberSaveable { mutableStateOf("") }
     var confirmDelete by remember { mutableStateOf<Mark?>(null) }
-
-    val exporter = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/json")) { uri ->
-        if (uri != null) scope.launch {
-            val ok = withContext(Dispatchers.IO) {
-                runCatching { context.contentResolver.openOutputStream(uri)?.use { it.write(app.userData.exportJson().toByteArray()) } }.isSuccess
-            }
-            Toast.makeText(context, if (ok) R.string.export_done else R.string.site_err_storage, Toast.LENGTH_SHORT).show()
-        }
-    }
-    val importer = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
-        if (uri != null) scope.launch {
-            val msg = runCatching {
-                val text = withContext(Dispatchers.IO) { context.contentResolver.openInputStream(uri)!!.use { it.readBytes().decodeToString() } }
-                val (added, updated) = app.userData.import(text)
-                res.getString(R.string.site_imported, added.toString(), updated.toString())
-            }.getOrElse { res.getString(R.string.site_bad_import) }
-            Toast.makeText(context, msg, Toast.LENGTH_LONG).show()
-        }
-    }
 
     val items = user.marks.values
         .filter {
@@ -136,8 +107,10 @@ fun NotesScreen(onOpen: (Mark) -> Unit) {
                         style = MaterialTheme.typography.labelMedium,
                     )
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        OutlinedButton(onClick = { exporter.launch("reading-his-word-notes-${LocalDate.now()}.json") }) { Text(stringResource(R.string.site_export_btn)) }
-                        OutlinedButton(onClick = { importer.launch(arrayOf("application/json", "text/plain", "application/octet-stream")) }) { Text(stringResource(R.string.site_import_btn)) }
+                        OutlinedButton(onClick = onYourData) { Text(stringResource(R.string.data_open)) }
+                        if (user.deleted.isNotEmpty()) {
+                            TextButton(onClick = onYourData) { Text(stringResource(R.string.data_deleted_count, user.deleted.size)) }
+                        }
                     }
                 }
             }
