@@ -103,7 +103,7 @@ jobs:
           [ -f "$apk" ] || { echo "::error::No signed APK (is signing configured?)"; ls -R app/build/outputs/apk; exit 1; }
           apksigner=$(ls -d "$ANDROID_HOME"/build-tools/*/ | sort -V | tail -1)apksigner
           "$apksigner" verify --verbose --print-certs "$apk" | tee "$RUNNER_TEMP/certs.txt"
-          cert=$(sed -n 's/^Signer #1 certificate SHA-256 digest: //p' "$RUNNER_TEMP/certs.txt" | head -1)
+          cert=$(sed -nE 's/^(Signer #1|V[0-9.]+ Signer):? certificate SHA-256 digest: //p' "$RUNNER_TEMP/certs.txt" | head -1)
           [ -n "$cert" ] || { echo "::error::No signer certificate"; exit 1; }
           cert=$(echo "$cert" | tr 'a-f' 'A-F' | sed 's/../&:/g; s/:$//')
           mkdir -p dist
