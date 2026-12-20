@@ -27,7 +27,8 @@ class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
-        val settings = (application as RhwApplication).settings
+        val app = application as RhwApplication
+        val settings = app.settings
         setContent {
             val mode by settings.themeMode.collectAsState(initial = ThemeMode.System)
             val dark = when (mode) {
@@ -50,7 +51,11 @@ class MainActivity : AppCompatActivity() {
                         when (done) {
                             null -> Unit   // a moment while settings load; no flash of the first-run screen
                             false -> FirstRunScreen(onDone = { scope.launch { settings.setFirstRunDone() } })
-                            true -> AppScaffold()
+                            true -> {
+                                // First launch in a language (and each launch until the feed answers): its outlines and Bible.
+                                LaunchedEffect(Unit) { app.queueLanguagePacks() }
+                                AppScaffold()
+                            }
                         }
                     }
                 }

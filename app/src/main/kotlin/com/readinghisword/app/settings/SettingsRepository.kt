@@ -11,14 +11,10 @@ import kotlinx.coroutines.flow.map
 
 private val Context.dataStore by preferencesDataStore(name = "settings")
 
-/** A Bible version the app can show. `dir` is the site's folder and the pack id suffix (bible-<dir>). */
-data class BibleVersion(val dir: String, val abbr: String, val name: String)
+/** The most versions shown side by side, as on the site. */
+const val MAX_BIBLE_VERSIONS = 4
 
-/** The free English versions bundled in the app (KJV, and BSB as the modern one). */
-val BUNDLED_VERSIONS = listOf(
-    BibleVersion("kjv", "KJV", "King James Version"),
-    BibleVersion("bsb", "BSB", "Berean Standard Bible"),
-)
+private val VERSION_DIR = Regex("^[a-z0-9]+$")
 
 /** Light or dark: follow the system, or the reader's choice. */
 enum class ThemeMode(val key: String) {
@@ -52,13 +48,17 @@ class SettingsRepository(private val context: Context) {
         context.dataStore.edit { it[firstRunDone] = true }
     }
 
-    /** The versions shown in the Bible reader, in order (1 to 4, as on the site). Default: KJV. */
+    /**
+     * The versions (pack dirs) the reader chose for the Bible reader, in order (1 to 4, as on the site); empty until
+     * they choose, when the reader shows their language's default Bible if it's on the device, else the KJV.
+     * A chosen version that isn't on the device (removed) is skipped where the text is shown.
+     */
     val bibleVersions: Flow<List<String>> = context.dataStore.data.map { p ->
-        p[versions]?.split(",")?.filter { d -> BUNDLED_VERSIONS.any { it.dir == d } }?.takeIf { it.isNotEmpty() } ?: listOf("kjv")
+        p[versions]?.split(",")?.filter { VERSION_DIR.matches(it) }?.distinct()?.take(MAX_BIBLE_VERSIONS) ?: emptyList()
     }
 
     suspend fun setBibleVersions(dirs: List<String>) {
-        context.dataStore.edit { it[versions] = dirs.take(4).joinToString(",") }
+        context.dataStore.edit { it[versions] = dirs.filter { d -> VERSION_DIR.matches(d) }.distinct().take(MAX_BIBLE_VERSIONS).joinToString(",") }
     }
 
     /** Size of the reading text (verses, outlines) in percent; see [ReadingSize]. */

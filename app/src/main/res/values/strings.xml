@@ -89,4 +89,9 @@
     <string name="theme_light">Light</string>
     <string name="theme_dark">Dark</string>
     <string name="passage_pane_empty">Tap a verse reference in the outline, or “Study the passage”, to read it here.</string>
+    <string name="pack_name_study_core">Bible books</string>
+    <string name="pack_name_ui">Languages and Bible list</string>
+    <string name="pack_name_plans">Reading plans</string>
+    <string name="outline_show_original">Show the English original</string>
+    <string name="outline_show_translation">Show the translation</string>
 </resources>

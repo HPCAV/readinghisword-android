@@ -327,15 +327,36 @@ class PackEngineTest {
         assertFalse(File(other.root, ".import").exists())
     }
 
+    @Test fun rhwpackExportHasTheFeedLayout() {
+        val content = mapOf("Gen.json" to bytes(50, 21), "x/y.svg" to bytes(20, 22))
+        feed.publish("bible-y", "v1", content)
+        install("bible-y")
+        val out = ByteArrayOutputStream()
+        RhwPack(store).export(listOf("bible-y"), out)
+        val names = mutableListOf<String>()
+        java.util.zip.ZipInputStream(ByteArrayInputStream(out.toByteArray())).use { z ->
+            while (true) {
+                val e = z.nextEntry ?: break
+                names += e.name
+                if (e.name == "rhwpack.json") {
+                    val entries = PackJson.parseRhwPackInfo(z.readBytes().decodeToString())
+                    assertEquals(listOf("bible-y"), entries.map { it.id })
+                    assertEquals("v1", entries.single().version)
+                }
+                if (e.name == "packs/bible-y.json") assertEquals(store.installed("bible-y"), PackJson.parsePackList(z.readBytes().decodeToString()))
+            }
+        }
+        assertEquals(listOf("rhwpack.json", "packs/bible-y.json", "bible-y/Gen.json", "bible-y/x/y.svg"), names)
+    }
+
+    private fun zip(vararg entries: Pair<String, ByteArray>) = ByteArrayOutputStream().also { bo ->
+        ZipOutputStream(bo).use { z -> entries.forEach { (n, b) -> z.putNextEntry(ZipEntry(n)); z.write(b); z.closeEntry() } }
+    }.toByteArray()
+
     @Test fun rhwpackImportRejectsTamperedFiles() {
         val good = bytes(100, 19)
         val list = PackList("tampered", "v1", null, listOf(PackFile("a", 100, sha(good))))
-        val zipped = ByteArrayOutputStream().also { bo ->
-            ZipOutputStream(bo).use { z ->
-                z.putNextEntry(ZipEntry("tampered/pack.json")); z.write(PackJson.writePackList(list).toByteArray()); z.closeEntry()
-                z.putNextEntry(ZipEntry("tampered/a")); z.write(bytes(100, 20)); z.closeEntry()
-            }
-        }.toByteArray()
+        val zipped = zip("packs/tampered.json" to PackJson.writePackList(list).toByteArray(), "tampered/a" to bytes(100, 20))
         try {
             RhwPack(store).import(ByteArrayInputStream(zipped))
             fail("tampered file accepted")
@@ -344,13 +365,28 @@ class PackEngineTest {
         assertNull(store.installed("tampered"))
         assertFalse(File(store.root, ".import").exists())
 
-        val slip = ByteArrayOutputStream().also { bo ->
-            ZipOutputStream(bo).use { z -> z.putNextEntry(ZipEntry("tampered/../../evil")); z.write(1); z.closeEntry() }
-        }.toByteArray()
-        try {
-            RhwPack(store).import(ByteArrayInputStream(slip))
-            fail("zip slip accepted")
-        } catch (_: InvalidPackException) {
+        for (bad in listOf(
+            zip("tampered/../../evil" to byteArrayOf(1)),                                     // zip slip
+            zip("tampered/a" to good),                                                        // files without a list
+            zip("packs/tampered.json" to PackJson.writePackList(list).toByteArray()),         // a list without its files
+            zip("packs/x/y.json" to byteArrayOf(1)),
+        )) {
+            try {
+                RhwPack(store).import(ByteArrayInputStream(bad))
+                fail("bad file accepted")
+            } catch (_: InvalidPackException) {
+            }
         }
+        val newer = zip(
+            "rhwpack.json" to """{"format":2,"app":"readinghisword","packs":[]}""".toByteArray(),
+            "packs/tampered.json" to PackJson.writePackList(list).toByteArray(),
+            "tampered/a" to good,
+        )
+        try {
+            RhwPack(store).import(ByteArrayInputStream(newer))
+            fail("newer format accepted")
+        } catch (_: UnsupportedManifestException) {
+        }
+        assertNull(store.installed("tampered"))
     }
 }

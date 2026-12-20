@@ -25,6 +25,7 @@ import java.io.ByteArrayInputStream
 
 private const val HOST = "appassets.androidplatform.net"
 private const val BASE = "https://$HOST/lesson/"
+private const val SITE_HOST = "readinghisword.com"
 
 /**
  * Shows an outline as the site does (its own numbering: the HTML carries list-style-type and values).
@@ -82,8 +83,11 @@ fun OutlineWebView(
 
                     override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest): Boolean {
                         val url = request.url
-                        if (url.host == HOST && url.path?.startsWith("/study") == true) {
-                            url.getQueryParameter("ref")?.let { verseLink(it) }
+                        // Verse links: the feed's outlines link to https://readinghisword.com/study/?ref=…
+                        val site = url.host == HOST || url.host == SITE_HOST || url.host == "www.$SITE_HOST"
+                        val ref = if (site && url.path?.startsWith("/study") == true) url.getQueryParameter("ref") else null
+                        if (ref != null) {
+                            verseLink(ref)
                             return true
                         }
                         if (url.scheme == "https" || url.scheme == "http") {

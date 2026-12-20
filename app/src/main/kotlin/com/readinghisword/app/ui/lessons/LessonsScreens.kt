@@ -33,12 +33,14 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import com.readinghisword.app.R
 import com.readinghisword.app.content.Lesson
+import com.readinghisword.app.ui.Languages
 import com.readinghisword.app.ui.common.RhwTopBar
 import com.readinghisword.app.ui.common.rhwApp
 import com.readinghisword.app.ui.common.userDataState
@@ -142,14 +144,18 @@ fun SeriesScreen(slug: String, onBack: () -> Unit, onLesson: (String) -> Unit) {
 @Composable
 fun LessonRow(l: Lesson, read: Boolean, index: Int?, onClick: () -> Unit) {
     val readLabel = stringResource(R.string.site_read_done)
+    val context = LocalContext.current
+    val lang = remember { Languages.current(context).code }
+    val passage = l.passageIn(lang)
+    val heading = l.headingIn(lang)
     Row(
         Modifier.fillMaxWidth().clickable(onClick = onClick).padding(horizontal = 20.dp, vertical = 12.dp)
-            .semantics(mergeDescendants = true) { if (read) contentDescription = l.title + ", " + readLabel },
+            .semantics(mergeDescendants = true) { if (read) contentDescription = l.titleIn(lang) + ", " + readLabel },
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Column(Modifier.weight(1f)) {
-            Text(l.passage, style = MaterialTheme.typography.titleMedium)
-            if (l.heading.isNotEmpty()) Text(l.heading, style = MaterialTheme.typography.bodyLarge)
+            Text(passage, style = MaterialTheme.typography.titleMedium)
+            if (heading.isNotEmpty()) Text(heading, style = MaterialTheme.typography.bodyLarge)
             Text(
                 listOfNotNull(index?.let { "$it" }, formatDate(l.date), l.seriesTitle.takeIf { index == null }).joinToString(" · "),
                 style = MaterialTheme.typography.labelMedium,

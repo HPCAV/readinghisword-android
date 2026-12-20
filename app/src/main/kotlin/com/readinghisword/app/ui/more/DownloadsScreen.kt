@@ -58,7 +58,9 @@ private fun packName(resources: Resources, id: String, feedTitle: String): Strin
     "outlines-en" -> resources.getString(R.string.pack_name_outlines_en)
     "lessons-index" -> resources.getString(R.string.pack_name_lessons_index)
     "figures" -> resources.getString(R.string.pack_name_figures)
-    "meta" -> resources.getString(R.string.pack_name_meta)
+    "study-core" -> resources.getString(R.string.pack_name_study_core)
+    "ui" -> resources.getString(R.string.pack_name_ui)
+    "plans" -> resources.getString(R.string.pack_name_plans)
     else -> feedTitle
 }
 

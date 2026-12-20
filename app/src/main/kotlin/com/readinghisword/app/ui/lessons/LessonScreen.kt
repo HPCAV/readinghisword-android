@@ -33,6 +33,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalResources
@@ -42,6 +43,7 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import androidx.window.core.layout.WindowSizeClass
 import com.readinghisword.app.R
+import com.readinghisword.app.ui.Languages
 import com.readinghisword.app.ui.bible.ChapterScreen
 import com.readinghisword.app.ui.common.EmptyState
 import com.readinghisword.app.ui.common.ReadingSizeButton
@@ -58,7 +60,9 @@ import kotlinx.coroutines.launch
 /**
  * Lesson reader: the outline as published, with bookmark, read mark, share and the passage in the Bible.
  * On expanded windows (tablets, Chromebooks: 840dp and wider) the passage sits beside the outline, and verse
- * links and "Study the passage" change that pane instead of leaving the lesson.
+ * links and "Study the passage" change that pane instead of leaving the lesson. In another interface language it
+ * shows the translated outline (with the site's AI-translation note and the English original a tap away) once that
+ * language's outlines are on the device, else the English one.
  */
 @Composable
 fun LessonScreen(
@@ -83,7 +87,10 @@ fun LessonScreen(
         return
     }
     LaunchedEffect(id) { app.userData.setLastLesson(id) }
-    val html = remember(id) { content.outlineHtml(id) }
+    val lang = remember { Languages.current(context) }
+    // The translated outline when its pack is on the device (outlines-<lang>), with the English original a tap away.
+    val outline = remember(id, lang.code) { content.outline(id, lang.code) }
+    var showEnglish by rememberSaveable(id) { mutableStateOf(false) }
     val inSeries = remember(lesson.seriesSlug) { content.lessonsIn(lesson.seriesSlug) }
     val pos = inSeries.indexOfFirst { it.id == id }
     val parser = remember { RefParser(app.refData).apply { setLang("en") } }
@@ -105,10 +112,10 @@ fun LessonScreen(
     val lessonPane: @Composable (Modifier) -> Unit = { paneModifier ->
         Column(paneModifier) {
             RhwTopBar(
-                lesson.passage,
+                lesson.passageIn(lang.code),
                 onBack = onBack,
                 subtitle = listOfNotNull(
-                    lesson.heading.takeIf { it.isNotEmpty() },
+                    lesson.headingIn(lang.code).takeIf { it.isNotEmpty() },
                     if (pos >= 0) stringResource(R.string.lesson_n_of, pos + 1, inSeries.size) else null,
                 ).joinToString(" · "),
             ) {
@@ -141,14 +148,31 @@ fun LessonScreen(
                 }
                 ReadingSizeButton()
             }
-            if (html == null) {
+            if (outline == null) {
                 EmptyState(stringResource(R.string.outline_missing), Modifier.weight(1f))
             } else {
+                val english = showEnglish && outline.english != null
+                if (outline.translated) {
+                    Row(
+                        Modifier.fillMaxWidth().padding(start = 16.dp, end = 4.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Text(
+                            stringResource(R.string.site_dick_tr_note),
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            modifier = Modifier.weight(1f),
+                        )
+                        TextButton(onClick = { showEnglish = !showEnglish }) {
+                            Text(stringResource(if (english) R.string.outline_show_translation else R.string.outline_show_original))
+                        }
+                    }
+                }
                 OutlineWebView(
                     content = content,
-                    articleHtml = html,
-                    lang = "en",
-                    rtl = false,
+                    articleHtml = if (english) outline.english!! else outline.html,
+                    lang = if (english) "en" else outline.lang,
+                    rtl = !english && outline.translated && lang.rtl,
                     textZoom = textZoom,
                     onVerseLink = { ref -> parseRef(ref)?.let { showPassage(it.id!!, it.c1!!.toInt(), it.v1!!.toInt()) } },
                     modifier = Modifier.weight(1f).fillMaxWidth(),
