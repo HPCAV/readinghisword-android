@@ -7,15 +7,12 @@ import android.content.Intent
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.wrapContentWidth
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
@@ -33,10 +30,25 @@ import com.readinghisword.app.ui.bible.rememberBookNames
 import com.readinghisword.app.ui.common.rhwApp
 import com.readinghisword.app.ui.common.userDataState
 import com.readinghisword.app.ui.lessons.formatDate
+import com.readinghisword.app.plan.Mcheyne
+import com.readinghisword.app.plan.PlanReminders
+import com.readinghisword.app.plan.Plans
+import androidx.compose.runtime.LaunchedEffect
+import com.readinghisword.app.plan.seriesStatus
+import java.time.LocalDate
 
-/** Today: where the reader left off, the newest outline and the series being taught now. */
+/**
+ * Today: the reading plans (today's lesson, today's M'Cheyne readings, or a way to start one), where the reader
+ * left off, the newest outline and the series being taught now. A newer beta, when there is one, comes first.
+ */
 @Composable
-fun TodayScreen(onLesson: (String) -> Unit, onChapter: (String, Int) -> Unit, onSeries: (String) -> Unit) {
+fun TodayScreen(
+    onLesson: (String) -> Unit,
+    onChapter: (String, Int) -> Unit,
+    onSeries: (String) -> Unit,
+    onPlan: () -> Unit = {},
+    onMcheyne: () -> Unit = {},
+) {
     val app = rhwApp()
     val content = app.content
     val user = userDataState()
@@ -57,6 +69,8 @@ fun TodayScreen(onLesson: (String) -> Unit, onChapter: (String, Int) -> Unit, on
                 context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(u.url)))
             }
         }
+
+        PlanCards(onPlan = onPlan, onMcheyne = onMcheyne)
 
         val last = user.lastLesson?.let { content.lesson(it) }
         val lastBible = user.lastBible?.split(" ")?.takeIf { it.size == 2 }
@@ -91,12 +105,57 @@ fun TodayScreen(onLesson: (String) -> Unit, onChapter: (String, Int) -> Unit, on
 }
 
 @Composable
-private fun Card(eyebrow: String, title: String, body: String?, onClick: () -> Unit) {
-    Surface(onClick = onClick, shape = RoundedCornerShape(12.dp), color = MaterialTheme.colorScheme.surfaceContainer, modifier = Modifier.fillMaxWidth()) {
-        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
-            Text(eyebrow, style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.secondary)
-            Text(title, style = MaterialTheme.typography.titleLarge)
-            if (!body.isNullOrEmpty()) Text(body, style = MaterialTheme.typography.bodyLarge)
+private fun Card(eyebrow: String, title: String, body: String?, onClick: () -> Unit) = PlanCard(eyebrow, title, body, onClick)
+
+/** The plan cards: the series plan's lesson for today and M'Cheyne's readings, or invitations to start one. */
+@Composable
+private fun PlanCards(onPlan: () -> Unit, onMcheyne: () -> Unit) {
+    val app = rhwApp()
+    val content = app.content
+    val user = userDataState()
+    val context = LocalContext.current
+    val lang = remember { Languages.current(context).code }
+    val plans = Plans.parse(user.plan)
+    // However the plan changed (here, an import, another screen), the next reminder follows it.
+    LaunchedEffect(user.plan) { if (PlanReminders.isEnabled(context)) PlanReminders.reschedule(context, plans) }
+    val today = LocalDate.now()
+    val sp = plans.series
+    val series = sp?.let { p -> content.series.firstOrNull { it.slug == p.series } }
+    if (sp != null && series != null) {
+        val st = seriesStatus(content.lessonsIn(sp.series).map { it.id }, sp, user.read.keys, series.current, today)
+        val t = st.today?.let { content.lesson(it) }
+        val next = st.next?.let { content.lesson(it) }
+        val title = when {
+            t != null -> t.passageIn(lang)
+            st.complete -> stringResource(R.string.site_plan_complete)
+            st.caughtUp -> stringResource(R.string.site_all_caught_up)
+            next != null -> stringResource(R.string.site_next_x, next.passageIn(lang))
+            else -> stringResource(R.string.site_on_schedule)
         }
+        Card(
+            eyebrow = stringResource(if (t != null) R.string.site_todays_lesson else R.string.site_reading_plan),
+            title = title,
+            body = series.title + " · " + stringResource(R.string.site_x_of_yread, st.read, st.total),
+            onClick = onPlan,
+        )
+    } else {
+        Card(eyebrow = stringResource(R.string.site_reading_plan), title = stringResource(R.string.site_start_plan), body = stringResource(R.string.plan_cta_body), onClick = onPlan)
+    }
+    val mp = plans.mcheyne
+    if (mp != null) {
+        val days = rememberMcheyneDays()
+        val names = rememberBookNames()
+        val n = Mcheyne.dayFor(mp, today)
+        days.firstOrNull { it.n == n }?.let { d ->
+            val done = d.readings.indices.count { Mcheyne.key(d.n, it) in user.read }
+            Card(
+                eyebrow = stringResource(R.string.site_plan_mcheyne),
+                title = d.readings.mapNotNull { Mcheyne.parseParts(it) }.joinToString(" · ") { Mcheyne.label(it, names) },
+                body = stringResource(R.string.site_x_of_yread, done, d.readings.size),
+                onClick = onMcheyne,
+            )
+        }
+    } else if (sp == null) {
+        Card(eyebrow = stringResource(R.string.site_reading_plan), title = stringResource(R.string.site_plan_mcheyne), body = stringResource(R.string.mcheyne_intro), onClick = onMcheyne)
     }
 }

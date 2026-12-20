@@ -246,6 +246,9 @@ class ContentRepository(private val context: Context) {
 
     fun figureFile(rel: String): ByteArray? = openBytes("figures", rel)
 
+    /** A file of the plans pack (`mcheyne.json`), installed or bundled. */
+    fun planFile(name: String): String? = open("plans", name)
+
     private fun loadUiLangs(): List<UiLang> = try {
         open("ui", "ui/index.json")?.let { text ->
             json.parseToJsonElement(text).jsonObject.getValue("langs").jsonArray.map {

@@ -97,4 +97,33 @@
     <string name="beta_update_title">A newer beta is available</string>
     <string name="beta_update_version">Version %1$s</string>
     <string name="beta_update_body">Tap to download it from readinghisword.com. Your notes and bookmarks stay.</string>
+    <!-- Reading plans (Phase 4). The site's own plan strings are in strings_site.xml (site_…). -->
+    <string name="plan_cta_body">Pick a series and a pace; track what you’ve read.</string>
+    <string name="plan_choose_series">Choose a series</string>
+    <string name="plan_choose_start">Choose the first lesson</string>
+    <string name="plan_reminder_channel">Reading plan reminders</string>
+    <string name="plan_notify">Remind me with a notification</string>
+    <string name="plan_notify_daily">Every day at %1$s, from this phone. No account and no server.</string>
+    <string name="plan_notify_weekly">Every %1$s at %2$s, from this phone. No account and no server.</string>
+    <string name="plan_notify_denied">Notifications are turned off for this app. You can allow them in Android’s settings.</string>
+    <string name="plan_no_calendar">No calendar app was found on this device.</string>
+    <string name="plan_change_time">Change the reminder time</string>
+    <string name="mcheyne_intro">Four readings a day: the Old Testament once and the New Testament and Psalms twice in a year.</string>
+    <string name="mcheyne_follow_calendar">Follow the calendar</string>
+    <string name="mcheyne_follow_calendar_hint">Day 1 is January 1. Today is day %1$d.</string>
+    <string name="mcheyne_start_today">Start today</string>
+    <string name="mcheyne_start_today_hint">Today is day 1; the year runs from here.</string>
+    <string name="mcheyne_keep_checks">Keep the readings I checked before (%1$d)</string>
+    <string name="mcheyne_day">Day %1$d · %2$s</string>
+    <plurals name="mcheyne_behind">
+        <item quantity="one">You’re %1$d day behind. No rush; pick up where you left off.</item>
+        <item quantity="other">You’re %1$d days behind. No rush; pick up where you left off.</item>
+    </plurals>
+    <string name="mcheyne_go_to_day">Go to day %1$d</string>
+    <string name="mcheyne_today">Today</string>
+    <string name="mcheyne_day_done">Today’s readings are done.</string>
+    <string name="mcheyne_previous_day">Previous day</string>
+    <string name="mcheyne_next_day">Next day</string>
+    <string name="mcheyne_end_q">End the M’Cheyne plan? Readings you’ve checked stay checked.</string>
+    <string name="mcheyne_complete">You read the whole Bible this year with M’Cheyne’s plan.</string>
 </resources>

@@ -119,7 +119,7 @@ fun LessonsHomeScreen(onSeries: (String) -> Unit, onLesson: (String) -> Unit, on
 }
 
 @Composable
-fun SeriesScreen(slug: String, onBack: () -> Unit, onLesson: (String) -> Unit) {
+fun SeriesScreen(slug: String, onBack: () -> Unit, onLesson: (String) -> Unit, onStartPlan: ((String) -> Unit)? = null) {
     val content = rhwApp().content
     val user = userDataState()
     val series = content.series.firstOrNull { it.slug == slug }
@@ -136,6 +136,11 @@ fun SeriesScreen(slug: String, onBack: () -> Unit, onLesson: (String) -> Unit) {
                 (if (readCount > 0) " · " + stringResource(R.string.site_n_read, readCount) else ""),
         )
         LazyColumn(Modifier.fillMaxSize(), state = listState) {
+            if (onStartPlan != null && lessons.isNotEmpty()) item(key = "plan") {
+                androidx.compose.material3.OutlinedButton(onClick = { onStartPlan(slug) }, modifier = Modifier.padding(horizontal = 20.dp, vertical = 8.dp)) {
+                    Text(stringResource(R.string.site_start_plan))
+                }
+            }
             itemsIndexed(lessons, key = { _, l -> l.id }) { i, l -> LessonRow(l, read = l.id in user.read, index = i + 1, onClick = { onLesson(l.id) }) }
         }
     }
