@@ -41,7 +41,7 @@ class PassageStudyTest {
 
     @Test fun readersLanguageFirst() {
         val all = PassageStudy.parseCommentaries(Fixtures.text("meta.json"))
-        val ch = StudyChapter(1, emptyMap(), emptyMap(), listOf(StudyVerse(1, emptyList(), mapOf("henry" to "a", "kant" to "b", "kd" to "c"), emptyMap())))
+        val ch = PassageChapter(1, emptyMap(), emptyMap(), listOf(PassageVerse(1, emptyList(), mapOf("henry" to "a", "kant" to "b", "kd" to "c"), emptyMap())))
         assertEquals(listOf("kant", "henry"), PassageStudy.commentariesHere(all, ch, "nt", "nl").map { it.id })   // kd is OT only
         assertEquals(listOf("henry", "kd", "kant"), PassageStudy.commentariesHere(all, ch, "ot", "en").map { it.id })
     }
@@ -61,11 +61,11 @@ class PassageStudyTest {
 
     @Test fun nearestPrecedingCommentWhenNoNoteCoversTheVerse() {
         // Calvin's note on 3–4 doesn't reach verse... his next note starts at 5, so use a chapter where a gap is left.
-        val ch = StudyChapter(
+        val ch = PassageChapter(
             2, mapOf("x" to "<p>intro</p>"), emptyMap(),
             listOf(
-                StudyVerse(3, emptyList(), mapOf("x" to "on 3"), mapOf("x" to "2:3-4")),
-                StudyVerse(9, emptyList(), mapOf("x" to "on 9"), emptyMap()),
+                PassageVerse(3, emptyList(), mapOf("x" to "on 3"), mapOf("x" to "2:3-4")),
+                PassageVerse(9, emptyList(), mapOf("x" to "on 9"), emptyMap()),
             ),
         )
         val n = PassageStudy.commFor(ch, "x", 6)!!
@@ -73,7 +73,7 @@ class PassageStudyTest {
         assertEquals("2:3-4", n.range)
         assertFalse(n.covers)
         // A range that runs into the next chapter covers the rest of this one.
-        val ch2 = ch.copy(verses = listOf(StudyVerse(20, emptyList(), mapOf("x" to "on 20"), mapOf("x" to "2:20-3:4"))))
+        val ch2 = ch.copy(verses = listOf(PassageVerse(20, emptyList(), mapOf("x" to "on 20"), mapOf("x" to "2:20-3:4"))))
         assertTrue(PassageStudy.commFor(ch2, "x", 25)!!.covers)
         // A note without a range covers only its verse.
         assertFalse(PassageStudy.commFor(ch, "x", 10)!!.covers)
