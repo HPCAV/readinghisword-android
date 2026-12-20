@@ -35,7 +35,7 @@ King James Version (1769): public domain.\n\nBerean Standard Bible: public domai
 
 Maps and figures in the outlines: public domain unless the caption names another license.
 
-Libraries: AndroidX, Jetpack Compose, Kotlin and kotlinx.serialization (Apache License 2.0).</string>
+Libraries: AndroidX (including WorkManager), Jetpack Compose, Kotlin, kotlinx.serialization, OkHttp and Okio (Apache License 2.0).</string>
     <string name="export_done">Exported.</string>
     <string name="import_failed">That file couldn’t be read.</string>
     <string name="website">Website</string>
@@ -43,4 +43,45 @@ Libraries: AndroidX, Jetpack Compose, Kotlin and kotlinx.serialization (Apache L
     <string name="open_website">Open on the website</string>
     <string name="lesson_n_of">Lesson %1$d of %2$d</string>
     <string name="outline_link_external">Opens in your browser</string>
+    <!-- Downloads & storage (content engine) -->
+    <string name="downloads_title">Downloads &amp; storage</string>
+    <string name="downloads_summary">Bible versions, lessons and study packs on this device</string>
+    <string name="storage_used">Content on this device: %1$s</string>
+    <string name="storage_free">Free space: %1$s</string>
+    <string name="allow_mobile_data">Download large packs on mobile data</string>
+    <string name="allow_mobile_data_hint">When off, packs over 5 MB wait for Wi‑Fi.</string>
+    <string name="check_updates">Check for updates</string>
+    <string name="checking_updates">Checking…</string>
+    <string name="updates_none">Everything is up to date.</string>
+    <plurals name="updates_queued">
+        <item quantity="one">Updating %1$d pack.</item>
+        <item quantity="other">Updating %1$d packs.</item>
+    </plurals>
+    <string name="updates_offline">Couldn’t reach readinghisword.com. Try again when you’re online.</string>
+    <string name="updates_need_app">New content needs a newer version of the app.</string>
+    <string name="packs_on_device">On this device</string>
+    <string name="packs_available">Available to download</string>
+    <string name="pack_version_size">Version %1$s · %2$s</string>
+    <string name="pack_builtin">Built into the app</string>
+    <string name="pack_downloaded">Downloaded</string>
+    <string name="pack_update_available">Update available</string>
+    <string name="pack_download">Download</string>
+    <string name="pack_remove">Remove</string>
+    <string name="pack_export">Save as file</string>
+    <string name="pack_remove_q">Remove %1$s?</string>
+    <string name="pack_remove_bundled">The copy built into the app will be used again.</string>
+    <string name="pack_remove_download">You can download it again later.</string>
+    <string name="pack_downloading">Downloading… %1$d%%</string>
+    <string name="pack_waiting">Waiting for a connection</string>
+    <string name="pack_failed">Download failed.</string>
+    <string name="pack_failed_space">Not enough space. Remove a pack to make room.</string>
+    <string name="pack_failed_bad">This pack couldn’t be checked. Try again later.</string>
+    <string name="import_pack">Import a pack file…</string>
+    <string name="import_pack_done">Imported %1$s.</string>
+    <string name="import_pack_same">Already up to date.</string>
+    <string name="pack_name_bible_bsb">Berean Standard Bible</string>
+    <string name="pack_name_outlines_en">Lesson outlines (English)</string>
+    <string name="pack_name_lessons_index">Lesson list</string>
+    <string name="pack_name_figures">Figures for the outlines</string>
+    <string name="pack_name_meta">Bible books</string>
 </resources>

@@ -26,3 +26,4 @@ dependencyResolutionManagement {
 rootProject.name = "readinghisword-android"
 include(":app")
 include(":core:ref")
+include(":core:content")

@@ -22,6 +22,7 @@ import com.readinghisword.app.ui.lessons.LessonScreen
 import com.readinghisword.app.ui.lessons.LessonsHomeScreen
 import com.readinghisword.app.ui.lessons.SeriesScreen
 import com.readinghisword.app.ui.more.AboutScreen
+import com.readinghisword.app.ui.more.DownloadsScreen
 import com.readinghisword.app.ui.more.LanguageScreen
 import com.readinghisword.app.ui.more.LicensesScreen
 import com.readinghisword.app.ui.more.MoreScreen
@@ -39,6 +40,7 @@ private object Routes {
     const val NOTES = "notes"
     const val MORE = "more"
     const val LANGUAGE = "more/language"
+    const val DOWNLOADS = "more/downloads"
     const val ABOUT = "more/about"
     const val LICENSES = "more/licenses"
 
@@ -163,11 +165,13 @@ private fun AppNavHost(nav: NavHostController) {
         composable(Routes.MORE) {
             MoreScreen(
                 onLanguage = { nav.navigate(Routes.LANGUAGE) },
+                onDownloads = { nav.navigate(Routes.DOWNLOADS) },
                 onAbout = { nav.navigate(Routes.ABOUT) },
                 onLicenses = { nav.navigate(Routes.LICENSES) },
             )
         }
         composable(Routes.LANGUAGE) { LanguageScreen(onBack = { nav.popBackStack() }) }
+        composable(Routes.DOWNLOADS) { DownloadsScreen(onBack = { nav.popBackStack() }) }
         composable(Routes.ABOUT) { AboutScreen(onBack = { nav.popBackStack() }) }
         composable(Routes.LICENSES) { LicensesScreen(onBack = { nav.popBackStack() }) }
     }

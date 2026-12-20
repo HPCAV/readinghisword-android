@@ -36,6 +36,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.readinghisword.app.R
@@ -56,6 +57,7 @@ private enum class Filter { All, Bookmarks, Highlights, Notes }
 fun NotesScreen(onOpen: (Mark) -> Unit) {
     val app = rhwApp()
     val context = LocalContext.current
+    val resources = LocalResources.current
     val user = userDataState()
     val scope = rememberCoroutineScope()
     var filter by rememberSaveable { mutableStateOf(Filter.All) }
@@ -75,8 +77,8 @@ fun NotesScreen(onOpen: (Mark) -> Unit) {
             val msg = runCatching {
                 val text = withContext(Dispatchers.IO) { context.contentResolver.openInputStream(uri)!!.use { it.readBytes().decodeToString() } }
                 val (added, updated) = app.userData.import(text)
-                context.getString(R.string.site_imported, added.toString(), updated.toString())
-            }.getOrElse { context.getString(R.string.site_bad_import) }
+                resources.getString(R.string.site_imported, added.toString(), updated.toString())
+            }.getOrElse { resources.getString(R.string.site_bad_import) }
             Toast.makeText(context, msg, Toast.LENGTH_LONG).show()
         }
     }

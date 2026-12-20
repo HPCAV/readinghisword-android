@@ -63,6 +63,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
@@ -230,6 +231,7 @@ fun ChapterScreen(
 ) {
     val app = rhwApp()
     val context = LocalContext.current
+    val resources = LocalResources.current
     val content = app.content
     val book: BibleBook? = content.book(bookId)
     val names = rememberBookNames()
@@ -295,9 +297,9 @@ fun ChapterScreen(
                 val desc = buildString {
                     append("$v. ")
                     append(texts.joinToString(" ") { (d, m) -> (if (texts.size > 1) abbr(d) + ": " else "") + (m[v] ?: "") })
-                    if (m?.bookmarked == true) append(". ").append(context.getString(R.string.site_bookmarked))
-                    if (!m?.highlight.isNullOrEmpty()) append(". ").append(context.getString(R.string.site_highlighted))
-                    if (!m?.note.isNullOrBlank()) append(". ").append(context.getString(R.string.site_note)).append(": ").append(m!!.note)
+                    if (m?.bookmarked == true) append(". ").append(resources.getString(R.string.site_bookmarked))
+                    if (!m?.highlight.isNullOrEmpty()) append(". ").append(resources.getString(R.string.site_highlighted))
+                    if (!m?.note.isNullOrBlank()) append(". ").append(resources.getString(R.string.site_note)).append(": ").append(m!!.note)
                 }
                 Column(
                     Modifier.fillMaxWidth()

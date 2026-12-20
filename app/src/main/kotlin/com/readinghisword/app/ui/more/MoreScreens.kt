@@ -35,12 +35,13 @@ import com.readinghisword.app.ui.Languages
 import com.readinghisword.app.ui.common.RhwTopBar
 
 @Composable
-fun MoreScreen(onLanguage: () -> Unit, onAbout: () -> Unit, onLicenses: () -> Unit) {
+fun MoreScreen(onLanguage: () -> Unit, onDownloads: () -> Unit, onAbout: () -> Unit, onLicenses: () -> Unit) {
     val context = LocalContext.current
     val lang = remember { Languages.current(context) }
     Column(Modifier.fillMaxSize()) {
         RhwTopBar(stringResource(R.string.site_t_more))
-        Row(context.getString(R.string.settings_language), lang.name, onLanguage)
+        Row(stringResource(R.string.settings_language), lang.name, onLanguage)
+        Row(stringResource(R.string.downloads_title), stringResource(R.string.downloads_summary), onDownloads)
         Row(stringResource(R.string.site_about_app), null, onAbout)
         Row(stringResource(R.string.licenses), null, onLicenses)
         Row(stringResource(R.string.website), "readinghisword.com") {
