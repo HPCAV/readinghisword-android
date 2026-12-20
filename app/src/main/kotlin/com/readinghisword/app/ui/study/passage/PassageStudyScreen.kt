@@ -355,10 +355,18 @@ private fun CrossRefsTab(
         return
     }
     var shown by rememberSaveable(v) { mutableIntStateOf(30) }
+    // Each reference's first verse in the KJV (bundled), read off the main thread, a book at a time.
+    val texts by produceState(emptyMap<String, String>(), list, shown) {
+        value = withContext(Dispatchers.IO) {
+            list.take(shown).mapNotNull { x -> StudyRefs.parseDataR(x.r)?.let { x.r to it } }.sortedBy { it.second.book }.mapNotNull { (r, t) ->
+                app.content.chapter("kjv", t.book, t.chapter)?.firstOrNull { it.first == maxOf(t.verse, 1) }?.second?.let { r to it }
+            }.toMap()
+        }
+    }
     list.take(shown).forEach { x ->
         val t = StudyRefs.parseDataR(x.r) ?: return@forEach
         val label = StudyRefs.label(x.r) { id -> names[id] ?: id }
-        val text = remember(x.r) { app.content.chapter("kjv", t.book, t.chapter)?.firstOrNull { it.first == maxOf(t.verse, 1) }?.second }
+        val text = texts[x.r]
         Surface(
             onClick = { onPassage(t.book, t.chapter, t.verse) },
             shape = RoundedCornerShape(8.dp),

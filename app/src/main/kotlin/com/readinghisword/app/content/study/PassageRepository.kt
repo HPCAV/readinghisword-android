@@ -1,5 +1,6 @@
 package com.readinghisword.app.content.study
 
+import android.annotation.SuppressLint
 import android.content.Context
 import com.readinghisword.app.content.ContentRepository
 import com.readinghisword.app.content.Lesson
@@ -124,6 +125,8 @@ class PassageRepository(private val context: Context, private val content: Conte
     fun imageBytes(slug: String, rel: String): ByteArray? = files.bytes(PassageFiles.imagesPack(slug), rel)
 
     companion object {
+        // Holds only the application context.
+        @SuppressLint("StaticFieldLeak")
         @Volatile private var instance: PassageRepository? = null
 
         /** One per application (a new one if the application object changed, as between Robolectric tests). */
