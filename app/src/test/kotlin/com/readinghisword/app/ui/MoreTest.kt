@@ -12,6 +12,7 @@ import com.readinghisword.app.R
 import com.readinghisword.app.settings.ThemeMode
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.withTimeout
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -39,8 +40,9 @@ class MoreTest : UiTestBase() {
         compose.onNode(hasContentDescription(str(R.string.text_larger)) and hasClickAction()).performClick()
         compose.waitForIdle()
         runBlocking {
-            assertEquals(ThemeMode.Dark, app.settings.themeMode.first())
-            assertEquals(110, app.settings.readingSizePercent.first())
+            // DataStore writes on its own thread: wait for the values rather than read them once.
+            assertEquals(ThemeMode.Dark, withTimeout(10_000) { app.settings.themeMode.first { it == ThemeMode.Dark } })
+            assertEquals(110, withTimeout(10_000) { app.settings.readingSizePercent.first { it == 110 } })
             app.settings.setThemeMode(ThemeMode.System)
         }
         back()
