@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_feedback.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="feedback_title">傳送意見回饋</string>
+    <string name="feedback_note">開啟你的電子郵件應用程式，並寫好寄給 %1$s 的郵件。郵件會附上應用程式版本、Android 版本、手機型號和應用程式語言，以便我們提供協助。寄出前你可以查看或刪除這些資訊；除非你點按「傳送」，否則不會傳送任何內容。</string>
+    <string name="feedback_subject">讀祂的話語應用程式意見回饋（%1$s）</string>
+    <string name="feedback_details_heading">關於這支手機（可刪除）：</string>
+    <string name="feedback_no_email">找不到電子郵件應用程式。請寫信至 %1$s。</string>
+</resources>

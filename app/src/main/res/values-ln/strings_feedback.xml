@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_feedback.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="feedback_title">Tinda likanisi</string>
+    <string name="feedback_note">Efungolaka application na yo ya imeli na nsango epai ya %1$s. Ebakisaka version ya application, version ya Android, modɛlɛ ya telefone mpe lokota ya application mpo tókoka kosalisa yo. Okoki kotánga yango to kolongola yango liboso ya kotinda; eloko moko te ekotindama soki ofiníni te Tinda.</string>
+    <string name="feedback_subject">Likanisi na ntina ya application Kotanga Liloba na Ye (%1$s)</string>
+    <string name="feedback_details_heading">Na ntina ya telefone oyo (okoki kolongola yango):</string>
+    <string name="feedback_no_email">Application ya imeli ezwami te. Komelá na %1$s.</string>
+</resources>

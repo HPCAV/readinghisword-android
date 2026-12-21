@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_feedback.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="feedback_title">Enviar comentários</string>
+    <string name="feedback_note">Abre a sua aplicação de correio eletrónico com uma mensagem para %1$s. Acrescenta a versão da aplicação, a versão do Android, o modelo do telemóvel e o idioma da aplicação para que possamos ajudar. Pode lê-los ou apagá-los antes de enviar; nada é enviado a menos que prima Enviar.</string>
+    <string name="feedback_subject">Comentários sobre a aplicação Ler a Sua Palavra (%1$s)</string>
+    <string name="feedback_details_heading">Sobre este telemóvel (pode apagar isto):</string>
+    <string name="feedback_no_email">Nenhuma aplicação de correio eletrónico encontrada. Escreva para %1$s.</string>
+</resources>

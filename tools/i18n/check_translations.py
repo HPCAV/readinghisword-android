@@ -6,7 +6,7 @@ import re, sys, os, glob
 import xml.etree.ElementTree as ET
 
 FILES = ["strings.xml", "strings_data.xml", "strings_sync.xml", "strings_words.xml",
-         "strings_passage.xml", "strings_sermons.xml"]
+         "strings_passage.xml", "strings_sermons.xml", "strings_feedback.xml"]
 PH = re.compile(r"%(?:\d+\$)?[-#+ 0,(]*\d*(?:\.\d+)?[sdfxXc%]")
 
 def load(path):

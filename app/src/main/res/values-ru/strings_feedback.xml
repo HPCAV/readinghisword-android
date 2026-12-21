@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_feedback.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="feedback_title">Отправить отзыв</string>
+    <string name="feedback_note">Открывает ваше почтовое приложение с письмом на адрес %1$s. В него добавляются версия приложения, версия Android, модель телефона и язык приложения, чтобы мы могли помочь. Вы можете прочитать или удалить эти данные перед отправкой; ничего не отправляется, пока вы не нажмёте «Отправить».</string>
+    <string name="feedback_subject">Отзыв о приложении «Читая Его Слово» (%1$s)</string>
+    <string name="feedback_details_heading">Об этом телефоне (можно удалить):</string>
+    <string name="feedback_no_email">Почтовое приложение не найдено. Напишите на %1$s.</string>
+</resources>

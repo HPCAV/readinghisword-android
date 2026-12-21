@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_feedback.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="feedback_title">Invia un commento</string>
+    <string name="feedback_note">Apre la tua app di posta con un messaggio a %1$s. Aggiunge la versione dell\'app, la versione di Android, il modello del telefono e la lingua dell\'app per aiutarci ad assisterti. Puoi leggerli o eliminarli prima di inviare; non viene inviato nulla finché non premi Invia.</string>
+    <string name="feedback_subject">Commenti sull\'app Leggere la Sua Parola (%1$s)</string>
+    <string name="feedback_details_heading">Informazioni su questo telefono (puoi eliminarle):</string>
+    <string name="feedback_no_email">Nessuna app di posta trovata. Scrivi a %1$s.</string>
+</resources>

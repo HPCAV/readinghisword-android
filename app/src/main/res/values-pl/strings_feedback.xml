@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_feedback.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="feedback_title">Wyślij opinię</string>
+    <string name="feedback_note">Otwiera aplikację poczty z wiadomością do %1$s. Dodaje wersję aplikacji, wersję Androida, model telefonu i język aplikacji, abyśmy mogli pomóc. Możesz je przeczytać lub usunąć przed wysłaniem; nic nie zostanie wysłane, dopóki nie naciśniesz Wyślij.</string>
+    <string name="feedback_subject">Opinia o aplikacji Czytając Jego Słowo (%1$s)</string>
+    <string name="feedback_details_heading">O tym telefonie (możesz to usunąć):</string>
+    <string name="feedback_no_email">Nie znaleziono aplikacji poczty. Napisz na adres %1$s.</string>
+</resources>

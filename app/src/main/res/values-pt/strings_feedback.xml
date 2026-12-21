@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_feedback.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="feedback_title">Enviar feedback</string>
+    <string name="feedback_note">Abre o seu aplicativo de e-mail com uma mensagem para %1$s. Ele inclui a versão do aplicativo, a versão do Android, o modelo do celular e o idioma do aplicativo para que possamos ajudar. Você pode ler ou apagar esses dados antes de enviar; nada é enviado a menos que você toque em Enviar.</string>
+    <string name="feedback_subject">Feedback do aplicativo Lendo a Sua Palavra (%1$s)</string>
+    <string name="feedback_details_heading">Sobre este celular (você pode apagar isto):</string>
+    <string name="feedback_no_email">Nenhum aplicativo de e-mail encontrado. Escreva para %1$s.</string>
+</resources>

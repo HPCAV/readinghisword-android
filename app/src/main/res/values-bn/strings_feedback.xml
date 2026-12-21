@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_feedback.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="feedback_title">মতামত পাঠান</string>
+    <string name="feedback_note">%1$s-কে একটি বার্তাসহ আপনার ইমেল অ্যাপ খোলে। আমরা যেন সাহায্য করতে পারি, তাই এটি অ্যাপের সংস্করণ, Android সংস্করণ, ফোনের মডেল ও অ্যাপের ভাষা যোগ করে। পাঠানোর আগে আপনি এগুলো পড়তে বা মুছে ফেলতে পারেন; আপনি পাঠান না চাপলে কিছুই পাঠানো হয় না।</string>
+    <string name="feedback_subject">তাঁর বাক্য পাঠ অ্যাপ সম্পর্কে মতামত (%1$s)</string>
+    <string name="feedback_details_heading">এই ফোন সম্পর্কে (আপনি এটি মুছে ফেলতে পারেন):</string>
+    <string name="feedback_no_email">কোনো ইমেল অ্যাপ পাওয়া যায়নি। %1$s-এ লিখুন।</string>
+</resources>

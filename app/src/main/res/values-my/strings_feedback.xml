@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_feedback.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="feedback_title">အကြံပြုချက် ပို့ရန်</string>
+    <string name="feedback_note">%1$s သို့ စာတစ်စောင်ဖြင့် သင့်အီးမေးလ်အက်ပ်ကို ဖွင့်ပေးသည်။ ကျွန်ုပ်တို့ ကူညီနိုင်ရန် အက်ပ်ဗားရှင်း၊ Android ဗားရှင်း၊ ဖုန်းမော်ဒယ်နှင့် အက်ပ်ဘာသာစကားကို ထည့်ပေးသည်။ မပို့မီ ၎င်းတို့ကို ဖတ်နိုင် သို့မဟုတ် ဖျက်နိုင်သည်။ ပို့ရန်ကို မနှိပ်မချင်း ဘာမျှ မပို့ပါ။</string>
+    <string name="feedback_subject">နှုတ်ကပတ်တော်ကို ဖတ်ရှုခြင်း အက်ပ်အတွက် အကြံပြုချက် (%1$s)</string>
+    <string name="feedback_details_heading">ဤဖုန်းအကြောင်း (ဤအရာကို ဖျက်နိုင်သည်)-</string>
+    <string name="feedback_no_email">အီးမေးလ်အက်ပ် မတွေ့ပါ။ %1$s သို့ စာရေးပါ။</string>
+</resources>

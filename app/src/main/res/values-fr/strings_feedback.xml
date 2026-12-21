@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_feedback.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="feedback_title">Envoyer un commentaire</string>
+    <string name="feedback_note">Ouvre votre application de courriel avec un message à %1$s. Elle ajoute la version de l\'application, la version d\'Android, le modèle du téléphone et la langue de l\'application pour que nous puissions vous aider. Vous pouvez les lire ou les supprimer avant l\'envoi ; rien n\'est envoyé tant que vous n\'appuyez pas sur Envoyer.</string>
+    <string name="feedback_subject">Commentaire sur l\'application Lire Sa Parole (%1$s)</string>
+    <string name="feedback_details_heading">À propos de ce téléphone (vous pouvez supprimer ceci) :</string>
+    <string name="feedback_no_email">Aucune application de courriel trouvée. Écrivez à %1$s.</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_feedback.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="feedback_title">Tuma maoni</string>
+    <string name="feedback_note">Hufungua programu yako ya barua pepe ikiwa na ujumbe kwa %1$s. Huongeza toleo la programu, toleo la Android, aina ya simu na lugha ya programu ili tuweze kusaidia. Unaweza kuyasoma au kuyafuta kabla ya kutuma; hakuna kinachotumwa usipobonyeza Tuma.</string>
+    <string name="feedback_subject">Maoni kuhusu programu ya Kusoma Neno Lake (%1$s)</string>
+    <string name="feedback_details_heading">Kuhusu simu hii (unaweza kufuta hii):</string>
+    <string name="feedback_no_email">Hakuna programu ya barua pepe iliyopatikana. Andika kwa %1$s.</string>
+</resources>

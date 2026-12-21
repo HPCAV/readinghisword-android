@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_feedback.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="feedback_title">கருத்தை அனுப்பு</string>
+    <string name="feedback_note">%1$s க்கு ஒரு செய்தியுடன் உங்கள் மின்னஞ்சல் செயலியைத் திறக்கும். நாங்கள் உதவ, செயலியின் பதிப்பு, Android பதிப்பு, தொலைபேசி மாடல், செயலியின் மொழி ஆகியவற்றைச் சேர்க்கும். அனுப்பும் முன் இவற்றைப் படிக்கலாம் அல்லது நீக்கலாம்; நீங்கள் அனுப்பு என்பதை அழுத்தும் வரை எதுவும் அனுப்பப்படாது.</string>
+    <string name="feedback_subject">அவருடைய வசனத்தை வாசித்தல் செயலி பற்றிய கருத்து (%1$s)</string>
+    <string name="feedback_details_heading">இந்தத் தொலைபேசி பற்றி (இதை நீக்கலாம்):</string>
+    <string name="feedback_no_email">மின்னஞ்சல் செயலி எதுவும் இல்லை. %1$s க்கு எழுதவும்.</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_feedback.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="feedback_title">አስተያየት ይላኩ</string>
+    <string name="feedback_note">የኢሜይል መተግበሪያዎን ወደ %1$s በሚላክ መልእክት ይከፍታል። እንድንረዳዎ የመተግበሪያውን ስሪት፣ የAndroid ስሪት፣ የስልኩን ሞዴል እና የመተግበሪያውን ቋንቋ ያክላል። ከመላክዎ በፊት እነዚህን ማንበብ ወይም መሰረዝ ይችላሉ፤ ላክን ካልተጫኑ ምንም አይላክም።</string>
+    <string name="feedback_subject">ስለ ቃሉን ማንበብ መተግበሪያ አስተያየት (%1$s)</string>
+    <string name="feedback_details_heading">ስለዚህ ስልክ (ይህን መሰረዝ ይችላሉ)፦</string>
+    <string name="feedback_no_email">ምንም የኢሜይል መተግበሪያ አልተገኘም። ወደ %1$s ይጻፉ።</string>
+</resources>

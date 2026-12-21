@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_feedback.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="feedback_title">Feedback sturen</string>
+    <string name="feedback_note">Opent je e-mailapp met een bericht aan %1$s. Het voegt de appversie, Android-versie, het telefoonmodel en de apptaal toe zodat we kunnen helpen. Je kunt deze lezen of verwijderen voordat je verstuurt; er wordt niets verstuurd tenzij je op Versturen tikt.</string>
+    <string name="feedback_subject">Feedback over de app Zijn Woord lezen (%1$s)</string>
+    <string name="feedback_details_heading">Over deze telefoon (je mag dit verwijderen):</string>
+    <string name="feedback_no_email">Geen e-mailapp gevonden. Schrijf naar %1$s.</string>
+</resources>

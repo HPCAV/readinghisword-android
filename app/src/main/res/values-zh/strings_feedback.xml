@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_feedback.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="feedback_title">发送反馈</string>
+    <string name="feedback_note">打开你的电子邮件应用，并写好发给 %1$s 的邮件。邮件会附上应用版本、Android 版本、手机型号和应用语言，以便我们提供帮助。发送前你可以查看或删除这些信息；除非你点按“发送”，否则不会发送任何内容。</string>
+    <string name="feedback_subject">读祂的话语应用反馈（%1$s）</string>
+    <string name="feedback_details_heading">关于这部手机（可删除）：</string>
+    <string name="feedback_no_email">未找到电子邮件应用。请写信至 %1$s。</string>
+</resources>

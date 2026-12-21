@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_feedback.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="feedback_title">پىكىر ئەۋەتىش</string>
+    <string name="feedback_note">ئېلخەت ئەپىڭىزنى %1$s غا يېزىلغان خەت بىلەن ئاچىدۇ. سىزگە ياردەم بېرەلىشىمىز ئۈچۈن ئەپ نەشرى، Android نەشرى، تېلېفون تىپى ۋە ئەپ تىلىنى قوشىدۇ. ئەۋەتىشتىن بۇرۇن بۇلارنى ئوقۇيالايسىز ياكى ئۆچۈرەلەيسىز؛ «ئەۋەتىش» نى باسمىسىڭىز ھېچنېمە ئەۋەتىلمەيدۇ.</string>
+    <string name="feedback_subject">ئۇنىڭ سۆز-كالامىنى ئوقۇش ئەپى ھەققىدە پىكىر (%1$s)</string>
+    <string name="feedback_details_heading">بۇ تېلېفون ھەققىدە (بۇنى ئۆچۈرسىڭىز بولىدۇ):</string>
+    <string name="feedback_no_email">ئېلخەت ئەپى تېپىلمىدى. %1$s غا يېزىڭ.</string>
+</resources>

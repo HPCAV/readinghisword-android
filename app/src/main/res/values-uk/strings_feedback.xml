@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_feedback.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="feedback_title">Надіслати відгук</string>
+    <string name="feedback_note">Відкриває вашу поштову програму з листом на адресу %1$s. Вона додає версію застосунку, версію Android, модель телефона й мову застосунку, щоб ми могли допомогти. Ви можете прочитати або видалити ці дані перед надсиланням; нічого не надсилається, доки ви не натиснете «Надіслати».</string>
+    <string name="feedback_subject">Відгук про застосунок «Читаючи Його Слово» (%1$s)</string>
+    <string name="feedback_details_heading">Про цей телефон (можна видалити):</string>
+    <string name="feedback_no_email">Поштову програму не знайдено. Напишіть на %1$s.</string>
+</resources>

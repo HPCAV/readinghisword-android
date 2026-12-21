@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_feedback.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="feedback_title">Voye kòmantè</string>
+    <string name="feedback_note">Li louvri aplikasyon imèl ou ak yon mesaj pou %1$s. Li ajoute vèsyon aplikasyon an, vèsyon Android, modèl telefòn nan ak lang aplikasyon an pou nou ka ede w. Ou ka li yo oswa efase yo anvan ou voye; anyen pa voye si ou pa peze Voye.</string>
+    <string name="feedback_subject">Kòmantè sou aplikasyon Li Pawòl Li (%1$s)</string>
+    <string name="feedback_details_heading">Sou telefòn sa a (ou ka efase sa a):</string>
+    <string name="feedback_no_email">Pa gen aplikasyon imèl. Ekri nan %1$s.</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_feedback.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="feedback_title">అభిప్రాయం పంపండి</string>
+    <string name="feedback_note">%1$s కు ఒక సందేశంతో మీ ఈమెయిల్ యాప్‌ను తెరుస్తుంది. మేము సహాయం చేయగలిగేలా యాప్ వెర్షన్, Android వెర్షన్, ఫోన్ మోడల్, యాప్ భాషను జోడిస్తుంది. పంపే ముందు వీటిని చదవవచ్చు లేదా తొలగించవచ్చు; మీరు పంపు నొక్కే వరకు ఏదీ పంపబడదు.</string>
+    <string name="feedback_subject">ఆయన వాక్యాన్ని చదవడం యాప్ గురించి అభిప్రాయం (%1$s)</string>
+    <string name="feedback_details_heading">ఈ ఫోన్ గురించి (మీరు దీన్ని తొలగించవచ్చు):</string>
+    <string name="feedback_no_email">ఈమెయిల్ యాప్ కనుగొనబడలేదు. %1$s కు రాయండి.</string>
+</resources>

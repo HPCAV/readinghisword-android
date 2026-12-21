@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_feedback.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="feedback_title">Gửi góp ý</string>
+    <string name="feedback_note">Mở ứng dụng email của bạn với một thư gửi tới %1$s. Thư kèm phiên bản ứng dụng, phiên bản Android, mẫu điện thoại và ngôn ngữ ứng dụng để chúng tôi có thể giúp. Bạn có thể đọc hoặc xóa các thông tin này trước khi gửi; không có gì được gửi trừ khi bạn nhấn Gửi.</string>
+    <string name="feedback_subject">Góp ý về ứng dụng Đọc Lời Ngài (%1$s)</string>
+    <string name="feedback_details_heading">Về điện thoại này (bạn có thể xóa phần này):</string>
+    <string name="feedback_no_email">Không tìm thấy ứng dụng email. Hãy viết tới %1$s.</string>
+</resources>

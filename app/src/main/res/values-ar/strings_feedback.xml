@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_feedback.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="feedback_title">إرسال ملاحظات</string>
+    <string name="feedback_note">يفتح تطبيق البريد الإلكتروني برسالة إلى %1$s. يضيف إصدار التطبيق وإصدار Android وطراز الهاتف ولغة التطبيق لنتمكّن من المساعدة. يمكنك قراءتها أو حذفها قبل الإرسال؛ لا يُرسَل شيء ما لم تضغط على إرسال.</string>
+    <string name="feedback_subject">ملاحظات حول تطبيق قراءة كلمته (%1$s)</string>
+    <string name="feedback_details_heading">عن هذا الهاتف (يمكنك حذف هذا):</string>
+    <string name="feedback_no_email">لم يُعثر على تطبيق بريد إلكتروني. اكتب إلى %1$s.</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_feedback.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="feedback_title">प्रतिक्रिया भेजें</string>
+    <string name="feedback_note">आपका ईमेल ऐप %1$s को एक संदेश के साथ खोलता है। यह ऐप संस्करण, Android संस्करण, फ़ोन मॉडल और ऐप की भाषा जोड़ता है ताकि हम मदद कर सकें। भेजने से पहले आप इन्हें पढ़ या हटा सकते हैं; जब तक आप भेजें नहीं दबाते, कुछ नहीं भेजा जाता।</string>
+    <string name="feedback_subject">उसका वचन पढ़ना ऐप पर प्रतिक्रिया (%1$s)</string>
+    <string name="feedback_details_heading">इस फ़ोन के बारे में (आप इसे हटा सकते हैं):</string>
+    <string name="feedback_no_email">कोई ईमेल ऐप नहीं मिला। %1$s पर लिखें।</string>
+</resources>

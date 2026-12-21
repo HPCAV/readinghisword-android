@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_feedback.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="feedback_title">Magpadala ng puna</string>
+    <string name="feedback_note">Binubuksan ang iyong email app na may mensahe para sa %1$s. Idinadagdag nito ang bersyon ng app, bersyon ng Android, modelo ng telepono at wika ng app para makatulong kami. Maaari mong basahin o burahin ang mga ito bago ipadala; walang ipapadala hangga\'t hindi mo pinipindot ang Ipadala.</string>
+    <string name="feedback_subject">Puna sa app na Pagbasa ng Kanyang Salita (%1$s)</string>
+    <string name="feedback_details_heading">Tungkol sa teleponong ito (maaari mo itong burahin):</string>
+    <string name="feedback_no_email">Walang nakitang email app. Sumulat sa %1$s.</string>
+</resources>

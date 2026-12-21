@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_feedback.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="feedback_title">Fi èrò ránṣẹ́</string>
+    <string name="feedback_note">Ó ṣí áàpù ímeèlì rẹ pẹ̀lú ìfiránṣẹ́ sí %1$s. Ó fi ẹ̀yà áàpù, ẹ̀yà Android, irú fóònù àti èdè áàpù kún un kí a lè ràn ọ́ lọ́wọ́. O lè kà wọ́n tàbí pa wọ́n rẹ́ kí o tó fi ránṣẹ́; kò sí ohun tí a ó fi ránṣẹ́ àyàfi tí o bá tẹ Fi ránṣẹ́.</string>
+    <string name="feedback_subject">Èrò nípa áàpù Kíka Ọ̀rọ̀ Rẹ̀ (%1$s)</string>
+    <string name="feedback_details_heading">Nípa fóònù yìí (o lè pa èyí rẹ́):</string>
+    <string name="feedback_no_email">Kò sí áàpù ímeèlì. Kọ̀wé sí %1$s.</string>
+</resources>

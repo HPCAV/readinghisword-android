@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_feedback.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="feedback_title">Aika ra\'ayi</string>
+    <string name="feedback_note">Yana buɗe manhajar imel ɗinka da saƙo zuwa %1$s. Yana ƙara sigar manhaja, sigar Android, ƙirar waya da harshen manhaja don mu iya taimakawa. Za ka iya karanta su ko goge su kafin ka aika; ba a aika komai sai ka danna Aika.</string>
+    <string name="feedback_subject">Ra\'ayi game da manhajar Karatun Maganarsa (%1$s)</string>
+    <string name="feedback_details_heading">Game da wannan waya (za ka iya goge wannan):</string>
+    <string name="feedback_no_email">Ba a sami manhajar imel ba. Rubuta zuwa %1$s.</string>
+</resources>
