@@ -39,6 +39,16 @@ node tools/make-ref-golden.mjs tools/reference core/ref/src/test/resources/ref-g
 If ref.js's logic changed (not just its data), port the change to `RefParser.kt` too; the golden test
 will say where they differ.
 
+The interlinear's transliteration in the reader's own script (`core/ref` `Phon.kt`) is a port of the site's
+`study/phon.js`. Its golden test runs phon.js over every transliteration in `tools/reference/phon-words.json`
+(real words from a sample of study chapters and word studies) in every language. When phon.js changes:
+
+```
+cp <site>/study/phon.js tools/reference/
+node tools/make-phon-golden.mjs tools/reference core/ref/src/test/resources/phon-golden.json   # add --fetch to refresh the sample words
+./gradlew :core:ref:test
+```
+
 ## License
 
 CC0 1.0 (public domain). See `LICENSE` and `NOTICE`.

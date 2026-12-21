@@ -34,13 +34,16 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontStyle
+import androidx.compose.ui.text.style.TextDirection
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import com.readinghisword.app.R
 import com.readinghisword.app.content.study.IlWord
 import com.readinghisword.app.content.study.StudyChapter
 import com.readinghisword.app.content.study.WordStudyRepository
+import com.readinghisword.app.ui.Languages
 import com.readinghisword.core.content.ContentEvents
+import com.readinghisword.core.ref.Phon
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
@@ -126,17 +129,18 @@ fun VerseInterlinear(state: InterlinearState, v: Int, onWord: (IlWord) -> Unit) 
 }
 
 /**
- * Word blocks as on the site (study/app.js wordCard): the word, its transliteration, gloss, parsing code and Strong's
- * number. Hebrew runs right to left. Tapping a word opens its word study; tapping a parsing code spells it out.
+ * Word blocks as on the site (study/app.js wordCard): the word, its transliteration (in the reader's own script or
+ * spelling, [Phon]), gloss, parsing code and Strong's number. Hebrew runs right to left. Tapping a word opens its word study; tapping a parsing code spells it out.
  */
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun InterlinearWords(words: List<IlWord>, hebrew: Boolean, selected: String?, onWord: (IlWord) -> Unit, modifier: Modifier = Modifier) {
     var parse by remember(words) { mutableStateOf<String?>(null) }
+    val lang = rememberUiLang()
     Column(modifier.fillMaxWidth()) {
         CompositionLocalProvider(LocalLayoutDirection provides if (hebrew) LayoutDirection.Rtl else LayoutDirection.Ltr) {
             FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                words.forEach { w -> WordBlock(w, w.s.isNotEmpty() && w.s == selected, onWord) { parse = if (parse == it) null else it } }
+                words.forEach { w -> WordBlock(w, lang, w.s.isNotEmpty() && w.s == selected, onWord) { parse = if (parse == it) null else it } }
             }
         }
         parse?.let {
@@ -146,7 +150,7 @@ fun InterlinearWords(words: List<IlWord>, hebrew: Boolean, selected: String?, on
 }
 
 @Composable
-private fun WordBlock(w: IlWord, selected: Boolean, onWord: (IlWord) -> Unit, onParse: (String) -> Unit) {
+private fun WordBlock(w: IlWord, lang: String, selected: Boolean, onWord: (IlWord) -> Unit, onParse: (String) -> Unit) {
     val bg = if (selected) MaterialTheme.colorScheme.secondaryContainer else MaterialTheme.colorScheme.surfaceContainerHigh
     val wordDesc = stringResource(R.string.site_word_study_x, w.g + if (w.gl.isNotEmpty()) ", ${w.gl}" else "")
     Column(
@@ -160,7 +164,11 @@ private fun WordBlock(w: IlWord, selected: Boolean, onWord: (IlWord) -> Unit, on
             modifier = Modifier.clickable(enabled = w.s.isNotEmpty()) { onWord(w) }.semantics { contentDescription = wordDesc },
         )
         CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
-            if (w.tr.isNotEmpty()) Text(w.tr, style = MaterialTheme.typography.bodySmall.copy(fontStyle = FontStyle.Italic))
+            if (w.tr.isNotEmpty()) {
+                val tr = remember(w.tr, w.s, lang) { Phon.convSafe(w.tr, w.s, lang) }
+                val dir = if (Phon.rtl(lang)) TextDirection.Rtl else TextDirection.Ltr
+                Text(tr, style = MaterialTheme.typography.bodySmall.copy(fontStyle = FontStyle.Italic, textDirection = dir))
+            }
             Text(w.gl, style = MaterialTheme.typography.bodySmall)
             Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                 if (w.m.isNotEmpty()) {
@@ -176,4 +184,11 @@ private fun WordBlock(w: IlWord, selected: Boolean, onWord: (IlWord) -> Unit, on
             }
         }
     }
+}
+
+/** The interface language code (en, es, zh-TW…) for the transliteration's script ([Phon]). */
+@Composable
+internal fun rememberUiLang(): String {
+    val context = LocalContext.current
+    return remember { Languages.current(context).code }
 }
