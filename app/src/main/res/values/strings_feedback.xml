@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="feedback_title">Send feedback</string>
+    <string name="feedback_note">Opens your email app with a message to %1$s. It adds the app version, Android version, phone model and app language so we can help. You can read or delete these before you send; nothing is sent unless you press Send.</string>
+    <string name="feedback_subject">Reading His Word app feedback (%1$s)</string>
+    <string name="feedback_details_heading">About this phone (you can delete this):</string>
+    <string name="feedback_no_email">No email app found. Write to %1$s.</string>
+</resources>

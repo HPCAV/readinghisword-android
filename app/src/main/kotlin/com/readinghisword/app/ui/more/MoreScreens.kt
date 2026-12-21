@@ -173,6 +173,13 @@ fun AboutScreen(onBack: () -> Unit) {
             Text(stringResource(R.string.site_psalm), style = MaterialTheme.typography.bodyLarge)
             Text(stringResource(R.string.site_psalm_cite), style = MaterialTheme.typography.labelMedium)
             Text(stringResource(R.string.site_app_version, BuildConfig.VERSION_NAME), style = MaterialTheme.typography.labelMedium)
+            val ctx = LocalContext.current
+            androidx.compose.material3.OutlinedButton(onClick = { Feedback.open(ctx) }) { Text(stringResource(R.string.feedback_title)) }
+            Text(
+                stringResource(R.string.feedback_note, Feedback.ADDRESS),
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
         }
     }
 }
