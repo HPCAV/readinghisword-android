@@ -1,6 +1,8 @@
 package com.readinghisword.core.content
 
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import okhttp3.HttpUrl
 import okhttp3.HttpUrl.Companion.toHttpUrl
@@ -36,6 +38,9 @@ class ManifestClient(
 
     data class Result(val manifest: Manifest, val notModified: Boolean)
 
+    /** One fetch at a time: the launch checks and the daily refresh share the cached copy and its ETag. */
+    private val fetching = Mutex()
+
     /** The last manifest fetched, if any (no network). */
     fun cached(): Manifest? = try {
         cacheFile.takeIf { it.isFile }?.readText()?.let { PackJson.parseManifest(it) }
@@ -47,7 +52,9 @@ class ManifestClient(
      * Fetches the manifest. Throws [UnsupportedManifestException] if its format is newer than the app
      * understands or it asks for a newer app, [IOException] on network trouble.
      */
-    suspend fun fetch(): Result = withContext(Dispatchers.IO) {
+    suspend fun fetch(): Result = fetching.withLock { fetchNow() }
+
+    private suspend fun fetchNow(): Result = withContext(Dispatchers.IO) {
         val cachedText = cacheFile.takeIf { it.isFile }?.readText()
         val etag = etagFile.takeIf { it.isFile && cachedText != null }?.readText()?.trim()?.takeIf { it.isNotEmpty() }
         val req = Request.Builder().url(manifestUrl).header("Cache-Control", "no-cache")

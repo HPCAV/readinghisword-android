@@ -89,6 +89,26 @@ class ContentEngine private constructor(private val context: Context) {
         internal const val KEY_TOTAL = "total"
         internal const val KEY_ERROR = "error"
 
+        /** Tag of downloads the engine queued by itself in the background: they wait for an unmetered network. */
+        internal const val TAG_WIFI_ONLY = "wifi-only"
+
+        /** How often the app looks at the feed by itself for newer packs (on start, at most this often). */
+        const val CATALOG_CHECK_INTERVAL_MS = 24L * 60 * 60 * 1000
+        const val CATALOG_WORK = "catalog-refresh"
+        private const val KEY_LAST_CATALOG_CHECK = "last_catalog_check"
+
+        /**
+         * The catalog packs (docs/kit/04-CONTENT-FEED.md: bundled and refreshed, or `auto`): the lists and outlines the
+         * app's screens are built from, all small (outlines of some languages just over [LARGE_PACK_BYTES]).
+         */
+        val CATALOG_KINDS = setOf("ui", "lessons", "outlines", "figures", "plans", "study-core", "sermons-index")
+
+        /**
+         * Whether a background update of [pack] follows the engine's usual network rule (a catalog pack: any network up
+         * to [LARGE_PACK_BYTES], above it as the reader chose) rather than always waiting for Wi‑Fi.
+         */
+        fun isCatalogPack(pack: ManifestPack): Boolean = pack.kind in CATALOG_KINDS
+
         // Holds only the application context.
         @SuppressLint("StaticFieldLeak")
         @Volatile private var instance: ContentEngine? = null
@@ -134,14 +154,18 @@ class ContentEngine private constructor(private val context: Context) {
         pending.forEach { w ->
             val id = w.tags.firstOrNull { it.startsWith("$TAG:") }?.removePrefix("$TAG:") ?: return@forEach
             val bytes = w.tags.firstOrNull { it.startsWith("bytes:") }?.removePrefix("bytes:")?.toLongOrNull() ?: Long.MAX_VALUE
-            enqueueInstall(id, bytes, ExistingWorkPolicy.REPLACE)
+            enqueueInstall(id, bytes, ExistingWorkPolicy.REPLACE, wifiOnly = TAG_WIFI_ONLY in w.tags)
         }
     }
 
-    /** Queues a download/update of [id]. Unique per pack: queuing again while it runs does nothing. */
-    fun enqueueInstall(id: String, bytes: Long, policy: ExistingWorkPolicy = ExistingWorkPolicy.KEEP) {
+    /**
+     * Queues a download/update of [id]. Unique per pack: queuing again while it runs does nothing. Packs over
+     * [LARGE_PACK_BYTES] wait for an unmetered network unless the reader allows mobile data; [wifiOnly] (updates the
+     * engine queues by itself) always waits for one.
+     */
+    fun enqueueInstall(id: String, bytes: Long, policy: ExistingWorkPolicy = ExistingWorkPolicy.KEEP, wifiOnly: Boolean = false) {
         PackJson.checkId(id)
-        val network = if (bytes > LARGE_PACK_BYTES && !_allowMobileData.value) NetworkType.UNMETERED else NetworkType.CONNECTED
+        val network = if (wifiOnly || (bytes > LARGE_PACK_BYTES && !_allowMobileData.value)) NetworkType.UNMETERED else NetworkType.CONNECTED
         val request = OneTimeWorkRequestBuilder<PackInstallWorker>()
             .setConstraints(Constraints.Builder().setRequiredNetworkType(network).setRequiresStorageNotLow(true).build())
             .setBackoffCriteria(BackoffPolicy.EXPONENTIAL, 30, TimeUnit.SECONDS)
@@ -149,9 +173,14 @@ class ContentEngine private constructor(private val context: Context) {
             .addTag(TAG)
             .addTag("$TAG:$id")
             .addTag("bytes:$bytes")
+            .apply { if (wifiOnly) addTag(TAG_WIFI_ONLY) }
             .build()
         workManager.enqueueUniqueWork(uniqueName(id), policy, request)
     }
+
+    /** Whether [id] has a background update queued that waits for Wi‑Fi (the reader asking for it replaces it). */
+    private fun pendingWifiOnly(id: String): Boolean =
+        workManager.getWorkInfosForUniqueWork(uniqueName(id)).get().any { !it.state.isFinished && TAG_WIFI_ONLY in it.tags }
 
     fun cancel(id: String) {
         workManager.cancelUniqueWork(uniqueName(id))
@@ -186,7 +215,57 @@ class ContentEngine private constructor(private val context: Context) {
             store.availableIds().mapNotNull { id ->
                 val latest = manifest.pack(id)?.takeIf { !it.retired } ?: return@mapNotNull null
                 if (store.current(id)?.version == latest.version) return@mapNotNull null
-                enqueueInstall(id, latest.bytes)
+                // The reader asked: a background update waiting for Wi‑Fi now follows the reader's own network rule.
+                enqueueInstall(id, latest.bytes, if (pendingWifiOnly(id)) ExistingWorkPolicy.REPLACE else ExistingWorkPolicy.KEEP)
+                id
+            }
+        }
+    }
+
+    /**
+     * On app start: queues [CatalogRefreshWorker] (any network; it waits for one while offline) unless the feed was
+     * checked less than [CATALOG_CHECK_INTERVAL_MS] ago. Returns whether it was queued. Never throws.
+     */
+    fun scheduleCatalogRefresh(now: Long = System.currentTimeMillis()): Boolean {
+        if (!catalogCheckDue(now)) return false
+        return try {
+            val request = OneTimeWorkRequestBuilder<CatalogRefreshWorker>()
+                .setConstraints(Constraints.Builder().setRequiredNetworkType(NetworkType.CONNECTED).build())
+                .setBackoffCriteria(BackoffPolicy.EXPONENTIAL, 5, TimeUnit.MINUTES)
+                .build()
+            workManager.enqueueUniqueWork(CATALOG_WORK, ExistingWorkPolicy.KEEP, request)
+            true
+        } catch (_: Exception) {
+            false
+        }
+    }
+
+    /** Whether the daily feed check is due (the last good one was [CATALOG_CHECK_INTERVAL_MS] ago or more, or in the future). */
+    fun catalogCheckDue(now: Long = System.currentTimeMillis()): Boolean {
+        val last = prefs.getLong(KEY_LAST_CATALOG_CHECK, 0L)
+        return last <= 0L || now - last >= CATALOG_CHECK_INTERVAL_MS || now < last
+    }
+
+    /**
+     * The daily, quiet feed check: fetches the manifest (by ETag; [fetchManifest] is replaced in tests) and queues an
+     * update of every pack on the device whose version changed. Catalog packs ([isCatalogPack]: ui, lesson and sermon
+     * lists, outlines, figures, plans, …) follow the usual network rule, so the small ones arrive on mobile data too;
+     * everything else (Bibles, study, sermons, bios, …) waits for an unmetered network, whatever the reader chose for
+     * their own downloads. A download already queued for a pack is left alone. Records
+     * the check only when the feed answered; returns the ids queued. Throws what the feed throws.
+     */
+    suspend fun refreshCatalogs(
+        now: Long = System.currentTimeMillis(),
+        fetchManifest: suspend () -> Manifest = { feed.fetch().manifest },
+    ): List<String> {
+        val manifest = fetchManifest()
+        prefs.edit { putLong(KEY_LAST_CATALOG_CHECK, now) }
+        return withContext(Dispatchers.IO) {
+            store.availableIds().mapNotNull { id ->
+                val latest = manifest.pack(id)?.takeIf { !it.retired && it.version.isNotEmpty() } ?: return@mapNotNull null
+                if (store.current(id)?.version == latest.version) return@mapNotNull null
+                if (workManager.getWorkInfosForUniqueWork(uniqueName(id)).get().any { !it.state.isFinished }) return@mapNotNull null
+                enqueueInstall(id, latest.bytes, wifiOnly = !isCatalogPack(latest))
                 id
             }
         }
@@ -246,6 +325,23 @@ class ContentEngine private constructor(private val context: Context) {
                 latestVersion = manifest?.pack(id)?.version,
             )
         }
+    }
+}
+
+/**
+ * The daily feed check ([ContentEngine.refreshCatalogs]). Quiet: a feed that can't be reached is tried again with
+ * backoff a few times, then left for the next app start; a feed for a newer app does nothing.
+ */
+class CatalogRefreshWorker(context: Context, params: WorkerParameters) : CoroutineWorker(context, params) {
+    override suspend fun doWork(): Result = try {
+        ContentEngine.get(applicationContext).refreshCatalogs()
+        Result.success()
+    } catch (_: UnsupportedManifestException) {
+        Result.success()
+    } catch (_: InvalidPackException) {
+        Result.success()
+    } catch (_: IOException) {
+        if (runAttemptCount < 3) Result.retry() else Result.success()
     }
 }
 

@@ -66,7 +66,8 @@ class MainActivity : AppCompatActivity() {
                             false -> FirstRunScreen(onDone = { scope.launch { settings.setFirstRunDone() } })
                             true -> {
                                 // First launch in a language (and each launch until the feed answers): its outlines and Bible.
-                                LaunchedEffect(Unit) { app.queueLanguagePacks(); app.queueAutoPacks(); app.checkBetaUpdate() }
+                                // Once a day: newer catalogs (Bible list, lessons, sermon lists, …) from the feed.
+                                LaunchedEffect(Unit) { app.queueLanguagePacks(); app.queueAutoPacks(); app.refreshCatalogs(); app.checkBetaUpdate() }
                                 val pending by link.collectAsState()
                                 AppScaffold(link = pending, onLinkHandled = { link.value = null })
                             }

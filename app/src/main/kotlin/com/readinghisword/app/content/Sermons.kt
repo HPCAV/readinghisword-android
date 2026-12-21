@@ -110,6 +110,16 @@ object SermonIndex {
     fun parseTranslated(text: String): Set<String> =
         (json.parseToJsonElement(text) as? JsonArray)?.mapNotNull { (it as? JsonPrimitive)?.contentOrNull }?.toSet() ?: emptySet()
 
+    private val LANG_FILE = Regex("^([a-z]{2,3}(?:-[a-z0-9]{2,8})?)\\.json$")
+
+    /**
+     * The languages with translated sermons, from the sermons-index pack's file paths: every `<lang>.json` that isn't a
+     * book's list (study/app.js trSet; the site adds languages as files, e.g. `es.json`, `ar.json`). Sorted.
+     */
+    fun translationLangs(paths: Collection<String>): List<String> = paths.mapNotNull { p ->
+        LANG_FILE.matchEntire(p)?.groupValues?.get(1)?.takeIf { it !in SermonRepository.BOOK_SLUGS && it != "en" }
+    }.distinct().sorted()
+
     /** The language the site matches sermons against: the interface language without its region (`pt-PT` → `pt`). */
     fun readerLang(code: String): String = code.substringBefore('-').lowercase()
 
@@ -196,6 +206,7 @@ class SermonRepository(private val context: Context) {
         val books = ConcurrentHashMap<String, Map<Int, List<Sermon>>>()
         val translated = ConcurrentHashMap<String, Set<String>>()
         val byId: Map<String, Pair<String, Int>> by lazy { indexIds() }
+        val translationLangs: List<String> by lazy { loadTranslationLangs() }
     }
 
     @Volatile private var generation = ContentEvents.generation.value
@@ -235,7 +246,22 @@ class SermonRepository(private val context: Context) {
     }
 
     /** Languages with translated sermons whose lists say [id] is translated (for "also in" links). */
-    fun translationsOf(id: String): List<String> = TRANSLATION_LANGS.filter { translated(it)?.contains(id) == true }
+    fun translationsOf(id: String): List<String> = translationLangs().filter { translated(it)?.contains(id) == true }
+
+    /**
+     * The languages the sermons-index pack on the device has translation lists for (`<lang>.json`), read from the pack's
+     * file list, so a language the site adds works once the pack updates. Empty when the pack isn't on the device.
+     */
+    fun translationLangs(): List<String> = caches.translationLangs
+
+    private fun loadTranslationLangs(): List<String> {
+        val list = text(INDEX, "pack.json") ?: return emptyList()
+        return runCatching {
+            val files = Json.parseToJsonElement(list) as? JsonObject ?: return emptyList()
+            val paths = (files["files"] as? JsonArray)?.mapNotNull { ((it as? JsonObject)?.get("p") as? JsonPrimitive)?.contentOrNull }
+            SermonIndex.translationLangs(paths ?: emptyList())
+        }.getOrDefault(emptyList())
+    }
 
     /** Finds a sermon by id: in [slug]'s [chapter] when given, else in the whole index (read once, then kept). */
     fun find(id: String, slug: String? = null, chapter: Int = 0): Sermon? {
@@ -266,9 +292,6 @@ class SermonRepository(private val context: Context) {
 
         const val INDEX = "sermons-index"
         const val BIOS = "bios"
-
-        /** The languages the site has translated sermons into (data/sermons/<lang>.json); more appear as files. */
-        val TRANSLATION_LANGS = listOf("hi", "te", "ko", "ta")
 
         /** The index's file names: the site's book slugs. */
         val BOOK_SLUGS = listOf(
