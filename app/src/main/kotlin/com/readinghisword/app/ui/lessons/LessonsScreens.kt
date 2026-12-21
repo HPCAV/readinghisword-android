@@ -26,6 +26,7 @@ import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -44,6 +45,7 @@ import com.readinghisword.app.ui.Languages
 import com.readinghisword.app.ui.common.RhwTopBar
 import com.readinghisword.app.ui.common.rhwApp
 import com.readinghisword.app.ui.common.userDataState
+import com.readinghisword.core.content.ContentEvents
 import com.readinghisword.core.ref.RefParser
 
 /** Lessons tab: the search box, then every series (site order), newest-written series marked. */
@@ -51,6 +53,8 @@ import com.readinghisword.core.ref.RefParser
 fun LessonsHomeScreen(onSeries: (String) -> Unit, onLesson: (String) -> Unit, onPassage: (String, Int, Int) -> Unit) {
     val app = rhwApp()
     val content = app.content
+    // A lessons-index update (the daily feed check) shows here without leaving the screen.
+    val generation by ContentEvents.generation.collectAsState()
     val user = userDataState()
     var query by rememberSaveable { mutableStateOf("") }
     val parser = remember { RefParser(app.refData).apply { setLang("en") } }
@@ -70,9 +74,10 @@ fun LessonsHomeScreen(onSeries: (String) -> Unit, onLesson: (String) -> Unit, on
         )
         val q = query.trim()
         if (q.isEmpty()) {
+            val allSeries = remember(generation) { content.series }
             LazyColumn(Modifier.fillMaxSize()) {
-                items(content.series, key = { it.slug }) { s ->
-                    val inSeries = remember(s.slug) { content.lessonsIn(s.slug) }
+                items(allSeries, key = { it.slug }) { s ->
+                    val inSeries = remember(s.slug, generation) { content.lessonsIn(s.slug) }
                     val read = inSeries.count { it.id in user.read }
                     Column(
                         Modifier.fillMaxWidth().clickable { onSeries(s.slug) }.padding(horizontal = 20.dp, vertical = 14.dp),
@@ -122,8 +127,9 @@ fun LessonsHomeScreen(onSeries: (String) -> Unit, onLesson: (String) -> Unit, on
 fun SeriesScreen(slug: String, onBack: () -> Unit, onLesson: (String) -> Unit, onStartPlan: ((String) -> Unit)? = null) {
     val content = rhwApp().content
     val user = userDataState()
+    val generation by ContentEvents.generation.collectAsState()
     val series = content.series.firstOrNull { it.slug == slug }
-    val lessons = remember(slug) { content.lessonsIn(slug) }
+    val lessons = remember(slug, generation) { content.lessonsIn(slug) }
     val firstUnread = lessons.indexOfFirst { it.id !in user.read }.coerceAtLeast(0)
     val listState = rememberLazyListState()
     LaunchedEffect(slug) { if (firstUnread > 2) listState.scrollToItem(firstUnread - 1) }

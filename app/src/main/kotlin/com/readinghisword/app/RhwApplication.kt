@@ -63,6 +63,15 @@ class RhwApplication : Application() {
         appScope.launch { runCatching { SermonPacks(this@RhwApplication).queueAuto(contentEngine) } }
     }
 
+    /**
+     * At most once a day, a quiet look at the feed for newer packs (ContentEngine.refreshCatalogs, run by WorkManager
+     * when there is a network): the small catalogs (Bible list, lessons, sermon lists, …) update on any network, the
+     * reader's big packs only on Wi‑Fi. Installed packs reach open screens through ContentEvents.
+     */
+    fun refreshCatalogs() {
+        appScope.launch { runCatching { contentEngine.scheduleCatalogRefresh() } }
+    }
+
     /** Website beta installs only: once a day, look for a newer beta (see BetaUpdates). */
     fun checkBetaUpdate() {
         appScope.launch { runCatching { betaUpdates.check() } }

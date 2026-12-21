@@ -75,6 +75,16 @@ class SermonIndexTest {
     }
 
     @Test
+    fun translationLanguagesComeFromTheIndexFiles() {
+        // The sermons-index pack's paths (live feed, Dec 21, 2026): book lists, plus a list per translated language.
+        val paths = listOf("acts.json", "amos.json", "ar.json", "es.json", "hi.json", "job.json", "ko.json", "ruth.json",
+            "song-of-songs.json", "ta.json", "te.json", "1-john.json", "pack.json")
+        assertEquals(listOf("ar", "es", "hi", "ko", "ta", "te"), SermonIndex.translationLangs(paths))
+        // A language the site adds later needs no app change; English and odd names never count.
+        assertEquals(listOf("pt", "zh-tw"), SermonIndex.translationLangs(listOf("pt.json", "zh-tw.json", "en.json", "index.html", "x/fr.json")))
+    }
+
+    @Test
     fun onlyTheReadersLanguage() {
         val ch3 = ruth.getValue(3)
         assertFalse(SermonIndex.forReader(ch3, "en", null).any { it.lang != null })

@@ -107,6 +107,15 @@ The app looks these paths up in any pack on the device whose `base` contains the
   `lessons-index`, `outlines-en`, `figures`, `bible-kjv`, `plans`, `ui`, the fonts. Target ≤ 25 MB of
   content. The app copies them into the content store on first launch and records their versions, so
   later updates are just diffs.
+- **Keeping packs current (Phase 6, Dec 21, 2026):** on app start, at most once a day (counted from the last
+  check the feed answered), WorkManager runs a quiet feed check (`ContentEngine.refreshCatalogs`, any network,
+  waits while offline, never shown). Every pack on the device whose version changed is queued: the catalog packs
+  (`ui`, `lessons-index`, `outlines-*`, `figures`, `plans`, `study-core`, `sermons-index`) under the usual rule
+  (any network up to 5 MB, larger as the reader chose); everything else (Bibles, study, sermons, bios, …) only on
+  an unmetered network, even when the reader allows mobile data for their own downloads. A download the reader
+  queued is left alone, and "Check for updates" moves a waiting background update onto the reader's rule.
+  Installed packs reach open screens through `ContentEvents.generation`. Translated-sermon languages are the
+  `<lang>.json` files of the installed `sermons-index` (no list in the app).
 - **First launch, reader's language ≠ English:** the app immediately (with the reader's consent on
   metered networks) downloads `outlines-<lang>` and the default `bible-<dir>` for that language. The UI is
   usable in English content meanwhile, and shows progress. Downloads resume after interruptions.
