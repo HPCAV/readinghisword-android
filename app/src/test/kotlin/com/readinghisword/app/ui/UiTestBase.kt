@@ -106,7 +106,14 @@ abstract class UiTestBase {
         try {
             compose.waitUntil(timeoutMs) {
                 ShadowLooper.idleMainLooper()
-                compose.onAllNodes(m).fetchSemanticsNodes().isNotEmpty()
+                // A node can be detached mid-recomposition; treat that as "not yet".
+                try {
+                    compose.onAllNodes(m).fetchSemanticsNodes().isNotEmpty()
+                } catch (e: IllegalArgumentException) {
+                    false
+                } catch (e: IllegalStateException) {
+                    false
+                }
             }
         } catch (e: ComposeTimeoutException) {
             throw AssertionError("No node: ${m.description}\n" + screenTree(), e)
