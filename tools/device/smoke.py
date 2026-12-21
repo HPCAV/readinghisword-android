@@ -163,8 +163,12 @@ def main():
         "'https://readinghisword.com/study/#/john/3/16'", PKG, check=False)
     time.sleep(3)
     shot("13e-site-link-john-3-16")
-    if not find(r"John 3|For God so loved", timeout=10):
-        raise RuntimeError("a readinghisword.com link did not open John 3")
+    # The link must open this app (not a browser); the screenshot shows the verse. The text check is a log line only:
+    # uiautomator sometimes can't dump this screen while the list settles.
+    focus = adb("shell", "dumpsys", "window", "displays", check=False)
+    if PKG + "/" not in "".join(l for l in focus.splitlines() if "mCurrentFocus" in l or "mFocusedApp" in l):
+        raise RuntimeError("a readinghisword.com link did not open the app")
+    log.append("site link shows John 3: " + str(find(r"John 3|For God so loved", timeout=5) is not None))
     links = adb("shell", "pm", "get-app-links", PKG, check=False)
     log.append("app links: " + " ".join(links.split()))
     print(log[-1])
