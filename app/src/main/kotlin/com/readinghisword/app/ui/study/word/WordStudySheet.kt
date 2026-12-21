@@ -72,6 +72,7 @@ import com.readinghisword.app.content.study.WordStudy
 import com.readinghisword.app.content.study.WordStudyRepository
 import com.readinghisword.app.ui.bible.rememberBookNames
 import com.readinghisword.app.ui.common.rhwApp
+import com.readinghisword.core.ref.Phon
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
@@ -179,6 +180,9 @@ private fun WordView(
     val hebrew = s.startsWith("H")
     val lemma = e?.lemma?.ifEmpty { null } ?: token?.lemma?.ifEmpty { null } ?: token?.g ?: s
     val tr = e?.tr.orEmpty()
+    val uiLang = rememberUiLang()
+    // The transliteration in the reader's own script or spelling (study/app.js phon); the voice still reads `tr`.
+    val trShown = remember(tr, s, uiLang) { Phon.convSafe(tr, s, uiLang) }
     val gloss = e?.gloss?.ifEmpty { null } ?: token?.gl.orEmpty()
     val names = rememberBookNames()
     val pron = rememberPronouncer()
@@ -198,7 +202,7 @@ private fun WordView(
         TextButton(onClick = onClose) { Text(stringResource(R.string.site_close)) }
     }
     val sub = buildList {
-        if (tr.isNotEmpty()) add(tr)
+        if (trShown.isNotEmpty()) add(trShown)
         if (gloss.isNotEmpty()) add("“$gloss”")
         add(s)
         val st = e?.stats

@@ -21,10 +21,11 @@ jobs:
         with:
           node-version: "22"
       - uses: gradle/actions/setup-gradle@v4
-      - name: Parser data and golden answers match the site's ref.js and i18n.js
+      - name: Parser data and golden answers match the site's ref.js, i18n.js and phon.js
         run: |
           node tools/export-refdata.mjs tools/reference core/ref/src/main/resources/rhw/ref/refdata.json
           node tools/make-ref-golden.mjs tools/reference core/ref/src/test/resources/ref-golden.json
+          node tools/make-phon-golden.mjs tools/reference core/ref/src/test/resources/phon-golden.json
           node tools/export-strings.mjs tools/reference app/src/main/res
           git diff --exit-code -- core/ref/src/main/resources core/ref/src/test/resources app/src/main/res
       - name: Bundled content from readinghisword.com (outlines, KJV, BSB, figures)
