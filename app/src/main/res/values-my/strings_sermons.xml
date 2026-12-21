@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sermons.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sermons_summary">သမ္မာကျမ်းစာ ကျမ်းတိုင်းဆိုင်ရာ ဂန္ထဝင် တရားဒေသနာများနှင့် တရားဟောဆရာများ၏ ဘဝ</string>
+    <string name="sermons_intro">ရာစုနှစ်များတစ်လျှောက် သမ္မာကျမ်းစာအပေါ် ဟောကြားခဲ့၊ ရေးသားခဲ့သော တရားဒေသနာများနှင့် စာများ။ ကျမ်းတစ်ကျမ်း၊ ထို့နောက် အခန်းကြီးတစ်ခုကို ရွေးပါ။</string>
+    <string name="sermons_index_missing">ကျမ်းပိုဒ်အလိုက် တရားဒေသနာ စာရင်းများသည် ဤစက်ပေါ်တွင် မရှိသေးပါ။</string>
+    <string name="sermons_index_download">တရားဒေသနာ စာရင်းများကို ဒေါင်းလုဒ်လုပ်ရန်</string>
+    <string name="sermons_pack_download">%1$s ၏ တရားဒေသနာများကို ဒေါင်းလုဒ်လုပ်ရန်</string>
+    <string name="sermons_lang_download">%1$s ဘာသာဖြင့် တရားဒေသနာများကို ဒေါင်းလုဒ်လုပ်ရန်</string>
+    <string name="sermons_bios_download">တရားဟောဆရာများနှင့် ကျမ်းအဖွင့်ရေးသူများ၏ အတ္ထုပ္ပတ္တိများကို ဒေါင်းလုဒ်လုပ်ရန်</string>
+    <string name="sermons_with_size">%1$s (%2$s)</string>
+    <string name="sermons_queued">တန်းစီထားသည်။ ကွန်ရက် ခွင့်ပြုသောအခါ ဒေါင်းလုဒ်လုပ်ပါမည်၊ ဒေါင်းလုဒ်များနှင့် သိုလှောင်မှုကို ကြည့်ပါ။</string>
+    <string name="sermons_feed_offline">ဒေါင်းလုဒ် စာရင်းသို့ မရောက်နိုင်ပါ။ အင်တာနက်နှင့် ချိတ်ဆက်ပြီး ထပ်စမ်းပါ။</string>
+    <string name="sermons_not_here">ဤတရားဒေသနာသည် ဤစက်ပေါ်တွင် မရှိသေးပါ။</string>
+    <string name="sermons_not_downloaded">ဒေါင်းလုဒ် မလုပ်ရသေးပါ</string>
+    <string name="sermons_ccel_note">ဤတရားဒေသနာကို Christian Classics Ethereal Library (CCEL) ၏ ဝက်ဘ်ဆိုက်တွင် ဖတ်ရပြီး အက်ပ်တွင် သိမ်းမထားပါ။</string>
+    <string name="sermons_open_ccel">CCEL တွင် ဖတ်ရန်</string>
+    <string name="sermons_none">%1$s ဆိုင်ရာ တရားဒေသနာ မရှိသေးပါ။</string>
+    <string name="sermons_none_lang">သင်၏ ဘာသာစကားဖြင့် %1$s ဆိုင်ရာ တရားဒေသနာ မရှိသေးပါ။ ကျန်သည်များကို ကြည့်ရန် “အခြား ဘာသာစကားများဖြင့် တရားဒေသနာများ” ကို ဖွင့်ပါ။</string>
+    <string name="sermons_all_langs">အခြား ဘာသာစကားများဖြင့် တရားဒေသနာများ</string>
+    <string name="sermons_all_langs_hint">သင်၏ ဘာသာစကားဖြင့် မရှိသော တရားဒေသနာများကိုလည်း ပြရန်</string>
+    <string name="sermons_no">အမှတ် %1$s</string>
+    <string name="sermons_read_english">အင်္ဂလိပ်ဘာသာဖြင့် ဖတ်ရန်</string>
+    <string name="sermons_read_translation">ဘာသာပြန်ကို ဖတ်ရန်</string>
+    <string name="sermons_also_in">ဤဘာသာများဖြင့်လည်း</string>
+    <string name="sermons_preachers">တရားဟောဆရာများ</string>
+    <string name="sermons_preachers_summary">သူတို့ မည်သူများ ဖြစ်ခဲ့သည်၊ ၎င်းတို့၏ ပုံတူများနှင့်အတူ</string>
+    <string name="sermons_commentators_summary">သမ္မာကျမ်းစာ တက်ဘ်ရှိ ကျမ်းအဖွင့်များနှင့် ၎င်းတို့၏ ရေးသူများ</string>
+    <string name="sermons_packs">တရားဒေသနာ ဒေါင်းလုဒ်များ</string>
+    <string name="sermons_packs_summary">တရားဟောဆရာ တစ်ဦးစီ၏ တရားဒေသနာများနှင့် ဘာသာပြန်ထားသော တရားဒေသနာများ၊ အော့ဖ်လိုင်း ဖတ်ရန်</string>
+    <string name="sermons_packs_intro">တရားဒေသနာ စာရင်းများ ဦးစွာ ရောက်လာသည်၊ ထို့နောက် အော့ဖ်လိုင်း ဖတ်လိုသော တရားဒေသနာများကို ဒေါင်းလုဒ်လုပ်ပါ။ ဒေါင်းလုဒ်များနှင့် သိုလှောင်မှုတွင် မိုဘိုင်းဒေတာကို ခွင့်မပြုလျှင် ဒေါင်းလုဒ်ကြီးများသည် Wi‑Fi ကို စောင့်ပါသည်။</string>
+    <string name="sermons_packs_none">တရားဒေသနာ ဒေါင်းလုဒ် စာရင်းသည် ဤစက်ပေါ်တွင် မရှိသေးပါ။ အင်တာနက်နှင့် ချိတ်ဆက်ပြီး ဤစာမျက်နှာကို ထပ်ဖွင့်ပါ။</string>
+    <string name="sermons_installed">ဤစက်ပေါ်တွင်</string>
+    <string name="sermons_bio_missing">ဤစာမျက်နှာအတွက် အတ္ထုပ္ပတ္တိ မရှိသေးပါ။</string>
+    <plurals name="sermons_count">
+        <item quantity="other">တရားဒေသနာ %d ခု</item>
+    </plurals>
+</resources>

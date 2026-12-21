@@ -69,8 +69,11 @@
     <string name="site_help_lxx" formatted="false">Здесь также показано, как это слово передано в Септуагинте, древнем греческом переводе.</string>
     <string name="site_sermons" formatted="false">Проповеди</string>
     <string name="site_sermons_all" formatted="false">Все проповеди</string>
+    <string name="site_tr_modern" formatted="false">Современные переводы</string>
+    <string name="site_tr_older" formatted="false">Старые переводы</string>
     <string name="site_sermons_note" formatted="false">Классические проповеди на этот отрывок (на английском языке).</string>
     <string name="site_sermons_on">Проповеди: %1$s</string>
+    <string name="site_letters_on">Письма о %1$s</string>
     <string name="site_sermons_else">Другие проповеди: %1$s</string>
     <string name="site_dict_close" formatted="false">Закрыть</string>
     <string name="site_topics_label" formatted="false">Темы:</string>

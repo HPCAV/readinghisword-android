@@ -69,8 +69,11 @@
     <string name="site_help_lxx" formatted="false">고대 헬라어 번역인 칠십인역이 이 단어를 어떻게 옮겼는지도 보여 줍니다.</string>
     <string name="site_sermons" formatted="false">설교</string>
     <string name="site_sermons_all" formatted="false">모든 설교</string>
+    <string name="site_tr_modern" formatted="false">현대 번역</string>
+    <string name="site_tr_older" formatted="false">옛 번역</string>
     <string name="site_sermons_note" formatted="false">이 본문으로 전한 고전 설교들(영어).</string>
     <string name="site_sermons_on">%1$s에 관한 설교</string>
+    <string name="site_letters_on">%1$s에 관한 편지</string>
     <string name="site_sermons_else">%1$s에 관한 다른 설교</string>
     <string name="site_dict_close" formatted="false">닫기</string>
     <string name="site_topics_label" formatted="false">주제:</string>

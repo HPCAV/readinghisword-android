@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sermons.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sermons_summary">Masakoli ya kala likolo ya mokanda nyonso ya Biblia, mpe bomoi ya basakoli</string>
+    <string name="sermons_intro">Masakoli mpe mikanda oyo basakolaki mpe bakomaki likolo ya Biblia na bikeke nyonso. Pona mokanda, sima mokapo.</string>
+    <string name="sermons_index_missing">Baliste ya masakoli na kolanda eteni ezali naino te na esaleli oyo.</string>
+    <string name="sermons_index_download">Kozwa baliste ya masakoli</string>
+    <string name="sermons_pack_download">Kozwa masakoli ya %1$s</string>
+    <string name="sermons_lang_download">Kozwa masakoli na %1$s</string>
+    <string name="sermons_bios_download">Kozwa bomoi ya basakoli mpe ya bato oyo bakomaki bandimbola</string>
+    <string name="sermons_with_size">%1$s (%2$s)</string>
+    <string name="sermons_queued">Ezali kozela. Ekozwama ntango rezo ekopesa nzela; tala Bizwami &amp; ebombelo.</string>
+    <string name="sermons_feed_offline">Liste ya bizwami ekoki kozwama te. Kangisa internet mpe meka lisusu.</string>
+    <string name="sermons_not_here">Lisakoli oyo ezali naino te na esaleli oyo.</string>
+    <string name="sermons_not_downloaded">Ezwami te</string>
+    <string name="sermons_ccel_note">Lisakoli oyo etangamaka na site ya Christian Classics Ethereal Library (CCEL); ebombami te na aplikasio.</string>
+    <string name="sermons_open_ccel">Tanga na CCEL</string>
+    <string name="sermons_none">Masakoli likolo ya %1$s ezali naino te.</string>
+    <string name="sermons_none_lang">Masakoli likolo ya %1$s na lokota na yo ezali naino te. Fungola “Masakoli na minoko mosusu” mpo na komona mosusu.</string>
+    <string name="sermons_all_langs">Masakoli na minoko mosusu</string>
+    <string name="sermons_all_langs_hint">Lakisa mpe masakoli oyo ezali na lokota na yo te</string>
+    <string name="sermons_no">No. %1$s</string>
+    <string name="sermons_read_english">Tanga na Lingelesi</string>
+    <string name="sermons_read_translation">Tanga libongoli</string>
+    <string name="sermons_also_in">Ezali mpe na</string>
+    <string name="sermons_preachers">Basakoli</string>
+    <string name="sermons_preachers_summary">Bazalaki bato ya ndenge nini, elongo na bililingi na bango</string>
+    <string name="sermons_commentators_summary">Bandimbola oyo ezali na eteni ya Biblia mpe bakomi na yango</string>
+    <string name="sermons_packs">Bizwami ya masakoli</string>
+    <string name="sermons_packs_summary">Masakoli ya mosakoli moko na moko, mpe masakoli oyo ebongolami, mpo na kotanga na internet te</string>
+    <string name="sermons_packs_intro">Baliste ya masakoli eyaka liboso; sima zwa masakoli oyo olingi kotanga na internet te. Bizwami minene ezelaka Wi‑Fi longola soki opesi nzela na done ya mobile na Bizwami &amp; ebombelo.</string>
+    <string name="sermons_packs_none">Liste ya bizwami ya masakoli ezali naino te na esaleli oyo. Kangisa internet mpe fungola lokasa oyo lisusu.</string>
+    <string name="sermons_installed">Na esaleli oyo</string>
+    <string name="sermons_bio_missing">Bomoi ezali naino te mpo na lokasa oyo.</string>
+    <plurals name="sermons_count">
+        <item quantity="one">Lisakoli %d</item>
+        <item quantity="other">Masakoli %d</item>
+    </plurals>
+</resources>

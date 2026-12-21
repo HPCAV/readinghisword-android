@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sermons.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sermons_summary">Shahararrun wa’azozi a kan kowane littafi na Littafi Mai Tsarki, da tarihin rayuwar masu wa’azi</string>
+    <string name="sermons_intro">Wa’azozi da wasiƙun da aka yi kuma aka rubuta a kan Littafi Mai Tsarki a cikin ƙarnoni. Zaɓi littafi, sannan babi.</string>
+    <string name="sermons_index_missing">Jerin wa’azozi bisa nassi bai kasance a wannan na’ura ba tukuna.</string>
+    <string name="sermons_index_download">Sauke jerin wa’azozi</string>
+    <string name="sermons_pack_download">Sauke wa’azozin %1$s</string>
+    <string name="sermons_lang_download">Sauke wa’azozi cikin %1$s</string>
+    <string name="sermons_bios_download">Sauke tarihin rayuwar masu wa’azi da masu sharhi</string>
+    <string name="sermons_with_size">%1$s (%2$s)</string>
+    <string name="sermons_queued">Yana jira. Zai sauka idan hanyar sadarwa ta ba da dama; duba Saukewa da ma’aji.</string>
+    <string name="sermons_feed_offline">Ba a iya isa jerin saukewa ba. Haɗa da intanet ku sake gwadawa.</string>
+    <string name="sermons_not_here">Wannan wa’azi bai kasance a wannan na’ura ba tukuna.</string>
+    <string name="sermons_not_downloaded">Ba a sauke ba</string>
+    <string name="sermons_ccel_note">Ana karanta wannan wa’azi a shafin yanar gizo na Christian Classics Ethereal Library (CCEL); ba a adana shi a cikin manhajar ba.</string>
+    <string name="sermons_open_ccel">Karanta a CCEL</string>
+    <string name="sermons_none">Babu wa’azozi a kan %1$s tukuna.</string>
+    <string name="sermons_none_lang">Babu wa’azozi a kan %1$s a harshenku tukuna. Kunna “Wa’azozi a wasu harsuna” don ganin sauran.</string>
+    <string name="sermons_all_langs">Wa’azozi a wasu harsuna</string>
+    <string name="sermons_all_langs_hint">Kuma nuna wa’azozin da ba sa cikin harshenku</string>
+    <string name="sermons_no">Na %1$s</string>
+    <string name="sermons_read_english">Karanta cikin Turanci</string>
+    <string name="sermons_read_translation">Karanta fassarar</string>
+    <string name="sermons_also_in">Akwai kuma cikin</string>
+    <string name="sermons_preachers">Masu wa’azi</string>
+    <string name="sermons_preachers_summary">Su wane ne, tare da hotunansu</string>
+    <string name="sermons_commentators_summary">Sharhohin da ke shafin Littafi Mai Tsarki da marubutansu</string>
+    <string name="sermons_packs">Saukewar wa’azozi</string>
+    <string name="sermons_packs_summary">Wa’azozin kowane mai wa’azi, da wa’azozin da aka fassara, don karatu ba tare da intanet ba</string>
+    <string name="sermons_packs_intro">Jerin wa’azozi yana zuwa da farko; sannan ku sauke wa’azozin da kuke so ku karanta ba tare da intanet ba. Manyan saukewa suna jiran Wi‑Fi sai dai idan kun ba da izinin bayanan wayar hannu a Saukewa da ma’aji.</string>
+    <string name="sermons_packs_none">Jerin saukewar wa’azozi bai kasance a wannan na’ura ba tukuna. Haɗa da intanet ku sake buɗe wannan shafi.</string>
+    <string name="sermons_installed">A wannan na’ura</string>
+    <string name="sermons_bio_missing">Babu tarihin rayuwa don wannan shafi tukuna.</string>
+    <plurals name="sermons_count">
+        <item quantity="one">Wa’azi %d</item>
+        <item quantity="other">Wa’azozi %d</item>
+    </plurals>
+</resources>

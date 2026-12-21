@@ -69,8 +69,11 @@
     <string name="site_help_lxx" formatted="false">Mostra anche come la Settanta, un’antica traduzione greca, ha reso la parola.</string>
     <string name="site_sermons" formatted="false">Sermoni</string>
     <string name="site_sermons_all" formatted="false">Tutti i sermoni</string>
+    <string name="site_tr_modern" formatted="false">Traduzioni moderne</string>
+    <string name="site_tr_older" formatted="false">Traduzioni antiche</string>
     <string name="site_sermons_note" formatted="false">Sermoni classici predicati su questo passo (in inglese).</string>
     <string name="site_sermons_on">Sermoni su %1$s</string>
+    <string name="site_letters_on">Lettere su %1$s</string>
     <string name="site_sermons_else">Altri sermoni su %1$s</string>
     <string name="site_dict_close" formatted="false">Chiudi</string>
     <string name="site_topics_label" formatted="false">Temi:</string>

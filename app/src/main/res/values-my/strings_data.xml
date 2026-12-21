@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_data.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="data_title">သင်၏ ဒေတာ</string>
+    <string name="data_summary">Export၊ import၊ မကြာမီက ဖျက်ထားသည်များ</string>
+    <string name="data_open">သင်၏ ဒေတာ…</string>
+    <string name="data_export_h">Export</string>
+    <string name="data_export_p">ဤအက်ပ်တွင် သင်ပြုလုပ်ခဲ့သမျှ (စာမှတ်များ၊ အရောင်ခြယ်ချက်များ၊ မှတ်စုများ၊ ဖတ်ပြီးသမျှနှင့် သင်၏ ဖတ်ရှုမှု အစီအစဉ်) ကို သင်ရွေးသော နေရာရှိ ဖိုင်တစ်ခုတွင် သိမ်းပါ- သင်၏ ဖုန်း၊ SD ကတ်၊ သို့မဟုတ် Google Drive ကဲ့သို့ cloud ဖိုင်တွဲ။ ဝက်ဘ်ဆိုက်ကလည်း ဤဖိုင်ကို import လုပ်နိုင်ပါသည်။</string>
+    <string name="data_export_md">ဖတ်ရန် သို့မဟုတ် ပုံနှိပ်ရန် ကျွန်ုပ်၏ မှတ်စုများကို Markdown ဖိုင်အဖြစ်လည်း သိမ်းရန်</string>
+    <string name="data_export_protect">စကားဝှက်စာစုဖြင့် ကာကွယ်ရန်</string>
+    <string name="data_passphrase">စကားဝှက်စာစု</string>
+    <string name="data_passphrase_again">စကားဝှက်စာစု ထပ်မံ</string>
+    <string name="data_passphrase_warn">မေ့သွားသော စကားဝှက်စာစုကို ပြန်ရယူရန် နည်းလမ်း မရှိပါ။ ၎င်းမရှိဘဲ မည်သူမျှ (သင်ကိုယ်တိုင်ပင်) ဖိုင်ကို မဖွင့်နိုင်ပါ။</string>
+    <string name="data_passphrase_mismatch">စကားဝှက်စာစု နှစ်ခု မတူညီပါ။</string>
+    <string name="data_passphrase_short">အနည်းဆုံး စာလုံး 8 လုံး သုံးပါ။</string>
+    <string name="data_export_btn">Export…</string>
+    <string name="data_exporting">Export လုပ်နေသည်…</string>
+    <string name="data_export_md_next">ယခု Markdown ဖိုင်ကို သိမ်းမည့်နေရာကို ရွေးပါ။</string>
+    <string name="data_import_h">Import</string>
+    <string name="data_import_p">ဝက်ဘ်ဆိုက် သို့မဟုတ် အခြားဖုန်းမှ export ဖိုင်ကို ယူလာပါ။ သင်၏ ပိုသစ်သော ပြောင်းလဲမှုများကို ထားရှိပြီး ဘာမျှ မပျောက်ပါ၊ import ကိုလည်း ပြန်ဖျက်နိုင်ပါသည်။</string>
+    <string name="data_import_btn">Import…</string>
+    <string name="data_importing">Import လုပ်နေသည်…</string>
+    <string name="data_import_protected">ဤဖိုင်ကို ကာကွယ်ထားသည်။ ၎င်း၏ စကားဝှက်စာစုကို ထည့်ပါ။</string>
+    <string name="data_wrong_passphrase">ထိုစကားဝှက်စာစုဖြင့် ဤဖိုင်ကို မဖွင့်နိုင်ပါ။</string>
+    <string name="data_open_btn">ဖွင့်ရန်</string>
+    <string name="data_import_summary">အသစ်- %1$d · အပ်ဒိတ်- %2$d · ဖျက်ပြီး- %3$d · ကွဲလွဲမှု- %4$d</string>
+    <string name="data_import_conflicts_note">မိတ္တူ နှစ်ခုစလုံးတွင် အရာတစ်ခုတည်းကို ပြောင်းထားသောနေရာတွင် ပိုသစ်သော ပြောင်းလဲမှုကို ထားရှိသည်။</string>
+    <string name="data_import_nothing">ထိုဖိုင်တွင် အသစ် ဘာမျှ မရှိပါ။</string>
+    <string name="data_undo">ပြန်ဖျက်ရန်</string>
+    <string name="data_undone">Import ကို ပြန်ဖျက်ပြီးပါပြီ။</string>
+    <string name="data_deleted_h">မကြာမီက ဖျက်ထားသည်များ</string>
+    <string name="data_deleted_p">ဖျက်ထားသော စာမှတ်များ၊ အရောင်ခြယ်ချက်များနှင့် မှတ်စုများသည် ဤနေရာတွင် 30 ရက် ရှိနေပါသည်။</string>
+    <string name="data_deleted_empty">ပြီးခဲ့သော 30 ရက်အတွင်း ဘာမျှ မဖျက်ထားပါ။</string>
+    <string name="data_deleted_on">%1$s တွင် ဖျက်ခဲ့သည်</string>
+    <string name="data_restore">ပြန်ယူရန်</string>
+    <string name="data_restored">ပြန်ယူပြီးပါပြီ။</string>
+    <string name="data_delete_forever">အပြီးဖျက်ရန်</string>
+    <string name="data_delete_forever_q">၎င်းကို အပြီးဖျက်မလား။ ပြန်ယူ၍ မရတော့ပါ။</string>
+    <string name="data_empty_deleted">မကြာမီက ဖျက်ထားသည်များကို ရှင်းရန်</string>
+    <string name="data_empty_deleted_q">ဤအရာအားလုံးကို အပြီးဖျက်မလား။ ပြန်ယူ၍ မရတော့ပါ။</string>
+    <string name="data_deleted_count">မကြာမီက ဖျက်ထားသည်များ (%1$d)</string>
+</resources>

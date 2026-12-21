@@ -69,8 +69,11 @@
     <string name="site_help_lxx" formatted="false">Mục này cũng cho thấy bản Bảy Mươi, một bản dịch Hy Lạp cổ, đã dịch từ ấy ra sao.</string>
     <string name="site_sermons" formatted="false">Bài giảng</string>
     <string name="site_sermons_all" formatted="false">Tất cả bài giảng</string>
+    <string name="site_tr_modern" formatted="false">Bản dịch hiện đại</string>
+    <string name="site_tr_older" formatted="false">Bản dịch cũ</string>
     <string name="site_sermons_note" formatted="false">Những bài giảng kinh điển về phân đoạn này (bằng tiếng Anh).</string>
     <string name="site_sermons_on">Bài giảng về %1$s</string>
+    <string name="site_letters_on">Thư về %1$s</string>
     <string name="site_sermons_else">Các bài giảng khác về %1$s</string>
     <string name="site_dict_close" formatted="false">Đóng</string>
     <string name="site_topics_label" formatted="false">Chủ đề:</string>

@@ -209,6 +209,8 @@ class RefParser(data: RefData = RefData.fromResource()) {
                         in '\u0966'..'\u096F' -> '0' + (ch - '\u0966')
                         in '\u0660'..'\u0669' -> '0' + (ch - '\u0660')
                         in '\u06F0'..'\u06F9' -> '0' + (ch - '\u06F0')
+                        in '\u09E6'..'\u09EF' -> '0' + (ch - '\u09E6') // Bengali digits
+                        in '\u1040'..'\u1049' -> '0' + (ch - '\u1040') // Myanmar digits
                         '\u060C' -> ','
                         '\u061B' -> ';'
                         else -> ch

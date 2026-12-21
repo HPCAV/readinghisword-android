@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_passage.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="passage_study_x">%1$s ကို လေ့လာရန်</string>
+    <string name="passage_tab_dick">Dick Clark</string>
+    <string name="passage_tab_dict">အဘိဓာန်</string>
+    <string name="passage_tab_topics">ခေါင်းစဉ်များ</string>
+    <string name="passage_tab_images">ပုံများ</string>
+    <string name="passage_chapter">အခန်းကြီး</string>
+    <string name="passage_this_verse">ဤအခန်းငယ်</string>
+    <string name="passage_pick_verse">အထက်တွင် အခန်းငယ်တစ်ခု ရွေးပါ။</string>
+    <string name="passage_download_study">%1$s အတွက် လေ့လာရေး ပက်ကေ့ချ်ကို ဒေါင်းလုဒ်လုပ်ရန် (%2$s)</string>
+    <string name="passage_download_study_nosize">%1$s အတွက် လေ့လာရေး ပက်ကေ့ချ်ကို ဒေါင်းလုဒ်လုပ်ရန်</string>
+    <string name="passage_download_dict">သမ္မာကျမ်းစာ အဘိဓာန်များကို ဒေါင်းလုဒ်လုပ်ရန် (%1$s)</string>
+    <string name="passage_download_dict_nosize">သမ္မာကျမ်းစာ အဘိဓာန်များကို ဒေါင်းလုဒ်လုပ်ရန်</string>
+    <string name="passage_download_topics">Nave ၏ ခေါင်းစဉ်များနှင့် ခရစ်ဝင်ကျမ်းများ ညှိနှိုင်းချက်ကို ဒေါင်းလုဒ်လုပ်ရန် (%1$s)</string>
+    <string name="passage_download_topics_nosize">Nave ၏ ခေါင်းစဉ်များနှင့် ခရစ်ဝင်ကျမ်းများ ညှိနှိုင်းချက်ကို ဒေါင်းလုဒ်လုပ်ရန်</string>
+    <string name="passage_download_images">%1$s အတွက် ပုံများကို ဒေါင်းလုဒ်လုပ်ရန် (%2$s)</string>
+    <string name="passage_download_images_nosize">%1$s အတွက် ပုံများကို ဒေါင်းလုဒ်လုပ်ရန်</string>
+    <string name="passage_needs_study">%1$s အတွက် ကျမ်းအဖွင့်များနှင့် ဆက်စပ်ကျမ်းချက်များသည် ၎င်း၏ လေ့လာရေး ပက်ကေ့ချ်တွင် ပါလာပြီး ၎င်းသည် ဤစက်ပေါ်တွင် မရှိသေးပါ။</string>
+    <string name="passage_needs_dict">Easton၊ Smith နှင့် ISBE အဘိဓာန်များသည် ဒေါင်းလုဒ် တစ်ခုတည်းတွင် ပါလာပြီး ၎င်းသည် ဤစက်ပေါ်တွင် မရှိသေးပါ။</string>
+    <string name="passage_needs_topics">Nave ၏ ခေါင်းစဉ်များနှင့် ခရစ်ဝင်ကျမ်းများ ညှိနှိုင်းချက်သည် ဒေါင်းလုဒ် တစ်ခုတည်းတွင် ပါလာပြီး ၎င်းသည် ဤစက်ပေါ်တွင် မရှိသေးပါ။</string>
+    <string name="passage_needs_images">%1$s အတွက် သင်ကြားရေး ပုံများသည် ဤစက်ပေါ်တွင် မရှိသေးပါ။</string>
+    <string name="passage_queued">တန်းစီထားသည်။ ဒေါင်းလုဒ်များတွင် မိုဘိုင်းဒေတာကို ခွင့်မပြုထားလျှင် ဒေါင်းလုဒ်ကြီးများသည် Wi‑Fi ကို စောင့်ပါသည်။</string>
+    <string name="passage_downloading">ဒေါင်းလုဒ်လုပ်နေသည်… %1$d%%</string>
+    <string name="passage_download_failed">ဒေါင်းလုဒ် မပြီးဆုံးပါ။ ထပ်စမ်းပါ။</string>
+    <string name="passage_no_dict_words">ဤအခန်းငယ်ရှိ စကားလုံးများအတွက် အဘိဓာန် ဖော်ပြချက် မရှိပါ။</string>
+    <string name="passage_no_topics">ဤအခန်းငယ်အတွက် ခေါင်းစဉ် မရှိပါ။</string>
+    <string name="passage_no_images">ဤအခန်းငယ်များအတွက် ပုံ မရှိပါ။</string>
+    <string name="passage_all_words">စကားလုံး အားလုံး</string>
+    <string name="passage_all_topics">ခေါင်းစဉ် အားလုံး</string>
+    <string name="passage_open_lesson">သင်ခန်းစာကို ဖွင့်ရန်</string>
+    <string name="passage_public_domain">အများပိုင်</string>
+    <string name="passage_nave_license">Nave’s Topical Bible (1896) · အများပိုင်</string>
+    <string name="passage_harmony_section">§%1$s %2$s</string>
+</resources>

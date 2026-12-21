@@ -69,8 +69,11 @@
     <string name="site_help_lxx" formatted="false">ويُظهر أيضًا كيف ترجمت السبعينية، وهي ترجمة يونانية قديمة، هذه الكلمة.</string>
     <string name="site_sermons" formatted="false">عظات</string>
     <string name="site_sermons_all" formatted="false">كل العظات</string>
+    <string name="site_tr_modern" formatted="false">ترجمات حديثة</string>
+    <string name="site_tr_older" formatted="false">ترجمات أقدم</string>
     <string name="site_sermons_note" formatted="false">عظات كلاسيكية أُلقيت على هذا المقطع (بالإنجليزية).</string>
     <string name="site_sermons_on">عظات على %1$s</string>
+    <string name="site_letters_on">رسائل عن %1$s</string>
     <string name="site_sermons_else">عظات أخرى على %1$s</string>
     <string name="site_dict_close" formatted="false">إغلاق</string>
     <string name="site_topics_label" formatted="false">مواضيع:</string>

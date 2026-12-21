@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_passage.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="passage_study_x">Yekola %1$s</string>
+    <string name="passage_tab_dick">Dick Clark</string>
+    <string name="passage_tab_dict">Diksionere</string>
+    <string name="passage_tab_topics">Makambo</string>
+    <string name="passage_tab_images">Bililingi</string>
+    <string name="passage_chapter">Mokapo</string>
+    <string name="passage_this_verse">Molongo oyo</string>
+    <string name="passage_pick_verse">Pona molongo moko likolo.</string>
+    <string name="passage_download_study">Kozwa paki ya boyekoli ya %1$s (%2$s)</string>
+    <string name="passage_download_study_nosize">Kozwa paki ya boyekoli ya %1$s</string>
+    <string name="passage_download_dict">Kozwa badiksionere ya Biblia (%1$s)</string>
+    <string name="passage_download_dict_nosize">Kozwa badiksionere ya Biblia</string>
+    <string name="passage_download_topics">Kozwa makambo ya Nave mpe Boyokani ya Baevanzile (%1$s)</string>
+    <string name="passage_download_topics_nosize">Kozwa makambo ya Nave mpe Boyokani ya Baevanzile</string>
+    <string name="passage_download_images">Kozwa bililingi ya %1$s (%2$s)</string>
+    <string name="passage_download_images_nosize">Kozwa bililingi ya %1$s</string>
+    <string name="passage_needs_study">Bandimbola mpe milongo oyo ekokani ya %1$s eyaka na paki na yango ya boyekoli, oyo ezali naino te na esaleli oyo.</string>
+    <string name="passage_needs_dict">Badiksionere ya Easton, Smith mpe ISBE eyaka na kozwa moko, oyo ezali naino te na esaleli oyo.</string>
+    <string name="passage_needs_topics">Makambo ya Nave mpe Boyokani ya Baevanzile eyaka na kozwa moko, oyo ezali naino te na esaleli oyo.</string>
+    <string name="passage_needs_images">Bililingi ya mateya ya %1$s ezali naino te na esaleli oyo.</string>
+    <string name="passage_queued">Ezali kozela. Bizwami minene ezelaka Wi‑Fi longola soki done ya mobile endimami na Bizwami.</string>
+    <string name="passage_downloading">Ezali kozwa… %1$d%%</string>
+    <string name="passage_download_failed">Kozwa esili te. Meka lisusu.</string>
+    <string name="passage_no_dict_words">Diksionere ezali na eloko te mpo na maloba ya molongo oyo.</string>
+    <string name="passage_no_topics">Makambo te mpo na molongo oyo.</string>
+    <string name="passage_no_images">Bililingi te mpo na milongo oyo.</string>
+    <string name="passage_all_words">Maloba nyonso</string>
+    <string name="passage_all_topics">Makambo nyonso</string>
+    <string name="passage_open_lesson">Fungola liteya</string>
+    <string name="passage_public_domain">Ya bato nyonso</string>
+    <string name="passage_nave_license">Nave’s Topical Bible (1896) · Ya bato nyonso</string>
+    <string name="passage_harmony_section">§%1$s %2$s</string>
+</resources>

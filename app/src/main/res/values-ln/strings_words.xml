@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_words.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="words_study_needed">Liloba na liloba ya %1$s (maloba ya Ebre to ya Greki na nse ya molongo moko na moko, na ndimbola mpe gramere na yango) eyaka elongo na makambo na yango ya boyekoli.</string>
+    <string name="words_download_study">Kozwa makambo ya boyekoli ya %1$s (%2$s)</string>
+    <string name="words_download_study_nosize">Kozwa makambo ya boyekoli ya %1$s</string>
+    <string name="words_words_needed">Badiksionere, konkordanse mpe bosaleli ya liloba moko na moko eyaka elongo na boyekoli ya maloba.</string>
+    <string name="words_download_words">Kozwa boyekoli ya maloba (%1$s)</string>
+    <string name="words_download_words_nosize">Kozwa boyekoli ya maloba</string>
+    <string name="words_audio_needed">Ndenge ya kolobela liloba moko na moko oyo ekangami ezali eloko ya kozwa ndenge mosusu; kino wana, mongongo ya esaleli nde etangaka liloba.</string>
+    <string name="words_download_audio">Kozwa ndenge ya kolobela maloba (%1$s)</string>
+    <string name="words_download_audio_nosize">Kozwa ndenge ya kolobela maloba</string>
+    <string name="words_hide_interlinear">Kanga liloba na liloba</string>
+    <string name="words_pick">Finá liloba mpo na badiksionere, konkordanse mpe bosaleli na yango.</string>
+</resources>

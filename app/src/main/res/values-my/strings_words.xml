@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_words.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="words_study_needed">%1$s ၏ စကားလုံးချင်းယှဉ် (အခန်းငယ်တိုင်းအောက်ရှိ ဟေဗြဲ သို့မဟုတ် ဂရိ စကားလုံးများ၊ ၎င်းတို့၏ အဓိပ္ပာယ်နှင့် သဒ္ဒါခွဲခြမ်းချက်) သည် ၎င်း၏ လေ့လာရေး ဒေတာနှင့်အတူ ပါလာပါသည်။</string>
+    <string name="words_download_study">%1$s အတွက် လေ့လာရေး ဒေတာကို ဒေါင်းလုဒ်လုပ်ရန် (%2$s)</string>
+    <string name="words_download_study_nosize">%1$s အတွက် လေ့လာရေး ဒေတာကို ဒေါင်းလုဒ်လုပ်ရန်</string>
+    <string name="words_words_needed">စကားလုံးတစ်လုံးစီ၏ အဘိဓာန်များ၊ ကျမ်းစကားလုံးညွှန်းနှင့် အသုံးပြုပုံသည် စကားလုံးလေ့လာချက်များနှင့်အတူ ပါလာပါသည်။</string>
+    <string name="words_download_words">စကားလုံးလေ့လာချက်များကို ဒေါင်းလုဒ်လုပ်ရန် (%1$s)</string>
+    <string name="words_download_words_nosize">စကားလုံးလေ့လာချက်များကို ဒေါင်းလုဒ်လုပ်ရန်</string>
+    <string name="words_audio_needed">စကားလုံးတစ်လုံးစီ၏ အသံသွင်းထားသော အသံထွက်များသည် သီးခြား ဒေါင်းလုဒ် ဖြစ်သည်၊ ထိုအချိန်အထိ စက်၏ အသံက စကားလုံးကို ဖတ်ပြပါသည်။</string>
+    <string name="words_download_audio">အသံထွက်များကို ဒေါင်းလုဒ်လုပ်ရန် (%1$s)</string>
+    <string name="words_download_audio_nosize">အသံထွက်များကို ဒေါင်းလုဒ်လုပ်ရန်</string>
+    <string name="words_hide_interlinear">စကားလုံးချင်းယှဉ်ကို ပိတ်ရန်</string>
+    <string name="words_pick">စကားလုံးတစ်လုံး၏ အဘိဓာန်များ၊ ကျမ်းစကားလုံးညွှန်းနှင့် အသုံးပြုပုံအတွက် ၎င်းကို နှိပ်ပါ။</string>
+</resources>

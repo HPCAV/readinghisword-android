@@ -69,6 +69,8 @@
     <string name="site_help_lxx" formatted="false">It also shows how the Septuagint, an ancient Greek translation, rendered the word.</string>
     <string name="site_sermons" formatted="false">Sermons</string>
     <string name="site_sermons_all" formatted="false">All sermons</string>
+    <string name="site_tr_modern" formatted="false">Modern translations</string>
+    <string name="site_tr_older" formatted="false">Older translations</string>
     <string name="site_sermons_note" formatted="false">Classic sermons preached on this passage (in English).</string>
     <string name="site_sermons_on">Sermons on %1$s</string>
     <string name="site_letters_on">Letters on %1$s</string>

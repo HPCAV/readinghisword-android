@@ -69,8 +69,11 @@
     <string name="site_help_lxx" formatted="false">यह भी दिखाता है कि प्राचीन यूनानी अनुवाद सेप्टुआजिंट ने इस शब्द का अनुवाद कैसे किया।</string>
     <string name="site_sermons" formatted="false">उपदेश</string>
     <string name="site_sermons_all" formatted="false">सभी उपदेश</string>
+    <string name="site_tr_modern" formatted="false">आधुनिक अनुवाद</string>
+    <string name="site_tr_older" formatted="false">पुराने अनुवाद</string>
     <string name="site_sermons_note" formatted="false">इस खंड पर दिए गए प्रसिद्ध उपदेश (अंग्रेज़ी में)।</string>
     <string name="site_sermons_on">%1$s पर उपदेश</string>
+    <string name="site_letters_on">%1$s पर पत्र</string>
     <string name="site_sermons_else">%1$s पर अन्य उपदेश</string>
     <string name="site_dict_close" formatted="false">बंद करें</string>
     <string name="site_topics_label" formatted="false">विषय:</string>

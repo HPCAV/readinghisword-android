@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_passage.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="passage_study_x">%1$s অধ্যয়ন করুন</string>
+    <string name="passage_tab_dick">Dick Clark</string>
+    <string name="passage_tab_dict">অভিধান</string>
+    <string name="passage_tab_topics">বিষয়</string>
+    <string name="passage_tab_images">ছবি</string>
+    <string name="passage_chapter">অধ্যায়</string>
+    <string name="passage_this_verse">এই পদ</string>
+    <string name="passage_pick_verse">উপরে একটি পদ বেছে নিন।</string>
+    <string name="passage_download_study">%1$s-এর অধ্যয়ন প্যাক ডাউনলোড করুন (%2$s)</string>
+    <string name="passage_download_study_nosize">%1$s-এর অধ্যয়ন প্যাক ডাউনলোড করুন</string>
+    <string name="passage_download_dict">বাইবেল অভিধানগুলো ডাউনলোড করুন (%1$s)</string>
+    <string name="passage_download_dict_nosize">বাইবেল অভিধানগুলো ডাউনলোড করুন</string>
+    <string name="passage_download_topics">Nave-এর বিষয় ও সুসমাচারগুলোর সমন্বয় ডাউনলোড করুন (%1$s)</string>
+    <string name="passage_download_topics_nosize">Nave-এর বিষয় ও সুসমাচারগুলোর সমন্বয় ডাউনলোড করুন</string>
+    <string name="passage_download_images">%1$s-এর ছবি ডাউনলোড করুন (%2$s)</string>
+    <string name="passage_download_images_nosize">%1$s-এর ছবি ডাউনলোড করুন</string>
+    <string name="passage_needs_study">%1$s-এর ব্যাখ্যা ও ক্রস-রেফারেন্স এর অধ্যয়ন প্যাকে আসে, যা এখনও এই ডিভাইসে নেই।</string>
+    <string name="passage_needs_dict">Easton, Smith ও ISBE অভিধান একটি ডাউনলোডে আসে, যা এখনও এই ডিভাইসে নেই।</string>
+    <string name="passage_needs_topics">Nave-এর বিষয় ও সুসমাচারগুলোর সমন্বয় একটি ডাউনলোডে আসে, যা এখনও এই ডিভাইসে নেই।</string>
+    <string name="passage_needs_images">%1$s-এর শিক্ষামূলক ছবি এখনও এই ডিভাইসে নেই।</string>
+    <string name="passage_queued">সারিতে আছে। ডাউনলোডে মোবাইল ডেটা অনুমোদিত না থাকলে বড় ডাউনলোড Wi‑Fi-এর জন্য অপেক্ষা করে।</string>
+    <string name="passage_downloading">ডাউনলোড হচ্ছে… %1$d%%</string>
+    <string name="passage_download_failed">ডাউনলোড শেষ হয়নি। আবার চেষ্টা করুন।</string>
+    <string name="passage_no_dict_words">এই পদের শব্দগুলোর জন্য কোনো অভিধান-ভুক্তি নেই।</string>
+    <string name="passage_no_topics">এই পদের জন্য কোনো বিষয় নেই।</string>
+    <string name="passage_no_images">এই পদগুলোর জন্য কোনো ছবি নেই।</string>
+    <string name="passage_all_words">সব শব্দ</string>
+    <string name="passage_all_topics">সব বিষয়</string>
+    <string name="passage_open_lesson">পাঠটি খুলুন</string>
+    <string name="passage_public_domain">পাবলিক ডোমেইন</string>
+    <string name="passage_nave_license">Nave’s Topical Bible (1896) · পাবলিক ডোমেইন</string>
+    <string name="passage_harmony_section">§%1$s %2$s</string>
+</resources>

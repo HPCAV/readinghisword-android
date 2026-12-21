@@ -1,7 +1,7 @@
 # Reading His Word for Android
 
 Native Android app (Kotlin, Jetpack Compose) for [ReadingHisWord.com](https://readinghisword.com):
-Dick Clark's Sunday School lesson outlines with Bible study tools, offline-first, in 25 languages.
+Dick Clark's Sunday School lesson outlines with Bible study tools, offline-first, in 29 languages.
 No accounts, no ads, no analytics; reader data stays on the device.
 
 The plan, specs and rules are in [`docs/kit/`](docs/kit/README.md). Work goes phase by phase
@@ -11,8 +11,8 @@ The plan, specs and rules are in [`docs/kit/`](docs/kit/README.md). Work goes ph
 
 | Module | What it is |
 |---|---|
-| `app` | The Android app: theme, the five top-level tabs (bottom bar on phones, rail on tablets), first-run language choice, the site's interface strings in 25 languages |
-| `core/ref` | Passage reference parser: a Kotlin port of the site's `study/ref.js`, checked against ref.js's own answers for 11,168 inputs in all 25 languages |
+| `app` | The Android app: theme, the five top-level tabs (bottom bar on phones, rail on tablets), first-run language choice, the site's interface strings in 29 languages |
+| `core/ref` | Passage reference parser: a Kotlin port of the site's `study/ref.js`, checked against ref.js's own answers for 13,601 inputs in all 29 languages |
 
 More modules (design, content, download, userdata, sync, features) arrive in Phase 1 and later.
 

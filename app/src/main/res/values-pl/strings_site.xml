@@ -69,8 +69,11 @@
     <string name="site_help_lxx" formatted="false">Pokazuje też, jak Septuaginta, starożytny przekład grecki, oddała to słowo.</string>
     <string name="site_sermons" formatted="false">Kazania</string>
     <string name="site_sermons_all" formatted="false">Wszystkie kazania</string>
+    <string name="site_tr_modern" formatted="false">Przekłady współczesne</string>
+    <string name="site_tr_older" formatted="false">Przekłady dawniejsze</string>
     <string name="site_sermons_note" formatted="false">Klasyczne kazania wygłoszone na podstawie tego fragmentu (po angielsku).</string>
     <string name="site_sermons_on">Kazania na temat %1$s</string>
+    <string name="site_letters_on">Listy o %1$s</string>
     <string name="site_sermons_else">Inne kazania na temat %1$s</string>
     <string name="site_dict_close" formatted="false">Zamknij</string>
     <string name="site_topics_label" formatted="false">Tematy:</string>

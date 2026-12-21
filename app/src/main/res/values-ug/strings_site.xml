@@ -69,8 +69,11 @@
     <string name="site_help_lxx" formatted="false">ئۇ يەنە قەدىمكى گرېكچە تەرجىمە سېپتۇئاگىنتنىڭ بۇ سۆزنى قانداق تەرجىمە قىلغانلىقىنىمۇ كۆرسىتىدۇ.</string>
     <string name="site_sermons" formatted="false">ۋەزلەر</string>
     <string name="site_sermons_all" formatted="false">بارلىق ۋەزلەر</string>
+    <string name="site_tr_modern" formatted="false">ھازىرقى زامان تەرجىمىلىرى</string>
+    <string name="site_tr_older" formatted="false">كونا تەرجىمىلەر</string>
     <string name="site_sermons_note" formatted="false">بۇ بۆلەك توغرىسىدا سۆزلەنگەن كلاسسىك ۋەزلەر (ئىنگلىزچە).</string>
     <string name="site_sermons_on">%1$s توغرىسىدىكى ۋەزلەر</string>
+    <string name="site_letters_on">%1$s توغرىسىدىكى خەتلەر</string>
     <string name="site_sermons_else">%1$s توغرىسىدىكى باشقا ۋەزلەر</string>
     <string name="site_dict_close" formatted="false">يېپىش</string>
     <string name="site_topics_label" formatted="false">تېمىلار:</string>

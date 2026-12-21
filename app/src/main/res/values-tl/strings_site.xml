@@ -69,8 +69,11 @@
     <string name="site_help_lxx" formatted="false">Ipinapakita rin nito kung paano isinalin ng Septuagint, isang sinaunang saling Griyego, ang salita.</string>
     <string name="site_sermons" formatted="false">Mga Sermon</string>
     <string name="site_sermons_all" formatted="false">Lahat ng sermon</string>
+    <string name="site_tr_modern" formatted="false">Mga makabagong salin</string>
+    <string name="site_tr_older" formatted="false">Mga lumang salin</string>
     <string name="site_sermons_note" formatted="false">Mga klasikong sermong ipinangaral tungkol sa siping ito (sa Ingles).</string>
     <string name="site_sermons_on">Mga sermon tungkol sa %1$s</string>
+    <string name="site_letters_on">Mga liham tungkol sa %1$s</string>
     <string name="site_sermons_else">Iba pang sermon tungkol sa %1$s</string>
     <string name="site_dict_close" formatted="false">Isara</string>
     <string name="site_topics_label" formatted="false">Mga paksa:</string>

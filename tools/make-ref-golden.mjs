@@ -1,4 +1,4 @@
-// Runs the website's ref.js over a fixed list of inputs in all 25 languages and writes the answers.
+// Runs the website's ref.js over a fixed list of inputs in all the site's languages and writes the answers.
 // The Kotlin port (core/ref) must reproduce every answer exactly.
 // Run: node tools/make-ref-golden.mjs tools/reference <out.json>. CC0.
 import fs from "node:fs";
@@ -31,7 +31,7 @@ const COMMON = [
   "Juan 3:16", "Jean 3:16", "Johannes 3:16", "Giovanni 3:16", "Jan 3:16", "João 3:16", "Jó 42:2", "Juan 3", "Salmo 23",
   "Sal 23:1", "Gn 1:1", "Ex 20", "Mt 5:1-12", "Mc 1", "Lc 2:1-20", "Hch 2", "Ap 21", "Ef 2:8-9", "Flp 4:13",
   "Rm 8", "Rm 8:28–39", "Jn 1:1", "Kol 3", "Ps 23 1", "Mat 5 3-12", "Gen 1-3", "Gen 1-4", "Gen 49-55", "Obadiah 2-4",
-  "2 John 3-", "2 John 12", "2 John 14", "Gen ٣", "Genesis ۳:۴",
+  "2 John 3-", "2 John 12", "2 John 14", "Gen ٣", "Genesis ۳:۴", "Gen ৩:১৬", "John ৩:১৬-১৮", "Gen ၃:၁၆", "John ၃:၁၆-၁၈",
 ];
 
 const cases = [];

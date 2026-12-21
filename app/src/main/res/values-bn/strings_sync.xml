@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sync.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sync_h">আপনার ডিভাইসগুলোর মধ্যে সিঙ্ক</string>
+    <string name="sync_p">আপনার বেছে নেওয়া একটি ফোল্ডারের মাধ্যমে আপনার নোট, হাইলাইট, পড়া পাঠ ও পরিকল্পনা আপনার ফোন ও ট্যাবলেটে একই রাখুন: Google Drive, Dropbox, OneDrive, Nextcloud, একটি Syncthing ফোল্ডার বা মেমরি কার্ডে। প্রতিটি ডিভাইস সেখানে নিজের ফাইল রাখে। অন্য কোথাও কিছু যায় না।</string>
+    <string name="sync_choose">সিঙ্ক ফোল্ডার বেছে নিন</string>
+    <string name="sync_change">ফোল্ডার বদলান</string>
+    <string name="sync_folder">ফোল্ডার: %1$s</string>
+    <string name="sync_folder_unnamed">আপনার বেছে নেওয়া ফোল্ডার</string>
+    <string name="sync_now">এখনই সিঙ্ক করুন</string>
+    <string name="sync_running">সিঙ্ক হচ্ছে…</string>
+    <string name="sync_last">শেষ সিঙ্ক %1$s</string>
+    <string name="sync_never">এখনও সিঙ্ক হয়নি।</string>
+    <string name="sync_changes">আপনার অন্য ডিভাইস থেকে: নতুন: %1$d · আপডেট: %2$d · মুছে ফেলা: %3$d</string>
+    <string name="sync_stop">সিঙ্ক বন্ধ করুন</string>
+    <string name="sync_stop_q">এই ফোল্ডারের সঙ্গে সিঙ্ক বন্ধ করবেন? ফাইলগুলো ফোল্ডারে থাকবে, এবং আপনার তথ্য এই ডিভাইসে থাকবে।</string>
+    <string name="sync_protect">সিঙ্ক ফাইলগুলো পাসফ্রেজ দিয়ে সুরক্ষিত করুন</string>
+    <string name="sync_protect_p">প্রতিটি ডিভাইসে একই পাসফ্রেজ ব্যবহার করুন। এটি এই ডিভাইসেই থাকে এবং কখনো ফোল্ডারে লেখা হয় না। এটি ছাড়া ফাইলগুলো পড়া যায় না।</string>
+    <string name="sync_protected">সিঙ্ক ফাইলগুলো পাসফ্রেজ দিয়ে সুরক্ষিত।</string>
+    <string name="sync_change_pass">পাসফ্রেজ বদলান</string>
+    <string name="sync_remove_pass">পাসফ্রেজ সরান</string>
+    <string name="sync_save_pass">সংরক্ষণ</string>
+    <string name="sync_err_access">অ্যাপটি আর সিঙ্ক ফোল্ডার খুলতে পারছে না। আবার ফোল্ডারটি বেছে নিন।</string>
+    <string name="sync_err_unreachable">এই মুহূর্তে সিঙ্ক ফোল্ডারে পৌঁছানো যায়নি। আপনার তথ্য এই ডিভাইসে নিরাপদ; অ্যাপটি আবার চেষ্টা করবে।</string>
+    <string name="sync_err_need_pass">ফোল্ডারের কিছু ফাইল পাসফ্রেজ দিয়ে সুরক্ষিত। সেগুলো আনতে এখানে পাসফ্রেজ লিখুন।</string>
+    <string name="sync_err_wrong_pass">অন্য একটি ডিভাইসের একটি ফাইল ভিন্ন পাসফ্রেজ দিয়ে সুরক্ষিত। প্রতিটি ডিভাইসে একই পাসফ্রেজ ব্যবহার করুন।</string>
+    <string name="sync_err_damaged">ফোল্ডারের একটি ফাইল পড়া যায়নি এবং বাদ দেওয়া হয়েছে। ওই ডিভাইসে আবার সিঙ্ক করলে ফাইলটি আবার লেখা হবে।</string>
+    <string name="pack_export_many">কয়েকটি প্যাক একটি ফাইলে সংরক্ষণ করুন…</string>
+    <string name="pack_export_many_p">একটি .rhwpack ফাইলে রাখার জন্য প্যাকগুলো বেছে নিন। অন্য ডিভাইসে “একটি প্যাক ফাইল ইমপোর্ট করুন” দিয়ে এটি খুলুন — ইন্টারনেট লাগে না।</string>
+    <string name="pack_export_many_btn">সংরক্ষণ</string>
+</resources>

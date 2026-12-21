@@ -69,8 +69,11 @@
     <string name="site_help_lxx" formatted="false">ప్రాచీన గ్రీకు అనువాదమైన సెప్టువాజింట్ ఆ పదాన్ని ఎలా అనువదించిందో కూడా ఇది చూపిస్తుంది.</string>
     <string name="site_sermons" formatted="false">ప్రసంగాలు</string>
     <string name="site_sermons_all" formatted="false">అన్ని ప్రసంగాలు</string>
+    <string name="site_tr_modern" formatted="false">ఆధునిక అనువాదాలు</string>
+    <string name="site_tr_older" formatted="false">పాత అనువాదాలు</string>
     <string name="site_sermons_note" formatted="false">ఈ లేఖనభాగంపై చేయబడిన ప్రసిద్ధ పాత ప్రసంగాలు (ఇంగ్లీషులో).</string>
     <string name="site_sermons_on">%1$s పై ప్రసంగాలు</string>
+    <string name="site_letters_on">%1$s గురించి లేఖలు</string>
     <string name="site_sermons_else">%1$s పై ఇతర ప్రసంగాలు</string>
     <string name="site_dict_close" formatted="false">మూసివేయి</string>
     <string name="site_topics_label" formatted="false">అంశాలు:</string>

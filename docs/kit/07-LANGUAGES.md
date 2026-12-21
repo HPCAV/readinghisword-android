@@ -1,13 +1,13 @@
 # 07 — Languages
 
-## The 25 interface languages
+## The interface languages (25 at the start; 29 since Dec 2026)
 
 From `reference/langs.json` / `ui-all.json` (same order as the site's language menu):
 
 `en` English · `es` Español · `pt-PT` Português (Portugal) · `pt` Português (Brasil) · `fr` Français ·
 `it` Italiano · `de` Deutsch · `nl` Nederlands · `pl` Polski · `uk` Українська · `ru` Русский ·
-`ht` Kreyòl ayisyen · `sw` Kiswahili · `am` አማርኛ · `yo` Yorùbá · `ar` العربية (RTL) · `ug` ئۇيغۇرچە (RTL) ·
-`hi` हिन्दी · `ta` தமிழ் · `te` తెలుగు · `zh` 简体中文 · `zh-TW` 繁體中文 · `ko` 한국어 · `vi` Tiếng Việt ·
+`ht` Kreyòl ayisyen · `sw` Kiswahili · `am` አማርኛ · `yo` Yorùbá · `ha` Hausa · `ln` Lingála · `ar` العربية (RTL) · `ug` ئۇيغۇرچە (RTL) ·
+`hi` हिन्दी · `ta` தமிழ் · `te` తెలుగు · `bn` বাংলা · `my` မြန်မာ · `zh` 简体中文 · `zh-TW` 繁體中文 · `ko` 한국어 · `vi` Tiếng Việt ·
 `tl` Tagalog
 
 - The reader's choice is independent of the device language (Android per-app language preferences,

@@ -16,11 +16,15 @@
     <locale android:name="sw" />
     <locale android:name="am" />
     <locale android:name="yo" />
+    <locale android:name="ha" />
+    <locale android:name="ln" />
     <locale android:name="ar" />
     <locale android:name="ug" />
     <locale android:name="hi" />
     <locale android:name="ta" />
     <locale android:name="te" />
+    <locale android:name="bn" />
+    <locale android:name="my" />
     <locale android:name="zh-CN" />
     <locale android:name="zh-TW" />
     <locale android:name="ko" />

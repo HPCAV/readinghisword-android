@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sermons.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sermons_summary">বাইবেলের প্রতিটি পুস্তকের উপর চিরায়ত উপদেশ, এবং প্রচারকদের জীবনী</string>
+    <string name="sermons_intro">শতাব্দী ধরে বাইবেলের উপর প্রচারিত উপদেশ ও লেখা চিঠি। একটি পুস্তক, তারপর একটি অধ্যায় বেছে নিন।</string>
+    <string name="sermons_index_missing">অংশ অনুযায়ী উপদেশের তালিকা এখনও এই ডিভাইসে নেই।</string>
+    <string name="sermons_index_download">উপদেশের তালিকা ডাউনলোড করুন</string>
+    <string name="sermons_pack_download">%1$s-এর উপদেশ ডাউনলোড করুন</string>
+    <string name="sermons_lang_download">%1$s ভাষায় উপদেশ ডাউনলোড করুন</string>
+    <string name="sermons_bios_download">প্রচারক ও ব্যাখ্যাকারদের জীবনী ডাউনলোড করুন</string>
+    <string name="sermons_with_size">%1$s (%2$s)</string>
+    <string name="sermons_queued">সারিতে আছে। নেটওয়ার্ক অনুমতি দিলে ডাউনলোড হবে; ডাউনলোড ও স্টোরেজ দেখুন।</string>
+    <string name="sermons_feed_offline">ডাউনলোডের তালিকায় পৌঁছানো যায়নি। ইন্টারনেটে সংযোগ করে আবার চেষ্টা করুন।</string>
+    <string name="sermons_not_here">এই উপদেশটি এখনও এই ডিভাইসে নেই।</string>
+    <string name="sermons_not_downloaded">ডাউনলোড করা হয়নি</string>
+    <string name="sermons_ccel_note">এই উপদেশটি Christian Classics Ethereal Library (CCEL)-এর ওয়েবসাইটে পড়া হয়; এটি অ্যাপে সংরক্ষিত নয়।</string>
+    <string name="sermons_open_ccel">CCEL-এ পড়ুন</string>
+    <string name="sermons_none">%1$s-এর উপর এখনও কোনো উপদেশ নেই।</string>
+    <string name="sermons_none_lang">আপনার ভাষায় %1$s-এর উপর এখনও কোনো উপদেশ নেই। বাকিগুলো দেখতে “অন্য ভাষার উপদেশ” চালু করুন।</string>
+    <string name="sermons_all_langs">অন্য ভাষার উপদেশ</string>
+    <string name="sermons_all_langs_hint">আপনার ভাষায় নেই এমন উপদেশগুলোও তালিকায় দেখান</string>
+    <string name="sermons_no">নং %1$s</string>
+    <string name="sermons_read_english">ইংরেজিতে পড়ুন</string>
+    <string name="sermons_read_translation">অনুবাদ পড়ুন</string>
+    <string name="sermons_also_in">এই ভাষাতেও</string>
+    <string name="sermons_preachers">প্রচারক</string>
+    <string name="sermons_preachers_summary">তাঁরা কারা ছিলেন, তাঁদের প্রতিকৃতিসহ</string>
+    <string name="sermons_commentators_summary">বাইবেল ট্যাবের ব্যাখ্যাগুলো ও তাদের লেখক</string>
+    <string name="sermons_packs">উপদেশ ডাউনলোড</string>
+    <string name="sermons_packs_summary">প্রত্যেক প্রচারকের উপদেশ এবং অনূদিত উপদেশ, অফলাইনে পড়ার জন্য</string>
+    <string name="sermons_packs_intro">প্রথমে উপদেশের তালিকা আসে; তারপর যে উপদেশগুলো অফলাইনে পড়তে চান সেগুলো ডাউনলোড করুন। ডাউনলোড ও স্টোরেজে মোবাইল ডেটা অনুমোদন না করলে বড় ডাউনলোড Wi‑Fi-এর জন্য অপেক্ষা করে।</string>
+    <string name="sermons_packs_none">উপদেশ ডাউনলোডের তালিকা এখনও এই ডিভাইসে নেই। ইন্টারনেটে সংযোগ করে এই পৃষ্ঠাটি আবার খুলুন।</string>
+    <string name="sermons_installed">এই ডিভাইসে</string>
+    <string name="sermons_bio_missing">এই পৃষ্ঠার জন্য এখনও কোনো জীবনী নেই।</string>
+    <plurals name="sermons_count">
+        <item quantity="one">%dটি উপদেশ</item>
+        <item quantity="other">%dটি উপদেশ</item>
+    </plurals>
+</resources>

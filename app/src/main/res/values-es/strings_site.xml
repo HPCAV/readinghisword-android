@@ -69,8 +69,11 @@
     <string name="site_help_lxx" formatted="false">También muestra cómo la tradujo la Septuaginta, una antigua traducción griega.</string>
     <string name="site_sermons" formatted="false">Sermones</string>
     <string name="site_sermons_all" formatted="false">Todos los sermones</string>
+    <string name="site_tr_modern" formatted="false">Traducciones modernas</string>
+    <string name="site_tr_older" formatted="false">Traducciones antiguas</string>
     <string name="site_sermons_note" formatted="false">Sermones clásicos predicados sobre este pasaje (en inglés).</string>
     <string name="site_sermons_on">Sermones sobre %1$s</string>
+    <string name="site_letters_on">Cartas sobre %1$s</string>
     <string name="site_sermons_else">Otros sermones sobre %1$s</string>
     <string name="site_dict_close" formatted="false">Cerrar</string>
     <string name="site_topics_label" formatted="false">Temas:</string>

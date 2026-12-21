@@ -44,6 +44,7 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
 import com.readinghisword.app.R
+import com.readinghisword.app.ui.Languages
 import com.readinghisword.app.ui.common.RhwTopBar
 import com.readinghisword.app.ui.common.rhwApp
 import com.readinghisword.app.ui.common.userDataState
@@ -303,7 +304,7 @@ private fun DeletedRow(m: Mark, onRestore: () -> Unit, onPurge: () -> Unit) {
     Column(Modifier.fillMaxWidth().padding(start = 20.dp, end = 8.dp, top = 10.dp, bottom = 6.dp)) {
         Text(m.label.ifEmpty { m.key }, style = MaterialTheme.typography.titleMedium)
         if (m.note.isNotBlank()) Text(m.note, style = MaterialTheme.typography.bodyMedium, maxLines = 3)
-        val whenDeleted = remember(m.deletedAt) { DateFormat.getDateInstance(DateFormat.MEDIUM).format(Date(m.deletedAt ?: 0L)) }
+        val whenDeleted = remember(m.deletedAt) { DateFormat.getDateInstance(DateFormat.MEDIUM, Languages.dateLocale()).format(Date(m.deletedAt ?: 0L)) }
         Row(verticalAlignment = Alignment.CenterVertically) {
             Text(stringResource(R.string.data_deleted_on, whenDeleted), style = MaterialTheme.typography.labelMedium, modifier = Modifier.weight(1f))
             TextButton(onClick = onRestore) { Text(stringResource(R.string.data_restore)) }

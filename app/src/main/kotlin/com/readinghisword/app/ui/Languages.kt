@@ -11,7 +11,7 @@ import kotlinx.serialization.json.jsonObject
 import kotlinx.serialization.json.jsonPrimitive
 import java.util.Locale
 
-/** One of the site's 25 interface languages (generated from i18n.js into res/raw/site_langs.json). */
+/** One of the site's interface languages (29 in Dec 2026) (generated from i18n.js into res/raw/site_langs.json). */
 data class SiteLang(val code: String, val name: String, val tag: String, val rtl: Boolean)
 
 object Languages {
@@ -54,6 +54,16 @@ object Languages {
         val locale = if (!chosen.isEmpty) chosen[0]!! else context.resources.configuration.locales[0]
         return forLocale(context, locale)
     }
+
+    /**
+     * The locale for formatting dates: the given one, with Latin digits in Arabic, Bengali and Burmese, as the site's
+     * dateLocale() does (study/app.js: ar|bn|my → -u-nu-latn). java.time formatters already print ASCII digits;
+     * java.text.DateFormat follows the locale's numbering system, so it needs this.
+     */
+    fun dateLocale(locale: Locale = Locale.getDefault()): Locale =
+        if (locale.language in LATIN_DIGIT_DATES) Locale.Builder().setLocale(locale).setUnicodeLocaleKeyword("nu", "latn").build() else locale
+
+    private val LATIN_DIGIT_DATES = setOf("ar", "bn", "my")
 
     fun choose(lang: SiteLang) {
         AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags(lang.tag))

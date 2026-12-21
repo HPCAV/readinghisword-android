@@ -3,7 +3,7 @@
 The app-only strings in `app/src/main/res/values/strings.xml`, `strings_data.xml` (Your data: export, import,
 Recently deleted), `strings_sync.xml` (folder sync, several packs in one file), `strings_words.xml` (word study,
 interlinear), `strings_passage.xml` (passage study tools) and `strings_sermons.xml` (sermons and bios) — English,
-written for the app — were machine-translated (AI) into the 24 other interface languages, as Dick allows
+written for the app — were machine-translated (AI) into the 28 other interface languages, as Dick allows
 (`docs/kit/07-LANGUAGES.md`). They have **not** yet been checked by a native speaker. Terms follow each
 language's `strings_site.xml` (brand name, lesson, outline, series, note, highlight, bookmark, Bible terms).
 
@@ -25,11 +25,15 @@ The site's own strings (`values-*/strings_site.xml`) are generated from the webs
 | Kiswahili | `app/src/main/res/values-sw/strings.xml`, `strings_data.xml`, `strings_sync.xml`, `strings_words.xml`, `strings_passage.xml`, `strings_sermons.xml` | Machine translation, awaiting native review |
 | አማርኛ | `app/src/main/res/values-am/strings.xml`, `strings_data.xml`, `strings_sync.xml`, `strings_words.xml`, `strings_passage.xml`, `strings_sermons.xml` | Machine translation, awaiting native review |
 | Yorùbá | `app/src/main/res/values-yo/strings.xml`, `strings_data.xml`, `strings_sync.xml`, `strings_words.xml`, `strings_passage.xml`, `strings_sermons.xml` | Machine translation, awaiting native review |
+| Hausa | `app/src/main/res/values-ha/strings.xml`, `strings_data.xml`, `strings_sync.xml`, `strings_words.xml`, `strings_passage.xml`, `strings_sermons.xml` | Machine translation, awaiting native review (added Dec 2026) |
+| Lingála | `app/src/main/res/values-ln/strings.xml`, `strings_data.xml`, `strings_sync.xml`, `strings_words.xml`, `strings_passage.xml`, `strings_sermons.xml` | Machine translation, awaiting native review (added Dec 2026) |
 | العربية | `app/src/main/res/values-ar/strings.xml`, `strings_data.xml`, `strings_sync.xml`, `strings_words.xml`, `strings_passage.xml`, `strings_sermons.xml` | Machine translation, awaiting native review |
 | ئۇيغۇرچە | `app/src/main/res/values-ug/strings.xml`, `strings_data.xml`, `strings_sync.xml`, `strings_words.xml`, `strings_passage.xml`, `strings_sermons.xml` | Machine translation, awaiting native review |
 | हिन्दी | `app/src/main/res/values-hi/strings.xml`, `strings_data.xml`, `strings_sync.xml`, `strings_words.xml`, `strings_passage.xml`, `strings_sermons.xml` | Machine translation, awaiting native review |
 | தமிழ் | `app/src/main/res/values-ta/strings.xml`, `strings_data.xml`, `strings_sync.xml`, `strings_words.xml`, `strings_passage.xml`, `strings_sermons.xml` | Machine translation, awaiting native review |
 | తెలుగు | `app/src/main/res/values-te/strings.xml`, `strings_data.xml`, `strings_sync.xml`, `strings_words.xml`, `strings_passage.xml`, `strings_sermons.xml` | Machine translation, awaiting native review |
+| বাংলা | `app/src/main/res/values-bn/strings.xml`, `strings_data.xml`, `strings_sync.xml`, `strings_words.xml`, `strings_passage.xml`, `strings_sermons.xml` | Machine translation, awaiting native review (added Dec 2026) |
+| မြန်မာ | `app/src/main/res/values-my/strings.xml`, `strings_data.xml`, `strings_sync.xml`, `strings_words.xml`, `strings_passage.xml`, `strings_sermons.xml` | Machine translation, awaiting native review (added Dec 2026) |
 | 简体中文 | `app/src/main/res/values-zh/strings.xml`, `strings_data.xml`, `strings_sync.xml`, `strings_words.xml`, `strings_passage.xml`, `strings_sermons.xml` | Machine translation, awaiting native review |
 | 繁體中文 | `app/src/main/res/values-zh-rTW/strings.xml`, `strings_data.xml`, `strings_sync.xml`, `strings_words.xml`, `strings_passage.xml`, `strings_sermons.xml` | Machine translation, awaiting native review |
 | 한국어 | `app/src/main/res/values-ko/strings.xml`, `strings_data.xml`, `strings_sync.xml`, `strings_words.xml`, `strings_passage.xml`, `strings_sermons.xml` | Machine translation, awaiting native review |
@@ -45,7 +49,12 @@ The site's own strings (`values-*/strings_site.xml`) are generated from the webs
   "ዲክ ክላርክ", "டிக் கிளார்க்", "డిక్ క్లార్క్", "딕 클라크" where the site transliterates).
 - `updates_queued` is an Android `<plurals>` with the quantities each language uses (Arabic six,
   Polish/Ukrainian/Russian four, Chinese/Korean/Vietnamese/Yorùbá/Haitian one).
-- Least certain (review first): Amharic, Yorùbá, Uyghur, Haitian Creole, Tamil, Telugu.
+- Least certain (review first): Lingala, Hausa, Burmese, Amharic, Yorùbá, Uyghur, Haitian Creole, Tamil, Telugu, Bengali.
+- Bengali, Hausa, Lingala and Burmese (added Dec 2026 with the site's new languages): Dick Clark and
+  "King James Version" stay in Latin letters in Hausa, Lingala and Burmese as the site writes them; Bengali uses
+  "কিং জেমস ভার্সন" like its `strings_site.xml`. Burmese `<plurals>` have only `other`; Bengali, Hausa and Lingala
+  have `one` and `other`. Passphrase: "পাসফ্রেজ", "kalmar sirri", "liloba ya sekrɛ", "စကားဝှက်စာစု". Burmese
+  keeps "Export"/"Import" in English as its `strings_site.xml` does.
 - `mcheyne_behind` and `sermons_count` are `<plurals>` with the same per-language quantities as `updates_queued`.
 - Passphrase: a phrase-style term where the language has one ("frase de contraseña", "phrase secrète",
   "Passphrase", "wachtwoordzin", "парольная фраза", "密码短语", "암호 문구", "عبارة المرور", "kaulisiri"…).

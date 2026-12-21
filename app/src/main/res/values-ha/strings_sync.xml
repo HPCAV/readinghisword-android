@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sync.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sync_h">Daidaita tsakanin na’urorinku</string>
+    <string name="sync_p">Ku sa bayananku, haskakawa, darussan da kuka karanta da tsare-tsarenku su zama iri ɗaya a wayoyinku da kwamfutocin hannu ta hanyar babban fayil da kuka zaɓa: a Google Drive, Dropbox, OneDrive, Nextcloud, babban fayil na Syncthing ko katin ma’ajiya. Kowace na’ura tana ajiye fayil ɗinta a can. Babu abin da ke zuwa wani wuri dabam.</string>
+    <string name="sync_choose">Zaɓi babban fayil na daidaitawa</string>
+    <string name="sync_change">Canza babban fayil</string>
+    <string name="sync_folder">Babban fayil: %1$s</string>
+    <string name="sync_folder_unnamed">babban fayil ɗin da kuka zaɓa</string>
+    <string name="sync_now">Daidaita yanzu</string>
+    <string name="sync_running">Ana daidaitawa…</string>
+    <string name="sync_last">An daidaita na ƙarshe %1$s</string>
+    <string name="sync_never">Ba a daidaita ba tukuna.</string>
+    <string name="sync_changes">Daga sauran na’urorinku: Sababbi: %1$d · An sabunta: %2$d · An goge: %3$d</string>
+    <string name="sync_stop">Daina daidaitawa</string>
+    <string name="sync_stop_q">A daina daidaitawa da wannan babban fayil? Fayilolin za su kasance a babban fayil ɗin, kuma bayananku za su kasance a wannan na’ura.</string>
+    <string name="sync_protect">Kare fayilolin daidaitawa da kalmar sirri</string>
+    <string name="sync_protect_p">Yi amfani da kalmar sirri iri ɗaya a kowace na’ura. Tana zama a wannan na’ura kuma ba a taɓa rubuta ta a babban fayil ɗin ba. In babu ita ba za a iya karanta fayilolin ba.</string>
+    <string name="sync_protected">An kare fayilolin daidaitawa da kalmar sirri.</string>
+    <string name="sync_change_pass">Canza kalmar sirri</string>
+    <string name="sync_remove_pass">Cire kalmar sirri</string>
+    <string name="sync_save_pass">Adana</string>
+    <string name="sync_err_access">Manhajar ba ta iya buɗe babban fayil na daidaitawa kuma. Sake zaɓar shi.</string>
+    <string name="sync_err_unreachable">Ba a iya isa babban fayil na daidaitawa a yanzu ba. Bayananku suna lafiya a wannan na’ura; manhajar za ta sake gwadawa.</string>
+    <string name="sync_err_need_pass">An kare wasu fayiloli a babban fayil ɗin da kalmar sirri. Shigar da ita a nan don kawo su.</string>
+    <string name="sync_err_wrong_pass">An kare fayil daga wata na’ura da kalmar sirri dabam. Yi amfani da kalmar sirri iri ɗaya a kowace na’ura.</string>
+    <string name="sync_err_damaged">Ba a iya karanta wani fayil a babban fayil ɗin ba, kuma an tsallake shi. Sake daidaitawa a waccan na’urar zai sake rubuta shi.</string>
+    <string name="pack_export_many">Adana fakiti a fayil ɗaya…</string>
+    <string name="pack_export_many_p">Zaɓi fakitin da za a sa a fayil ɗaya na .rhwpack. A wata na’ura, buɗe shi da “Shigar da fayil na fakiti” — ba a buƙatar intanet.</string>
+    <string name="pack_export_many_btn">Adana</string>
+</resources>

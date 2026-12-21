@@ -90,6 +90,18 @@
   "rtl": false
  },
  {
+  "code": "ha",
+  "name": "Hausa",
+  "tag": "ha",
+  "rtl": false
+ },
+ {
+  "code": "ln",
+  "name": "Lingála",
+  "tag": "ln",
+  "rtl": false
+ },
+ {
   "code": "ar",
   "name": "العربية",
   "tag": "ar",
@@ -117,6 +129,18 @@
   "code": "te",
   "name": "తెలుగు",
   "tag": "te",
+  "rtl": false
+ },
+ {
+  "code": "bn",
+  "name": "বাংলা",
+  "tag": "bn",
+  "rtl": false
+ },
+ {
+  "code": "my",
+  "name": "မြန်မာ",
+  "tag": "my",
   "rtl": false
  },
  {

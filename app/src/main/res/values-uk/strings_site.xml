@@ -69,8 +69,11 @@
     <string name="site_help_lxx" formatted="false">Також показано, як передала це слово Септуагінта, давній грецький переклад.</string>
     <string name="site_sermons" formatted="false">Проповіді</string>
     <string name="site_sermons_all" formatted="false">Усі проповіді</string>
+    <string name="site_tr_modern" formatted="false">Сучасні переклади</string>
+    <string name="site_tr_older" formatted="false">Давніші переклади</string>
     <string name="site_sermons_note" formatted="false">Класичні проповіді на цей уривок (англійською).</string>
     <string name="site_sermons_on">Проповіді на %1$s</string>
+    <string name="site_letters_on">Листи про %1$s</string>
     <string name="site_sermons_else">Інші проповіді на %1$s</string>
     <string name="site_dict_close" formatted="false">Закрити</string>
     <string name="site_topics_label" formatted="false">Теми:</string>

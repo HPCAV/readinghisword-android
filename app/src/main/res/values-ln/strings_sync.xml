@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sync.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sync_h">Kokokanisa bisaleli na yo</string>
+    <string name="sync_p">Sala ete makomi, balangi, mateya oyo otangi mpe myango na yo ekokana na batelefone mpe batablɛti na yo na nzela ya dosie oyo oponi: na Google Drive, Dropbox, OneDrive, Nextcloud, dosie Syncthing to karte ya memwa. Esaleli moko na moko ebombaka fisye na yango kuna. Eloko moko ekendaka esika mosusu te.</string>
+    <string name="sync_choose">Pona dosie ya kokokanisa</string>
+    <string name="sync_change">Bongola dosie</string>
+    <string name="sync_folder">Dosie: %1$s</string>
+    <string name="sync_folder_unnamed">dosie oyo oponaki</string>
+    <string name="sync_now">Kokokanisa sikoyo</string>
+    <string name="sync_running">Ezali kokokanisa…</string>
+    <string name="sync_last">Ekokanisami mbala ya suka %1$s</string>
+    <string name="sync_never">Ekokanisami naino te.</string>
+    <string name="sync_changes">Wuta na bisaleli na yo mosusu: Ya sika: %1$d · Ebongisami: %2$d · Elongolami: %3$d</string>
+    <string name="sync_stop">Tika kokokanisa</string>
+    <string name="sync_stop_q">Otika kokokanisa na dosie oyo? Bafisye ekotikala na dosie, mpe makambo na yo ekotikala na esaleli oyo.</string>
+    <string name="sync_protect">Batela bafisye ya kokokanisa na liloba ya sekrɛ</string>
+    <string name="sync_protect_p">Salela liloba moko ya sekrɛ na bisaleli nyonso. Etikalaka na esaleli oyo mpe ekomamaka ata mokolo moko te na dosie. Soki ezali te, bafisye ekoki kotangama te.</string>
+    <string name="sync_protected">Bafisye ya kokokanisa ebatelami na liloba ya sekrɛ.</string>
+    <string name="sync_change_pass">Bongola liloba ya sekrɛ</string>
+    <string name="sync_remove_pass">Longola liloba ya sekrɛ</string>
+    <string name="sync_save_pass">Bomba</string>
+    <string name="sync_err_access">Aplikasio ekoki lisusu kofungola dosie ya kokokanisa te. Pona yango lisusu.</string>
+    <string name="sync_err_unreachable">Tokoki kokóma na dosie ya kokokanisa sikoyo te. Makambo na yo ezali malamu na esaleli oyo; aplikasio ekomeka lisusu.</string>
+    <string name="sync_err_need_pass">Bafisye mosusu na dosie ebatelami na liloba ya sekrɛ. Koma yango awa mpo na kokotisa yango.</string>
+    <string name="sync_err_wrong_pass">Fisye moko ewuti na esaleli mosusu ebatelami na liloba ya sekrɛ mosusu. Salela liloba moko ya sekrɛ na bisaleli nyonso.</string>
+    <string name="sync_err_damaged">Fisye moko na dosie ekoki kotangama te mpe etiki. Kokokanisa lisusu na esaleli wana ekokoma yango lisusu.</string>
+    <string name="pack_export_many">Bomba bapaki na fisye moko…</string>
+    <string name="pack_export_many_p">Pona bapaki ya kotya na fisye moko .rhwpack. Na esaleli mosusu, fungola yango na “Kokotisa fisye ya paki” — internet esengeli te.</string>
+    <string name="pack_export_many_btn">Bomba</string>
+</resources>

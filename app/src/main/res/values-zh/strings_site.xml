@@ -69,8 +69,11 @@
     <string name="site_help_lxx" formatted="false">还会显示古希腊文译本七十士译本如何翻译这个词。</string>
     <string name="site_sermons" formatted="false">讲道</string>
     <string name="site_sermons_all" formatted="false">全部讲道</string>
+    <string name="site_tr_modern" formatted="false">现代译本</string>
+    <string name="site_tr_older" formatted="false">较早译本</string>
     <string name="site_sermons_note" formatted="false">针对这段经文的经典讲道（英文）。</string>
     <string name="site_sermons_on">关于%1$s的讲道</string>
+    <string name="site_letters_on">关于%1$s的书信</string>
     <string name="site_sermons_else">关于%1$s的其他讲道</string>
     <string name="site_dict_close" formatted="false">关闭</string>
     <string name="site_topics_label" formatted="false">主题：</string>

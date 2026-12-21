@@ -69,8 +69,11 @@
     <string name="site_help_lxx" formatted="false">Il montre aussi comment la Septante, ancienne traduction grecque, a rendu le mot.</string>
     <string name="site_sermons" formatted="false">Sermons</string>
     <string name="site_sermons_all" formatted="false">Tous les sermons</string>
+    <string name="site_tr_modern" formatted="false">Traductions modernes</string>
+    <string name="site_tr_older" formatted="false">Traductions anciennes</string>
     <string name="site_sermons_note" formatted="false">Sermons classiques prêchés sur ce passage (en anglais).</string>
     <string name="site_sermons_on">Sermons sur %1$s</string>
+    <string name="site_letters_on">Lettres sur %1$s</string>
     <string name="site_sermons_else">Autres sermons sur %1$s</string>
     <string name="site_dict_close" formatted="false">Fermer</string>
     <string name="site_topics_label" formatted="false">Thèmes :</string>

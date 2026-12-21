@@ -69,8 +69,11 @@
     <string name="site_help_lxx" formatted="false">እንዲሁም የጥንት የግሪክ ትርጉም የሆነው የሰብዓ ሊቃናት ትርጉም ቃሉን እንዴት እንደተረጎመው ያሳያል።</string>
     <string name="site_sermons" formatted="false">ስብከቶች</string>
     <string name="site_sermons_all" formatted="false">ሁሉም ስብከቶች</string>
+    <string name="site_tr_modern" formatted="false">ዘመናዊ ትርጉሞች</string>
+    <string name="site_tr_older" formatted="false">የቆዩ ትርጉሞች</string>
     <string name="site_sermons_note" formatted="false">በዚህ ክፍል ላይ የተሰበኩ ዝነኛ የጥንት ስብከቶች (በእንግሊዝኛ)።</string>
     <string name="site_sermons_on">በ%1$s ላይ የተሰበኩ ስብከቶች</string>
+    <string name="site_letters_on">ስለ %1$s የተጻፉ መልእክቶች</string>
     <string name="site_sermons_else">በ%1$s ላይ የተሰበኩ ሌሎች ስብከቶች</string>
     <string name="site_dict_close" formatted="false">ይዝጉ</string>
     <string name="site_topics_label" formatted="false">ርዕሶች፦</string>

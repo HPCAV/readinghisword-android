@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_data.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="data_title">Makambo na yo</string>
+    <string name="data_summary">Kobimisa, kokotisa, oyo elongolami sika</string>
+    <string name="data_open">Makambo na yo…</string>
+    <string name="data_export_h">Kobimisa</string>
+    <string name="data_export_p">Bomba nyonso oyo osali na aplikasio oyo (bilembo, balangi, makomi, oyo otangi mpe mwango na yo ya kotanga) na fisye na esika oyo oponi: telefone na yo, karte SD, to dosie ya cloud lokola Google Drive. Site mpe ekoki kokotisa fisye oyo.</string>
+    <string name="data_export_md">Bomba mpe makomi na ngai lokola fisye Markdown, mpo na kotanga to kobimisa na papye</string>
+    <string name="data_export_protect">Batela na liloba ya sekrɛ</string>
+    <string name="data_passphrase">Liloba ya sekrɛ</string>
+    <string name="data_passphrase_again">Liloba ya sekrɛ lisusu</string>
+    <string name="data_passphrase_warn">Nzela ezali te ya kozwa lisusu liloba ya sekrɛ oyo obosani. Soki ezali te, moto moko te (ata yo te) akoki kofungola fisye.</string>
+    <string name="data_passphrase_mismatch">Maloba mibale ya sekrɛ ekokani te.</string>
+    <string name="data_passphrase_short">Salela ata bilembo 8.</string>
+    <string name="data_export_btn">Kobimisa…</string>
+    <string name="data_exporting">Ezali kobimisa…</string>
+    <string name="data_export_md_next">Sikoyo pona esika ya kobomba fisye Markdown.</string>
+    <string name="data_import_h">Kokotisa</string>
+    <string name="data_import_p">Kotisa fisye oyo ebimisami na site to na telefone mosusu. Mbongwana na yo ya sika ebatelamaka; eloko moko ebungaka te, mpe okoki koboya kokotisa.</string>
+    <string name="data_import_btn">Kokotisa…</string>
+    <string name="data_importing">Ezali kokotisa…</string>
+    <string name="data_import_protected">Fisye oyo ebatelami. Koma liloba na yango ya sekrɛ.</string>
+    <string name="data_wrong_passphrase">Liloba wana ya sekrɛ efungolaka fisye oyo te.</string>
+    <string name="data_open_btn">Fungola</string>
+    <string name="data_import_summary">Ya sika: %1$d · Ebongisami: %2$d · Elongolami: %3$d · Bowelani: %4$d</string>
+    <string name="data_import_conflicts_note">Epai wapi bakopi nyonso mibale ebongoli eloko moko, mbongwana ya sika nde etikali.</string>
+    <string name="data_import_nothing">Eloko ya sika te na fisye wana.</string>
+    <string name="data_undo">Zongisa</string>
+    <string name="data_undone">Kokotisa ezongisami.</string>
+    <string name="data_deleted_h">Oyo elongolami sika</string>
+    <string name="data_deleted_p">Bilembo, balangi mpe makomi oyo elongolami etikalaka awa mikolo 30.</string>
+    <string name="data_deleted_empty">Eloko moko elongolami te na mikolo 30 oyo eleki.</string>
+    <string name="data_deleted_on">Elongolami %1$s</string>
+    <string name="data_restore">Zongisa</string>
+    <string name="data_restored">Ezongisami.</string>
+    <string name="data_delete_forever">Longola libela</string>
+    <string name="data_delete_forever_q">Olongola oyo libela? Ekoki kozongisama lisusu te.</string>
+    <string name="data_empty_deleted">Pɛtola Oyo elongolami sika</string>
+    <string name="data_empty_deleted_q">Olongola nyonso oyo libela? Ekoki kozongisama lisusu te.</string>
+    <string name="data_deleted_count">Oyo elongolami sika (%1$d)</string>
+</resources>

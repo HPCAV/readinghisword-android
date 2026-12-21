@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_words.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="words_study_needed">Fassarar kalma-da-kalma ta %1$s (kalmomin Ibrananci ko Girkanci a ƙarƙashin kowace aya, da ma’anarsu da nazarin nahawunsu) tana zuwa tare da bayanan nazarinta.</string>
+    <string name="words_download_study">Sauke bayanan nazari na %1$s (%2$s)</string>
+    <string name="words_download_study_nosize">Sauke bayanan nazari na %1$s</string>
+    <string name="words_words_needed">Ƙamusoshi, kundin kalmomi da amfanin kowace kalma suna zuwa tare da nazarin kalmomi.</string>
+    <string name="words_download_words">Sauke nazarin kalmomi (%1$s)</string>
+    <string name="words_download_words_nosize">Sauke nazarin kalmomi</string>
+    <string name="words_audio_needed">Furucin kowace kalma da aka naɗa saukewa ce dabam; kafin nan muryar na’urar ce ke karanta kalmar.</string>
+    <string name="words_download_audio">Sauke furuci (%1$s)</string>
+    <string name="words_download_audio_nosize">Sauke furuci</string>
+    <string name="words_hide_interlinear">Kashe fassarar kalma-da-kalma</string>
+    <string name="words_pick">Taɓa wata kalma don ganin ƙamusoshinta, kundin kalmominta da amfaninta.</string>
+</resources>

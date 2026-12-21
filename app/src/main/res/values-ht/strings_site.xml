@@ -69,8 +69,11 @@
     <string name="site_help_lxx" formatted="false">Li montre tou kijan Septant lan, yon ansyen tradiksyon grèk, te tradui mo a.</string>
     <string name="site_sermons" formatted="false">Prèch</string>
     <string name="site_sermons_all" formatted="false">Tout prèch yo</string>
+    <string name="site_tr_modern" formatted="false">Tradiksyon modèn</string>
+    <string name="site_tr_older" formatted="false">Ansyen tradiksyon</string>
     <string name="site_sermons_note" formatted="false">Prèch klasik yo te preche sou pasaj sa a (an anglè).</string>
     <string name="site_sermons_on">Prèch sou %1$s</string>
+    <string name="site_letters_on">Lèt sou %1$s</string>
     <string name="site_sermons_else">Lòt prèch sou %1$s</string>
     <string name="site_dict_close" formatted="false">Fèmen</string>
     <string name="site_topics_label" formatted="false">Sijè:</string>

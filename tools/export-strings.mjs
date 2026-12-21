@@ -1,4 +1,4 @@
-// Generates Android string resources from the website's study/i18n.js (25 languages), so the app's
+// Generates Android string resources from the website's study/i18n.js (29 languages), so the app's
 // interface text is the site's own. Writes app/src/main/res/values*/strings_site.xml and the locale list.
 // Run: node tools/export-strings.mjs tools/reference app/src/main/res. CC0.
 import fs from "node:fs";
@@ -13,8 +13,8 @@ const STR = site.I18N.STR;
 export const QUALIFIERS = {
   en: ["", "en"], es: ["-es", "es"], "pt-PT": ["-pt-rPT", "pt-PT"], pt: ["-pt", "pt-BR"], fr: ["-fr", "fr"],
   it: ["-it", "it"], de: ["-de", "de"], nl: ["-nl", "nl"], pl: ["-pl", "pl"], uk: ["-uk", "uk"], ru: ["-ru", "ru"],
-  ht: ["-ht", "ht"], sw: ["-sw", "sw"], am: ["-am", "am"], yo: ["-yo", "yo"], ar: ["-ar", "ar"], ug: ["-ug", "ug"],
-  hi: ["-hi", "hi"], ta: ["-ta", "ta"], te: ["-te", "te"], zh: ["-zh", "zh-CN"], "zh-TW": ["-zh-rTW", "zh-TW"],
+  ht: ["-ht", "ht"], sw: ["-sw", "sw"], am: ["-am", "am"], yo: ["-yo", "yo"], ha: ["-ha", "ha"], ln: ["-ln", "ln"], ar: ["-ar", "ar"], ug: ["-ug", "ug"],
+  hi: ["-hi", "hi"], ta: ["-ta", "ta"], te: ["-te", "te"], bn: ["-bn", "bn"], my: ["-my", "my"], zh: ["-zh", "zh-CN"], "zh-TW": ["-zh-rTW", "zh-TW"],
   ko: ["-ko", "ko"], vi: ["-vi", "vi"], tl: ["-tl", "tl"],
 };
 

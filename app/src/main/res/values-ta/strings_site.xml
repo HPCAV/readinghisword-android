@@ -69,8 +69,11 @@
     <string name="site_help_lxx" formatted="false">பழங்கால கிரேக்க மொழிபெயர்ப்பான செப்துவஜிந்து அந்தச் சொல்லை எப்படி மொழிபெயர்த்தது என்பதையும் இது காட்டுகிறது.</string>
     <string name="site_sermons" formatted="false">பிரசங்கங்கள்</string>
     <string name="site_sermons_all" formatted="false">எல்லாப் பிரசங்கங்களும்</string>
+    <string name="site_tr_modern" formatted="false">நவீன மொழிபெயர்ப்புகள்</string>
+    <string name="site_tr_older" formatted="false">பழைய மொழிபெயர்ப்புகள்</string>
     <string name="site_sermons_note" formatted="false">இந்த வேதப்பகுதியிலிருந்து பிரசங்கிக்கப்பட்ட புகழ்பெற்ற பழைய பிரசங்கங்கள் (ஆங்கிலத்தில்).</string>
     <string name="site_sermons_on">%1$s பற்றிய பிரசங்கங்கள்</string>
+    <string name="site_letters_on">%1$s பற்றிய கடிதங்கள்</string>
     <string name="site_sermons_else">%1$s பற்றிய பிற பிரசங்கங்கள்</string>
     <string name="site_dict_close" formatted="false">மூடு</string>
     <string name="site_topics_label" formatted="false">தலைப்புகள்:</string>

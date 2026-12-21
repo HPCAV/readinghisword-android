@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_sync.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="sync_h">သင်၏ စက်များအကြား ချိန်ကိုက်ရန်</string>
+    <string name="sync_p">သင်ရွေးသော ဖိုင်တွဲမှတစ်ဆင့် သင်၏ မှတ်စုများ၊ အရောင်ခြယ်ချက်များ၊ ဖတ်ပြီး သင်ခန်းစာများနှင့် အစီအစဉ်များကို သင်၏ ဖုန်းများနှင့် တက်ဘလက်များတွင် တူညီအောင် ထားပါ- Google Drive၊ Dropbox၊ OneDrive၊ Nextcloud၊ Syncthing ဖိုင်တွဲ သို့မဟုတ် မှတ်ဉာဏ်ကတ်တွင်။ စက်တစ်ခုစီသည် ထိုနေရာတွင် ကိုယ်ပိုင်ဖိုင်ကို ထားသည်။ အခြားမည်သည့်နေရာသို့မျှ မရောက်ပါ။</string>
+    <string name="sync_choose">ချိန်ကိုက်မည့် ဖိုင်တွဲကို ရွေးရန်</string>
+    <string name="sync_change">ဖိုင်တွဲ ပြောင်းရန်</string>
+    <string name="sync_folder">ဖိုင်တွဲ- %1$s</string>
+    <string name="sync_folder_unnamed">သင်ရွေးခဲ့သော ဖိုင်တွဲ</string>
+    <string name="sync_now">ယခု ချိန်ကိုက်ရန်</string>
+    <string name="sync_running">ချိန်ကိုက်နေသည်…</string>
+    <string name="sync_last">နောက်ဆုံး ချိန်ကိုက်ခဲ့သည် %1$s</string>
+    <string name="sync_never">မချိန်ကိုက်ရသေးပါ။</string>
+    <string name="sync_changes">သင်၏ အခြားစက်များမှ- အသစ်- %1$d · အပ်ဒိတ်- %2$d · ဖျက်ပြီး- %3$d</string>
+    <string name="sync_stop">ချိန်ကိုက်ခြင်းကို ရပ်ရန်</string>
+    <string name="sync_stop_q">ဤဖိုင်တွဲနှင့် ချိန်ကိုက်ခြင်းကို ရပ်မလား။ ဖိုင်များသည် ဖိုင်တွဲထဲတွင် ကျန်ရှိပြီး သင်၏ ဒေတာသည် ဤစက်ပေါ်တွင် ရှိနေပါမည်။</string>
+    <string name="sync_protect">ချိန်ကိုက်ဖိုင်များကို စကားဝှက်စာစုဖြင့် ကာကွယ်ရန်</string>
+    <string name="sync_protect_p">စက်တိုင်းတွင် စကားဝှက်စာစု တစ်ခုတည်းကို သုံးပါ။ ၎င်းသည် ဤစက်ပေါ်တွင်သာ ရှိပြီး ဖိုင်တွဲထဲသို့ ဘယ်တော့မှ မရေးပါ။ ၎င်းမရှိဘဲ ဖိုင်များကို ဖတ်၍ မရပါ။</string>
+    <string name="sync_protected">ချိန်ကိုက်ဖိုင်များကို စကားဝှက်စာစုဖြင့် ကာကွယ်ထားသည်။</string>
+    <string name="sync_change_pass">စကားဝှက်စာစု ပြောင်းရန်</string>
+    <string name="sync_remove_pass">စကားဝှက်စာစု ဖယ်ရှားရန်</string>
+    <string name="sync_save_pass">သိမ်းရန်</string>
+    <string name="sync_err_access">အက်ပ်သည် ချိန်ကိုက်ဖိုင်တွဲကို မဖွင့်နိုင်တော့ပါ။ ၎င်းကို ထပ်ရွေးပါ။</string>
+    <string name="sync_err_unreachable">ချိန်ကိုက်ဖိုင်တွဲသို့ ယခု မရောက်နိုင်ပါ။ သင်၏ ဒေတာသည် ဤစက်ပေါ်တွင် ဘေးကင်းပြီး အက်ပ်က ထပ်စမ်းပါမည်။</string>
+    <string name="sync_err_need_pass">ဖိုင်တွဲထဲရှိ ဖိုင်အချို့ကို စကားဝှက်စာစုဖြင့် ကာကွယ်ထားသည်။ ၎င်းတို့ကို ယူရန် ဤနေရာတွင် ထည့်ပါ။</string>
+    <string name="sync_err_wrong_pass">အခြားစက်မှ ဖိုင်တစ်ခုကို မတူသော စကားဝှက်စာစုဖြင့် ကာကွယ်ထားသည်။ စက်တိုင်းတွင် စကားဝှက်စာစု တစ်ခုတည်းကို သုံးပါ။</string>
+    <string name="sync_err_damaged">ဖိုင်တွဲထဲရှိ ဖိုင်တစ်ခုကို ဖတ်၍ မရသဖြင့် ကျော်လိုက်သည်။ ထိုစက်တွင် ထပ်ချိန်ကိုက်လျှင် ၎င်းကို ပြန်ရေးပါမည်။</string>
+    <string name="pack_export_many">ပက်ကေ့ချ်များကို ဖိုင်တစ်ခုတည်းတွင် သိမ်းရန်…</string>
+    <string name="pack_export_many_p">.rhwpack ဖိုင်တစ်ခုထဲ ထည့်မည့် ပက်ကေ့ချ်များကို ရွေးပါ။ အခြားစက်တွင် “ပက်ကေ့ချ်ဖိုင်ကို import လုပ်ရန်” ဖြင့် ဖွင့်ပါ — အင်တာနက် မလိုပါ။</string>
+    <string name="pack_export_many_btn">သိမ်းရန်</string>
+</resources>

@@ -69,8 +69,11 @@
     <string name="site_help_lxx" formatted="false">Außerdem zeigt es, wie die Septuaginta, eine alte griechische Übersetzung, das Wort wiedergab.</string>
     <string name="site_sermons" formatted="false">Predigten</string>
     <string name="site_sermons_all" formatted="false">Alle Predigten</string>
+    <string name="site_tr_modern" formatted="false">Moderne Übersetzungen</string>
+    <string name="site_tr_older" formatted="false">Ältere Übersetzungen</string>
     <string name="site_sermons_note" formatted="false">Klassische Predigten über diesen Abschnitt (auf Englisch).</string>
     <string name="site_sermons_on">Predigten über %1$s</string>
+    <string name="site_letters_on">Briefe zu %1$s</string>
     <string name="site_sermons_else">Weitere Predigten über %1$s</string>
     <string name="site_dict_close" formatted="false">Schließen</string>
     <string name="site_topics_label" formatted="false">Themen:</string>

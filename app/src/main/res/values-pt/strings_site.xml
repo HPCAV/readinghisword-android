@@ -69,8 +69,11 @@
     <string name="site_help_lxx" formatted="false">Mostra também como a Septuaginta, uma antiga tradução grega, traduziu a palavra.</string>
     <string name="site_sermons" formatted="false">Sermões</string>
     <string name="site_sermons_all" formatted="false">Todos os sermões</string>
+    <string name="site_tr_modern" formatted="false">Traduções modernas</string>
+    <string name="site_tr_older" formatted="false">Traduções antigas</string>
     <string name="site_sermons_note" formatted="false">Sermões clássicos pregados sobre esta passagem (em inglês).</string>
     <string name="site_sermons_on">Sermões sobre %1$s</string>
+    <string name="site_letters_on">Cartas sobre %1$s</string>
     <string name="site_sermons_else">Outros sermões sobre %1$s</string>
     <string name="site_dict_close" formatted="false">Fechar</string>
     <string name="site_topics_label" formatted="false">Temas:</string>

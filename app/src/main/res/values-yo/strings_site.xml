@@ -69,8 +69,11 @@
     <string name="site_help_lxx" formatted="false">Ó tún ń fi bí Septuagint, ìtumọ̀ Giriki ìgbàanì, ṣe túmọ̀ ọ̀rọ̀ náà hàn.</string>
     <string name="site_sermons" formatted="false">Ìwàásù</string>
     <string name="site_sermons_all" formatted="false">Gbogbo ìwàásù</string>
+    <string name="site_tr_modern" formatted="false">Àwọn ìtumọ̀ òde-òní</string>
+    <string name="site_tr_older" formatted="false">Àwọn ìtumọ̀ àtijọ́</string>
     <string name="site_sermons_note" formatted="false">Àwọn ìwàásù àtijọ́ olókìkí tí a wàásù lórí àyọkà yìí (ní èdè Gẹ̀ẹ́sì).</string>
     <string name="site_sermons_on">Ìwàásù lórí %1$s</string>
+    <string name="site_letters_on">Àwọn lẹ́tà lórí %1$s</string>
     <string name="site_sermons_else">Àwọn ìwàásù mìíràn lórí %1$s</string>
     <string name="site_dict_close" formatted="false">Pa á dé</string>
     <string name="site_topics_label" formatted="false">Àwọn kókó:</string>

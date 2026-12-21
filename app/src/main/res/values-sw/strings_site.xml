@@ -69,8 +69,11 @@
     <string name="site_help_lxx" formatted="false">Pia inaonyesha jinsi Septuaginta, tafsiri ya kale ya Kigiriki, ilivyolitafsiri neno.</string>
     <string name="site_sermons" formatted="false">Mahubiri</string>
     <string name="site_sermons_all" formatted="false">Mahubiri yote</string>
+    <string name="site_tr_modern" formatted="false">Tafsiri za kisasa</string>
+    <string name="site_tr_older" formatted="false">Tafsiri za zamani</string>
     <string name="site_sermons_note" formatted="false">Mahubiri ya zamani yaliyohubiriwa juu ya kifungu hiki (kwa Kiingereza).</string>
     <string name="site_sermons_on">Mahubiri juu ya %1$s</string>
+    <string name="site_letters_on">Barua kuhusu %1$s</string>
     <string name="site_sermons_else">Mahubiri mengine juu ya %1$s</string>
     <string name="site_dict_close" formatted="false">Funga</string>
     <string name="site_topics_label" formatted="false">Mada:</string>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_data.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="data_title">Bayananku</string>
+    <string name="data_summary">Fitarwa, shigarwa, waɗanda aka goge kwanan nan</string>
+    <string name="data_open">Bayananku…</string>
+    <string name="data_export_h">Fitarwa</string>
+    <string name="data_export_p">Adana duk abin da kuka yi a wannan manhaja (alamomin shafi, haskakawa, bayanai, abin da kuka karanta da tsarin karatunku) a cikin fayil a wurin da kuka zaɓa: wayarku, katin SD, ko babban fayil na girgije kamar Google Drive. Shafin yanar gizo ma zai iya shigar da wannan fayil.</string>
+    <string name="data_export_md">Kuma adana bayanaina a matsayin fayil na Markdown, don karantawa ko bugawa</string>
+    <string name="data_export_protect">Kare da kalmar sirri</string>
+    <string name="data_passphrase">Kalmar sirri</string>
+    <string name="data_passphrase_again">Sake rubuta kalmar sirri</string>
+    <string name="data_passphrase_warn">Babu hanyar dawo da kalmar sirri da aka manta. In babu ita, babu wanda (ko ku ma) zai iya buɗe fayil ɗin.</string>
+    <string name="data_passphrase_mismatch">Kalmomin sirrin biyu ba ɗaya ba ne.</string>
+    <string name="data_passphrase_short">Yi amfani da aƙalla haruffa 8.</string>
+    <string name="data_export_btn">Fitarwa…</string>
+    <string name="data_exporting">Ana fitarwa…</string>
+    <string name="data_export_md_next">Yanzu zaɓi inda za a adana fayil na Markdown.</string>
+    <string name="data_import_h">Shigarwa</string>
+    <string name="data_import_p">Kawo fitarwa daga shafin yanar gizo ko daga wata waya. Ana ajiye sabbin canje-canjenku; babu abin da zai ɓace, kuma kuna iya soke shigarwar.</string>
+    <string name="data_import_btn">Shigarwa…</string>
+    <string name="data_importing">Ana shigarwa…</string>
+    <string name="data_import_protected">An kare wannan fayil. Shigar da kalmar sirrinsa.</string>
+    <string name="data_wrong_passphrase">Wannan kalmar sirri ba ta buɗe wannan fayil.</string>
+    <string name="data_open_btn">Buɗe</string>
+    <string name="data_import_summary">Sababbi: %1$d · An sabunta: %2$d · An goge: %3$d · Saɓani: %4$d</string>
+    <string name="data_import_conflicts_note">Inda kwafin biyu suka canza abu ɗaya, an ajiye canjin da ya fi sabo.</string>
+    <string name="data_import_nothing">Babu sabon abu a wannan fayil.</string>
+    <string name="data_undo">Soke</string>
+    <string name="data_undone">An soke shigarwar.</string>
+    <string name="data_deleted_h">Waɗanda aka goge kwanan nan</string>
+    <string name="data_deleted_p">Alamomin shafi, haskakawa da bayanan da aka goge suna zama a nan na kwanaki 30.</string>
+    <string name="data_deleted_empty">Ba a goge komai ba a cikin kwanaki 30 da suka gabata.</string>
+    <string name="data_deleted_on">An goge %1$s</string>
+    <string name="data_restore">Maido</string>
+    <string name="data_restored">An maido.</string>
+    <string name="data_delete_forever">Goge har abada</string>
+    <string name="data_delete_forever_q">A goge wannan har abada? Ba za a iya maido da shi ba.</string>
+    <string name="data_empty_deleted">Share Waɗanda aka goge kwanan nan</string>
+    <string name="data_empty_deleted_q">A goge duk waɗannan har abada? Ba za a iya maido da su ba.</string>
+    <string name="data_deleted_count">Waɗanda aka goge kwanan nan (%1$d)</string>
+</resources>

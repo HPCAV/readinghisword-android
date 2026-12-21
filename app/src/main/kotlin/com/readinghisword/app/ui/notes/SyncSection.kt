@@ -31,6 +31,7 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
 import com.readinghisword.app.R
+import com.readinghisword.app.ui.Languages
 import com.readinghisword.app.ui.common.rhwApp
 import com.readinghisword.app.userdata.sync.SyncEngine
 import java.text.DateFormat
@@ -70,7 +71,7 @@ fun SyncSection() {
                 }
             } else {
                 val last = remember(st.lastSuccess) {
-                    DateFormat.getDateTimeInstance(DateFormat.MEDIUM, DateFormat.SHORT).format(Date(st.lastSuccess))
+                    DateFormat.getDateTimeInstance(DateFormat.MEDIUM, DateFormat.SHORT, Languages.dateLocale()).format(Date(st.lastSuccess))
                 }
                 Text(
                     if (st.lastSuccess > 0) stringResource(R.string.sync_last, last) else stringResource(R.string.sync_never),

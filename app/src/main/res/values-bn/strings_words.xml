@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_words.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="words_study_needed">%1$s-এর ইন্টারলিনিয়ার (প্রতিটি পদের নিচে হিব্রু বা গ্রীক শব্দ, তাদের অর্থ ও ব্যাকরণগত বিশ্লেষণসহ) এর অধ্যয়ন ডেটার সঙ্গে আসে।</string>
+    <string name="words_download_study">%1$s-এর অধ্যয়ন ডেটা ডাউনলোড করুন (%2$s)</string>
+    <string name="words_download_study_nosize">%1$s-এর অধ্যয়ন ডেটা ডাউনলোড করুন</string>
+    <string name="words_words_needed">প্রতিটি শব্দের অভিধান, শব্দসূচি ও ব্যবহার শব্দ-অধ্যয়নের সঙ্গে আসে।</string>
+    <string name="words_download_words">শব্দ-অধ্যয়ন ডাউনলোড করুন (%1$s)</string>
+    <string name="words_download_words_nosize">শব্দ-অধ্যয়ন ডাউনলোড করুন</string>
+    <string name="words_audio_needed">প্রতিটি শব্দের রেকর্ড করা উচ্চারণ আলাদা ডাউনলোড; ততক্ষণ ডিভাইসের কণ্ঠস্বর শব্দটি পড়ে শোনায়।</string>
+    <string name="words_download_audio">উচ্চারণ ডাউনলোড করুন (%1$s)</string>
+    <string name="words_download_audio_nosize">উচ্চারণ ডাউনলোড করুন</string>
+    <string name="words_hide_interlinear">ইন্টারলিনিয়ার বন্ধ করুন</string>
+    <string name="words_pick">কোনো শব্দের অভিধান, শব্দসূচি ও ব্যবহার দেখতে সেটিতে ট্যাপ করুন।</string>
+</resources>

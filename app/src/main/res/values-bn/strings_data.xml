@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_data.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="data_title">আপনার তথ্য</string>
+    <string name="data_summary">এক্সপোর্ট, ইমপোর্ট, সম্প্রতি মুছে ফেলা</string>
+    <string name="data_open">আপনার তথ্য…</string>
+    <string name="data_export_h">এক্সপোর্ট</string>
+    <string name="data_export_p">এই অ্যাপে আপনি যা কিছু তৈরি করেছেন (বুকমার্ক, হাইলাইট, নোট, যা পড়েছেন এবং আপনার পাঠ পরিকল্পনা) আপনার বেছে নেওয়া জায়গায় একটি ফাইলে সংরক্ষণ করুন: আপনার ফোন, SD কার্ড, বা Google Drive-এর মতো ক্লাউড ফোল্ডার। ওয়েবসাইটও এই ফাইলটি ইমপোর্ট করতে পারে।</string>
+    <string name="data_export_md">পড়া বা মুদ্রণের জন্য আমার নোট একটি Markdown ফাইলেও সংরক্ষণ করুন</string>
+    <string name="data_export_protect">পাসফ্রেজ দিয়ে সুরক্ষিত করুন</string>
+    <string name="data_passphrase">পাসফ্রেজ</string>
+    <string name="data_passphrase_again">আবার পাসফ্রেজ</string>
+    <string name="data_passphrase_warn">ভুলে যাওয়া পাসফ্রেজ পুনরুদ্ধারের কোনো উপায় নেই। এটি ছাড়া কেউ (আপনিও নন) ফাইলটি খুলতে পারবে না।</string>
+    <string name="data_passphrase_mismatch">দুটি পাসফ্রেজ এক নয়।</string>
+    <string name="data_passphrase_short">অন্তত 8টি অক্ষর ব্যবহার করুন।</string>
+    <string name="data_export_btn">এক্সপোর্ট…</string>
+    <string name="data_exporting">এক্সপোর্ট হচ্ছে…</string>
+    <string name="data_export_md_next">এখন Markdown ফাইলটি কোথায় সংরক্ষণ করবেন তা বেছে নিন।</string>
+    <string name="data_import_h">ইমপোর্ট</string>
+    <string name="data_import_p">ওয়েবসাইট বা অন্য ফোন থেকে একটি এক্সপোর্ট নিয়ে আসুন। আপনার নতুন পরিবর্তনগুলো রাখা হয়; কিছুই হারায় না, এবং ইমপোর্টটি পূর্বাবস্থায় ফেরানো যায়।</string>
+    <string name="data_import_btn">ইমপোর্ট…</string>
+    <string name="data_importing">ইমপোর্ট হচ্ছে…</string>
+    <string name="data_import_protected">এই ফাইলটি সুরক্ষিত। এর পাসফ্রেজ লিখুন।</string>
+    <string name="data_wrong_passphrase">এই পাসফ্রেজে ফাইলটি খোলে না।</string>
+    <string name="data_open_btn">খুলুন</string>
+    <string name="data_import_summary">নতুন: %1$d · আপডেট: %2$d · মুছে ফেলা: %3$d · দ্বন্দ্ব: %4$d</string>
+    <string name="data_import_conflicts_note">যেখানে দুটি কপিতেই একই আইটেম বদলেছে, সেখানে নতুন পরিবর্তনটি রাখা হয়েছে।</string>
+    <string name="data_import_nothing">ওই ফাইলে নতুন কিছু নেই।</string>
+    <string name="data_undo">পূর্বাবস্থায় ফেরান</string>
+    <string name="data_undone">ইমপোর্টটি পূর্বাবস্থায় ফেরানো হয়েছে।</string>
+    <string name="data_deleted_h">সম্প্রতি মুছে ফেলা</string>
+    <string name="data_deleted_p">মুছে ফেলা বুকমার্ক, হাইলাইট ও নোট 30 দিন এখানে থাকে।</string>
+    <string name="data_deleted_empty">গত 30 দিনে কিছু মুছে ফেলা হয়নি।</string>
+    <string name="data_deleted_on">%1$s তারিখে মুছে ফেলা হয়েছে</string>
+    <string name="data_restore">ফিরিয়ে আনুন</string>
+    <string name="data_restored">ফিরিয়ে আনা হয়েছে।</string>
+    <string name="data_delete_forever">চিরতরে মুছুন</string>
+    <string name="data_delete_forever_q">এটি চিরতরে মুছবেন? এটি আর ফিরিয়ে আনা যাবে না।</string>
+    <string name="data_empty_deleted">সম্প্রতি মুছে ফেলা খালি করুন</string>
+    <string name="data_empty_deleted_q">এগুলো সব চিরতরে মুছবেন? এগুলো আর ফিরিয়ে আনা যাবে না।</string>
+    <string name="data_deleted_count">সম্প্রতি মুছে ফেলা (%1$d)</string>
+</resources>

@@ -141,7 +141,7 @@ private fun colorLabel(name: String) = stringResource(
     },
 )
 
-/** Localized book name for the interface language (the site's book names in 25 languages). */
+/** Localized book name for the interface language (the site's book names in every interface language). */
 @Composable
 fun rememberBookNames(): Map<String, String> {
     val app = rhwApp()

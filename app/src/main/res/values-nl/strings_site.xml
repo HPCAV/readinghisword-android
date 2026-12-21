@@ -69,8 +69,11 @@
     <string name="site_help_lxx" formatted="false">Ook ziet u hoe de Septuaginta, een oude Griekse vertaling, het woord weergaf.</string>
     <string name="site_sermons" formatted="false">Preken</string>
     <string name="site_sermons_all" formatted="false">Alle preken</string>
+    <string name="site_tr_modern" formatted="false">Moderne vertalingen</string>
+    <string name="site_tr_older" formatted="false">Oudere vertalingen</string>
     <string name="site_sermons_note" formatted="false">Klassieke preken over dit gedeelte (in het Engels).</string>
     <string name="site_sermons_on">Preken over %1$s</string>
+    <string name="site_letters_on">Brieven over %1$s</string>
     <string name="site_sermons_else">Andere preken over %1$s</string>
     <string name="site_dict_close" formatted="false">Sluiten</string>
     <string name="site_topics_label" formatted="false">Onderwerpen:</string>

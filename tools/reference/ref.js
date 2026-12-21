@@ -198,6 +198,8 @@
       .replace(/[\u0966-\u096F]/g, function (d) { return String(d.charCodeAt(0) - 0x0966); })   // Devanagari digits
       .replace(/[\u0660-\u0669]/g, function (d) { return String(d.charCodeAt(0) - 0x0660); })   // Arabic-Indic digits
       .replace(/[\u06F0-\u06F9]/g, function (d) { return String(d.charCodeAt(0) - 0x06F0); })
+      .replace(/[\u09E6-\u09EF]/g, function (d) { return String(d.charCodeAt(0) - 0x09E6); })   // Bengali digits
+      .replace(/[\u1040-\u1049]/g, function (d) { return String(d.charCodeAt(0) - 0x1040); })   // Myanmar digits
       .replace(/\u060C/g, ",").replace(/\u061B/g, ";")   // Arabic comma, semicolon
       .replace(/^(\D*?\p{L})\s*«\s*([1-5])\s*»/u, "$2 $1")   // Uyghur puts a book's number after its name: «سامۇئىل «1» 3:1» = 1 Samuel 3:1
       .replace(/^([1-5])\s*-\s*(?=\p{L})/u, "$1 ");   // "1-سامۇئىل", "1-Samuel"
