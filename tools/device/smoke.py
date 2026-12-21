@@ -90,14 +90,17 @@ def main():
     shot("01-first-run")
     # A cold emulator can take a while to draw the first frame, and may show a system dialog
     # ("isn't responding", "Wait") over the app: dismiss it and start the app again, up to three times.
-    for attempt in range(3):
+    for attempt in range(5):
         if tap(r"^Continue$", timeout=40, required=False):
             break
         texts = [n.get("text") for n in nodes() if n.get("text")]
         log.append(f"first run not found (attempt {attempt + 1}); on screen: {texts[:20]}")
         print(log[-1])
-        for b in (r"^Wait$", r"^Close app$", r"^OK$"):
-            tap(b, timeout=1, required=False)
+        # Another app's "isn't responding" dialog (often the launcher on a cold emulator): close that app.
+        for b in (r"^Close app$", r"^OK$", r"^Wait$"):
+            if tap(b, timeout=1, required=False):
+                break
+        adb("shell", "am", "broadcast", "-a", "android.intent.action.CLOSE_SYSTEM_DIALOGS", check=False)
         adb("shell", "am", "start", "-W", "-n", f"{PKG}/com.readinghisword.app.MainActivity", check=False)
         time.sleep(5)
     else:
