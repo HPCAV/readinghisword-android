@@ -30,10 +30,27 @@
         <activity
             android:name=".MainActivity"
             android:exported="true"
+            android:launchMode="singleTop"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- readinghisword.com links open here (App Links, verified by the site's /.well-known/assetlinks.json).
+                 readinghisword.com only: www redirects to it. Paths the app can show; see ui/nav/SiteLinks.kt. -->
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https" />
+                <data android:host="readinghisword.com" />
+                <data android:path="/" />
+                <data android:pathPrefix="/lessons/" />
+                <data android:pathPrefix="/series/" />
+                <data android:path="/study/" />
+                <data android:path="/study" />
+                <data android:pathPattern="/..*/lessons/.*" />
+                <data android:pathPattern="/..*/series/..*" />
             </intent-filter>
         </activity>
 

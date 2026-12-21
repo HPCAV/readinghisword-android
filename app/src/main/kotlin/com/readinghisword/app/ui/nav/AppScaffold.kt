@@ -89,8 +89,17 @@ private fun rootFor(d: Destination) = when (d) {
  * picks by window size). One back stack; each tab keeps its place when you switch away and back.
  */
 @Composable
-fun AppScaffold() {
+fun AppScaffold(link: android.net.Uri? = null, onLinkHandled: () -> Unit = {}) {
     val nav = rememberNavController()
+    val app = rhwApp()
+    // A readinghisword.com link the reader tapped: go to the matching screen (SiteLinks), on top of Today.
+    androidx.compose.runtime.LaunchedEffect(link) {
+        if (link == null) return@LaunchedEffect
+        SiteLinks.route(link, app.content, app.refData)?.let { route ->
+            nav.navigate(route) { launchSingleTop = true }
+        }
+        onLinkHandled()
+    }
     val entry by nav.currentBackStackEntryAsState()
     val current = tabFor(entry?.destination?.route)
     NavigationSuiteScaffold(

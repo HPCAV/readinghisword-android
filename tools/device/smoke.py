@@ -155,6 +155,16 @@ def main():
         time.sleep(1)
         shot("13d-plan-setup")
         adb("shell", "input", "keyevent", "4")
+    # A readinghisword.com link opens the app at that verse (App Links).
+    adb("shell", "am", "start", "-W", "-a", "android.intent.action.VIEW", "-d",
+        "'https://readinghisword.com/study/#/john/3/16'", PKG, check=False)
+    time.sleep(3)
+    shot("13e-site-link-john-3-16")
+    if not find(r"^John 3$", timeout=10):
+        raise RuntimeError("a readinghisword.com link did not open John 3")
+    links = adb("shell", "pm", "get-app-links", PKG, check=False)
+    log.append("app links: " + " ".join(links.split()))
+    print(log[-1])
     # Arabic, right to left
     adb("shell", "cmd", "locale", "set-app-locales", PKG, "--locales", "ar", check=False)
     time.sleep(3)

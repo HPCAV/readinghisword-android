@@ -205,6 +205,11 @@ class ContentRepository(private val context: Context) {
 
     fun lesson(id: String): Lesson? = caches.lessonById[id]
 
+    /** The lesson whose site page is [path] ("/lessons/<slug>/"), for links to readinghisword.com. */
+    fun lessonIdForPath(path: String): String? = lessons.firstOrNull { it.path == path }?.id
+
+    fun seriesExists(slug: String): Boolean = series.any { it.slug == slug }
+
     /** Lessons of a series in teaching order (the index's order, as the site lists them; else by date). */
     fun lessonsIn(seriesSlug: String): List<Lesson> =
         lessons.filter { it.seriesSlug == seriesSlug }.sortedWith(compareBy<Lesson> { it.order }.thenBy { it.date })
