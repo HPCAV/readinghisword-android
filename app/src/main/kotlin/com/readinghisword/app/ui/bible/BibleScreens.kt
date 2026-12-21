@@ -92,6 +92,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.LayoutDirection
+import androidx.compose.ui.text.style.TextDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.readinghisword.app.R
@@ -314,6 +315,17 @@ fun ChapterScreen(
     val hasPrev = chapter > 1
     val hasNext = book != null && chapter < book.chapters
     val rtl = LocalLayoutDirection.current == LayoutDirection.Rtl
+    // Verse text runs in its Bible's direction, not the interface's: English under an Arabic interface stays left to right.
+    val verseDir = remember(chosen, generation) {
+        // Uyghur comes in Arabic and Latin script, so it (and anything unknown) goes by its text.
+        val dirs = chosen.map { val l = content.bibleInfo(it).lang.substringBefore('-').lowercase(); if (l == "ug" || l.isEmpty()) null else l in RTL_BIBLE_LANGS }
+        when {
+            dirs.isEmpty() || dirs.any { it == null } -> TextDirection.Content
+            dirs.all { it == true } -> TextDirection.Rtl
+            dirs.all { it == false } -> TextDirection.Ltr
+            else -> TextDirection.Content
+        }
+    }
     val keys = remember { FocusRequester() }
     LaunchedEffect(Unit) { runCatching { keys.requestFocus() } }
 
@@ -420,7 +432,7 @@ fun ChapterScreen(
                                     append(m[v] ?: "—")
                                 }
                             },
-                            style = MaterialTheme.typography.bodyLarge.let { it.copy(fontSize = it.fontSize * scale, lineHeight = 28.sp * scale) },
+                            style = MaterialTheme.typography.bodyLarge.let { it.copy(fontSize = it.fontSize * scale, lineHeight = 28.sp * scale, textDirection = verseDir) },
                             modifier = Modifier.weight(1f),
                         )
                         if (m?.bookmarked == true) {
@@ -550,3 +562,6 @@ private fun copyText(context: Context, text: String) {
 
 @Suppress("unused")
 private val divider = @Composable { HorizontalDivider() }
+
+/** Languages (ISO 639) whose Bibles are written right to left. */
+private val RTL_BIBLE_LANGS = setOf("ar", "arb", "he", "heb", "hbo", "fa", "pes", "ur", "urd", "yi", "ps", "sd", "dv", "ckb", "syc", "arc")
