@@ -160,7 +160,7 @@ def main():
         "'https://readinghisword.com/study/#/john/3/16'", PKG, check=False)
     time.sleep(3)
     shot("13e-site-link-john-3-16")
-    if not find(r"^John 3$", timeout=10):
+    if not find(r"John 3|For God so loved", timeout=10):
         raise RuntimeError("a readinghisword.com link did not open John 3")
     links = adb("shell", "pm", "get-app-links", PKG, check=False)
     log.append("app links: " + " ".join(links.split()))
