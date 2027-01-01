@@ -1,0 +1,38 @@
+shot 01-first-run
+tap ^Continue$
+shot 02-today
+tap ^Lessons$
+shot 03-lessons
+tap In the Beginning
+shot 04-series
+tap ^Genesis 1$
+shot 05-lesson
+shot 06-lesson-scrolled
+tap ^Study$
+shot 07-bible-home
+tap ^John$
+shot 08-chapters
+tap ^3$
+shot 09-john-3
+tap ^BSB$
+shot 10-john-3-kjv-bsb
+skip (not found) ^16 |^16\. 
+shot 11-verse-sheet
+tap ^Study helps$
+shot 11b-study-helps
+tap ^Notes$
+shot 12-notes
+tap ^More$
+shot 13-more
+tap ^Your data$
+shot 13b-your-data
+tap ^Sermons$
+shot 13c-sermons
+tap ^Plan$
+tap Start a reading plan
+shot 13d-plan-setup
+shot 13e-site-link-john-3-16
+site link shows John 3: True
+app links: com.readinghisword.app: ID: 133fb23b-70e6-4ab4-9df2-a6c39bd763c6 Signatures: [DE:41:47:2B:BE:55:D1:D3:01:3E:55:48:C9:F5:31:89:41:95:78:8B:06:99:C5:18:F5:53:B8:7F:E4:DB:76:0A] Domain verification state: readinghisword.com: legacy_failure
+shot 14-arabic
+
