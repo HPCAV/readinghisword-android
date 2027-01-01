@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_share.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="share_notes_title">ھەمبەھىرلەيدىغان خاتىرىلەرنى تاللاڭ</string>
+    <string name="share_notes_count">تاللانغىنى: %1$d</string>
+    <string name="share_notes_p">خالىغانلىرىڭىزغا بەلگە قويۇڭ، ئاندىن ئۇلارنى AI سۆھبىتى ياكى ئېلخەت قاتارلىق باشقا ئەپكە ھەمبەھىرلەڭ ياكى كۆچۈرۈڭ. ئۇلار پەقەت سىز ئەۋەتكەن جايغىلا بارىدۇ.</string>
+    <string name="share_notes_all">ھەممىنى تاللاش</string>
+    <string name="share_notes_none">تاللاشنى بىكار قىلىش</string>
+    <string name="share_notes_too_long">بۇ كۆچۈرۈشكە بەك ئۇزۇن. ئۇنىڭ ئورنىغا «ھەمبەھىرلەش»نى ئىشلىتىڭ.</string>
+</resources>

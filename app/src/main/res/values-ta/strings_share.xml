@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_share.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="share_notes_title">பகிர வேண்டிய குறிப்புகளைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="share_notes_count">தேர்ந்தெடுத்தவை: %1$d</string>
+    <string name="share_notes_p">வேண்டியவற்றைக் குறியிட்டு, AI அரட்டை அல்லது மின்னஞ்சல் போன்ற வேறு செயலிக்குப் பகிரவும் அல்லது நகலெடுக்கவும். நீங்கள் அனுப்பும் இடத்திற்கு மட்டுமே அவை செல்லும்.</string>
+    <string name="share_notes_all">அனைத்தையும் தேர்ந்தெடு</string>
+    <string name="share_notes_none">தேர்வை நீக்கு</string>
+    <string name="share_notes_too_long">நகலெடுக்க இது மிக அதிகம். அதற்குப் பதிலாக “பகிருங்கள்” என்பதைப் பயன்படுத்தவும்.</string>
+</resources>

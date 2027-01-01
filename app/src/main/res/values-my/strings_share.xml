@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_share.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="share_notes_title">မျှဝေမည့် မှတ်စုများကို ရွေးပါ</string>
+    <string name="share_notes_count">ရွေးထားသည်- %1$d</string>
+    <string name="share_notes_p">လိုချင်သည်များကို အမှန်ခြစ်ပါ၊ ထို့နောက် AI ချတ် သို့မဟုတ် အီးမေးလ်ကဲ့သို့ အခြားအက်ပ်သို့ မျှဝေပါ သို့မဟုတ် ကူးယူပါ။ သင်ပို့သည့်နေရာသို့သာ ရောက်ပါသည်။</string>
+    <string name="share_notes_all">အားလုံးကို ရွေးရန်</string>
+    <string name="share_notes_none">ရွေးချယ်မှုကို ဖျက်ရန်</string>
+    <string name="share_notes_too_long">ကူးယူရန် များလွန်းသည်။ ယင်းအစား “မျှဝေရန်” ကို သုံးပါ။</string>
+</resources>

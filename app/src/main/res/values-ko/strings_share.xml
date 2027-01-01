@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_share.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="share_notes_title">공유할 메모 선택</string>
+    <string name="share_notes_count">선택됨: %1$d</string>
+    <string name="share_notes_p">원하는 항목을 선택한 다음 AI 채팅이나 이메일 같은 다른 앱으로 공유하거나 복사하세요. 메모는 보내신 곳으로만 전달됩니다.</string>
+    <string name="share_notes_all">모두 선택</string>
+    <string name="share_notes_none">선택 해제</string>
+    <string name="share_notes_too_long">복사하기에는 너무 많습니다. 대신 공유를 사용하세요.</string>
+</resources>

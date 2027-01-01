@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_share.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="share_notes_title">साझा करने के लिए नोट्स चुनें</string>
+    <string name="share_notes_count">चुने गए: %1$d</string>
+    <string name="share_notes_p">जो चाहिए उन पर निशान लगाएँ, फिर उन्हें किसी दूसरे ऐप में साझा या कॉपी करें, जैसे AI चैट या ईमेल। वे केवल वहीं जाते हैं जहाँ आप भेजते हैं।</string>
+    <string name="share_notes_all">सभी चुनें</string>
+    <string name="share_notes_none">चयन हटाएँ</string>
+    <string name="share_notes_too_long">यह कॉपी करने के लिए बहुत ज़्यादा है। इसके बजाय “साझा करें” का उपयोग करें।</string>
+</resources>

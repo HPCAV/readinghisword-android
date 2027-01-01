@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_share.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="share_notes_title">పంచుకోవలసిన గమనికలను ఎంచుకోండి</string>
+    <string name="share_notes_count">ఎంచుకున్నవి: %1$d</string>
+    <string name="share_notes_p">మీకు కావలసిన వాటిని గుర్తించి, AI చాట్ లేదా ఇమెయిల్ వంటి మరో యాప్‌కు పంచుకోండి లేదా కాపీ చేయండి. మీరు పంపిన చోటికే అవి వెళ్తాయి.</string>
+    <string name="share_notes_all">అన్నీ ఎంచుకోండి</string>
+    <string name="share_notes_none">ఎంపికను తీసివేయండి</string>
+    <string name="share_notes_too_long">కాపీ చేయడానికి ఇది చాలా ఎక్కువ. బదులుగా “పంచుకోండి” ఉపయోగించండి.</string>
+</resources>

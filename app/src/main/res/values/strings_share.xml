@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="share_notes_title">Choose notes to share</string>
+    <string name="share_notes_count">Selected: %1$d</string>
+    <string name="share_notes_p">Tick the ones you want, then share or copy them into another app, such as an AI chat or an email. They go only where you send them.</string>
+    <string name="share_notes_all">Select all</string>
+    <string name="share_notes_none">Clear</string>
+    <string name="share_notes_too_long">That is too much to copy. Use Share instead.</string>
+</resources>

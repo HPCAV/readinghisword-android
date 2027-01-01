@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_share.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="share_notes_title">选择要分享的笔记</string>
+    <string name="share_notes_count">已选：%1$d</string>
+    <string name="share_notes_p">勾选您需要的笔记，然后分享或复制到其他应用，例如 AI 聊天或电子邮件。笔记只会发送到您指定的地方。</string>
+    <string name="share_notes_all">全选</string>
+    <string name="share_notes_none">清除选择</string>
+    <string name="share_notes_too_long">内容太多，无法复制。请改用“分享”。</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_share.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="share_notes_title">Zaɓi bayanan da za a raba</string>
+    <string name="share_notes_count">An zaɓa: %1$d</string>
+    <string name="share_notes_p">Yi wa waɗanda kake so alama, sannan ka raba su ko ka kwafa su zuwa wata manhaja, kamar hirar AI ko imel. Suna zuwa inda ka aika su kawai.</string>
+    <string name="share_notes_all">Zaɓi duka</string>
+    <string name="share_notes_none">Share zaɓi</string>
+    <string name="share_notes_too_long">Wannan ya yi yawa a kwafa. Yi amfani da Raba maimakon haka.</string>
+</resources>

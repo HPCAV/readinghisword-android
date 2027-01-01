@@ -355,6 +355,10 @@ class UserDataStore(
     fun exportMarkdown(bookOrder: (String) -> Int? = { null }, bookName: (String) -> String? = { null }): String =
         MarkdownExport.render(_data.value, today(clock()), bookOrder, bookName)
 
+    /** The marks the reader picked, as text to share with or paste into another app. */
+    fun shareMarkdown(keys: Set<String>, bookOrder: (String) -> Int? = { null }, bookName: (String) -> String? = { null }): String =
+        MarkdownExport.renderForSharing(_data.value, keys, bookOrder, bookName)
+
     // ---------- import ----------
 
     class PassphraseNeeded : Exception("this file is protected with a passphrase")

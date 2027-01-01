@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_share.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="share_notes_title">শেয়ার করার নোট বেছে নিন</string>
+    <string name="share_notes_count">বাছাই করা: %1$d</string>
+    <string name="share_notes_p">যেগুলো চান সেগুলোতে টিক দিন, তারপর AI চ্যাট বা ইমেলের মতো অন্য অ্যাপে শেয়ার বা কপি করুন। আপনি যেখানে পাঠান, সেগুলো শুধু সেখানেই যায়।</string>
+    <string name="share_notes_all">সব বেছে নিন</string>
+    <string name="share_notes_none">বাছাই মুছুন</string>
+    <string name="share_notes_too_long">কপি করার জন্য এটি অনেক বেশি। এর বদলে “শেয়ার করুন” ব্যবহার করুন।</string>
+</resources>

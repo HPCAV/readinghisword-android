@@ -54,6 +54,18 @@
             </intent-filter>
         </activity>
 
+        <!-- Lends one file to the app the reader picks in the share sheet, when the chosen notes are too long to
+             send as plain text (ui/notes/ShareNotes.kt). Only cache/shared-notes/ is reachable. -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.shared"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/shared_paths" />
+        </provider>
+
         <!-- Per-app language on Android 12 and older: AppCompat stores the reader's choice itself. -->
         <service
             android:name="androidx.appcompat.app.AppLocalesMetadataHolderService"

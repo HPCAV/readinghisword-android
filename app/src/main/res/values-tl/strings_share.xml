@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_share.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="share_notes_title">Pumili ng mga talang ibabahagi</string>
+    <string name="share_notes_count">Napili: %1$d</string>
+    <string name="share_notes_p">Lagyan ng tsek ang mga gusto mo, saka ibahagi o kopyahin sa ibang app, gaya ng AI chat o email. Pupunta lang ang mga ito kung saan mo ipadadala.</string>
+    <string name="share_notes_all">Piliin lahat</string>
+    <string name="share_notes_none">Alisin ang pagpili</string>
+    <string name="share_notes_too_long">Masyadong marami ito para kopyahin. Gamitin ang Ibahagi.</string>
+</resources>

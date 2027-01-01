@@ -132,4 +132,18 @@ class ExportFormatTest {
         assertTrue(md, md.contains("#### Section 3"))
         assertFalse("deleted marks are left out", md.contains("I AM"))
     }
+
+    @Test
+    fun sharingHoldsOnlyThePickedMarksAndLabelsNotes() {
+        val md = MarkdownExport.renderForSharing(
+            TestData.sample(), setOf("v:genesis/1/1", "o:lesson1:2", "v:exodus/3/14"),
+            bookName = { it.replaceFirstChar(Char::uppercase) }, zone = java.time.ZoneOffset.UTC,
+        )
+        assertTrue(md, md.contains("#### Genesis 1:1\n\n> In the beginning God created the heaven and the earth. (KJV)"))
+        assertTrue(md, md.contains("**My note:** Creator"))
+        assertTrue(md, md.contains("> God speaks"))
+        assertTrue(md, md.contains("**My note:** Word"))
+        assertFalse("not picked", md.contains("John 3:16"))
+        assertFalse("deleted marks are left out even if picked", md.contains("I AM"))
+    }
 }

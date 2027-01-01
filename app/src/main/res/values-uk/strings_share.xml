@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_share.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="share_notes_title">Виберіть нотатки, щоб поділитися</string>
+    <string name="share_notes_count">Вибрано: %1$d</string>
+    <string name="share_notes_p">Позначте потрібні, а потім поділіться ними або скопіюйте в інший застосунок, наприклад у чат зі ШІ чи електронний лист. Вони потраплять лише туди, куди ви їх надішлете.</string>
+    <string name="share_notes_all">Вибрати все</string>
+    <string name="share_notes_none">Очистити вибір</string>
+    <string name="share_notes_too_long">Це забагато для копіювання. Скористайтеся кнопкою «Поділитися».</string>
+</resources>
