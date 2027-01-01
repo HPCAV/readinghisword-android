@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_share.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="share_notes_title">Chọn ghi chú để chia sẻ</string>
+    <string name="share_notes_count">Đã chọn: %1$d</string>
+    <string name="share_notes_p">Đánh dấu những mục bạn muốn, rồi chia sẻ hoặc sao chép sang ứng dụng khác, như trò chuyện AI hoặc email. Chúng chỉ đến nơi bạn gửi.</string>
+    <string name="share_notes_all">Chọn tất cả</string>
+    <string name="share_notes_none">Bỏ chọn</string>
+    <string name="share_notes_too_long">Quá dài để sao chép. Hãy dùng Chia sẻ.</string>
+</resources>

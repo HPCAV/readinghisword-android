@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_share.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="share_notes_title">Выберите заметки, чтобы поделиться</string>
+    <string name="share_notes_count">Выбрано: %1$d</string>
+    <string name="share_notes_p">Отметьте нужные, затем поделитесь ими или скопируйте в другое приложение, например в чат с ИИ или письмо. Они попадут только туда, куда вы их отправите.</string>
+    <string name="share_notes_all">Выбрать все</string>
+    <string name="share_notes_none">Снять выбор</string>
+    <string name="share_notes_too_long">Это слишком много для копирования. Используйте «Поделиться».</string>
+</resources>

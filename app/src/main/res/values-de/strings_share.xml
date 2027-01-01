@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_share.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="share_notes_title">Notizen zum Teilen auswählen</string>
+    <string name="share_notes_count">Ausgewählt: %1$d</string>
+    <string name="share_notes_p">Markieren Sie die gewünschten und teilen oder kopieren Sie sie dann in eine andere App, etwa einen KI-Chat oder eine E-Mail. Sie gehen nur dorthin, wohin Sie sie senden.</string>
+    <string name="share_notes_all">Alle auswählen</string>
+    <string name="share_notes_none">Auswahl aufheben</string>
+    <string name="share_notes_too_long">Das ist zu viel zum Kopieren. Nutzen Sie stattdessen „Teilen“.</string>
+</resources>

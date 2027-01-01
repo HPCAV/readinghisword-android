@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_share.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="share_notes_title">Chwazi nòt pou pataje</string>
+    <string name="share_notes_count">Chwazi: %1$d</string>
+    <string name="share_notes_p">Make sa ou vle yo, epi pataje yo oswa kopye yo nan yon lòt aplikasyon, tankou yon chat IA oswa yon imèl. Yo ale sèlman kote ou voye yo.</string>
+    <string name="share_notes_all">Chwazi tout</string>
+    <string name="share_notes_none">Retire chwa yo</string>
+    <string name="share_notes_too_long">Sa twòp pou kopye. Sèvi ak Pataje pito.</string>
+</resources>

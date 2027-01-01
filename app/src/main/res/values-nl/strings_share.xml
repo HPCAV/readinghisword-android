@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_share.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="share_notes_title">Kies notities om te delen</string>
+    <string name="share_notes_count">Geselecteerd: %1$d</string>
+    <string name="share_notes_p">Vink aan wat u wilt en deel of kopieer het dan naar een andere app, zoals een AI-chat of een e-mail. Uw notities gaan alleen naar waar u ze stuurt.</string>
+    <string name="share_notes_all">Alles selecteren</string>
+    <string name="share_notes_none">Selectie wissen</string>
+    <string name="share_notes_too_long">Dit is te veel om te kopiëren. Gebruik Delen.</string>
+</resources>

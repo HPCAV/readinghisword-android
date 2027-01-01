@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_share.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="share_notes_title">Chagua madokezo ya kushiriki</string>
+    <string name="share_notes_count">Yaliyochaguliwa: %1$d</string>
+    <string name="share_notes_p">Weka alama kwenye unayotaka, kisha uyashiriki au uyanakili kwenye programu nyingine, kama gumzo la AI au barua pepe. Yanaenda tu unakoyatuma.</string>
+    <string name="share_notes_all">Chagua yote</string>
+    <string name="share_notes_none">Ondoa uteuzi</string>
+    <string name="share_notes_too_long">Ni mengi mno kunakili. Tumia Shiriki badala yake.</string>
+</resources>

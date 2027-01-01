@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_share.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="share_notes_title">Pona makomi ya kokabola</string>
+    <string name="share_notes_count">Oyo eponami: %1$d</string>
+    <string name="share_notes_p">Tyá elembo na oyo olingi, na nsima kabola yango to kopi yango na application mosusu, lokola chat ya AI to email. Ekendaka kaka esika otindi yango.</string>
+    <string name="share_notes_all">Pona nyonso</string>
+    <string name="share_notes_none">Longola oyo eponami</string>
+    <string name="share_notes_too_long">Ezali mingi koleka mpo na kokopi. Salelá Kabola.</string>
+</resources>

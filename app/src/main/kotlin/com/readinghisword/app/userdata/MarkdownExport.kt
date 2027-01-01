@@ -11,7 +11,8 @@ import java.util.Locale
  * The human-readable notes export (readinghisword-notes-<date>.md): Bible marks grouped by book in Bible order,
  * then lesson marks grouped by lesson, each under a heading with its reference, the quoted text, highlight
  * color, bookmark and date, then the note. Quotes are what the mark already holds (outline snippets and free
- * Bible versions only; the app never stores licensed text). Pure, for tests.
+ * Bible versions only; the app never stores licensed text). [renderForSharing] is the same layout for the items
+ * the reader picked to send to another app. Pure, for tests.
  */
 object MarkdownExport {
     /**
@@ -25,11 +26,39 @@ object MarkdownExport {
         bookName: (String) -> String? = { null },
         zone: ZoneId = ZoneId.systemDefault(),
     ): String {
+        val head = "# Reading His Word — my notes\n\nExported $exportedOn. ${ExportFormat.LICENSE}\n"
+        return build(data.marks.values, head, noteLabel = null, bookOrder, bookName, zone)
+    }
+
+    /**
+     * Only the marks in [keys], opening with a few lines that tell a reader who has never seen the app (a person or
+     * an AI chat) what is quoted and what the reader wrote. Each note is labelled, so the two can't be confused.
+     */
+    fun renderForSharing(
+        data: ReaderData,
+        keys: Set<String>,
+        bookOrder: (String) -> Int? = { null },
+        bookName: (String) -> String? = { null },
+        zone: ZoneId = ZoneId.systemDefault(),
+    ): String = build(data.marks.filterKeys { it in keys }.values, SHARE_HEAD, noteLabel = "**My note:** ", bookOrder, bookName, zone)
+
+    private const val SHARE_HEAD = "# My Bible study notes\n\n" +
+        "From the Reading His Word app (readinghisword.com). Each item is headed by its Bible passage or lesson. " +
+        "Lines starting with \">\" quote the Bible (version in parentheses) or a lesson outline. " +
+        "Text after \"My note:\" is what I wrote.\n"
+
+    private fun build(
+        marks: Collection<MarkRec>,
+        head: String,
+        noteLabel: String?,
+        bookOrder: (String) -> Int?,
+        bookName: (String) -> String?,
+        zone: ZoneId,
+    ): String {
         val dateFmt = DateTimeFormatter.ofPattern("d MMM yyyy", Locale.US).withZone(zone)
-        val live = data.marks.values.filter { !it.isDeleted && it.hasContent }
+        val live = marks.filter { !it.isDeleted && it.hasContent }
         val sb = StringBuilder()
-        sb.append("# Reading His Word — my notes\n\n")
-        sb.append("Exported $exportedOn. ${ExportFormat.LICENSE}\n")
+        sb.append(head)
         if (live.isEmpty()) {
             sb.append("\nNo bookmarks, highlights or notes yet.\n")
             return sb.toString()
@@ -55,7 +84,7 @@ object MarkdownExport {
             if (flags.isNotEmpty()) sb.append('*').append(flags.joinToString(" · ")).append("*\n")
             if (m.tags.isNotEmpty()) sb.append("Tags: ").append(m.tags.joinToString(", ")).append('\n')
             val note = m.s("note")
-            if (note.isNotBlank()) sb.append('\n').append(note.trim()).append('\n')
+            if (note.isNotBlank()) sb.append('\n').append(noteLabel.orEmpty()).append(note.trim()).append('\n')
         }
 
         // Bible: v:<book>/<c>/<v> and vr:<book>/<c1>:<v1>-<c2>:<v2>

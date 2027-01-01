@@ -15,7 +15,7 @@ import re, sys, os
 from collections import OrderedDict
 
 FILES = ["strings.xml", "strings_data.xml", "strings_sync.xml", "strings_words.xml",
-         "strings_passage.xml", "strings_sermons.xml", "strings_feedback.xml"]
+         "strings_passage.xml", "strings_sermons.xml", "strings_feedback.xml", "strings_share.xml"]
 HEADER = ("<!-- App-only strings: machine translation from values/%s, awaiting native review "
           "(docs/i18n-review.md). -->")
 

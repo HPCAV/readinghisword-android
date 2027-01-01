@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_share.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="share_notes_title">የሚያጋሩትን ማስታወሻዎች ይምረጡ</string>
+    <string name="share_notes_count">የተመረጡ፦ %1$d</string>
+    <string name="share_notes_p">የሚፈልጓቸውን ምልክት ያድርጉባቸው፣ ከዚያ ወደ ሌላ መተግበሪያ ያጋሯቸው ወይም ይቅዷቸው፤ ለምሳሌ ወደ AI ውይይት ወይም ኢሜይል። የሚሄዱት እርስዎ ወደላኩበት ብቻ ነው።</string>
+    <string name="share_notes_all">ሁሉንም ይምረጡ</string>
+    <string name="share_notes_none">ምርጫውን ያጽዱ</string>
+    <string name="share_notes_too_long">ይህ ለመቅዳት በጣም ብዙ ነው። በምትኩ «ያጋሩ»ን ይጠቀሙ።</string>
+</resources>

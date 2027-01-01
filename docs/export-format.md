@@ -166,3 +166,10 @@ persistable permission to it and nothing else. Code: `app/…/userdata/sync/`.
 
 Tests: `SyncEngineTest` (three devices in every order through a plain directory behind the same `SyncFolder`
 interface the SAF folder implements; a write cut off half-way; passphrases right and wrong; compaction).
+
+## Shared notes (Notes › share button)
+
+The bookmarks, highlights and notes the reader ticks, as text for another app (an AI chat, an email): the same
+layout as the Markdown notes, opening with a short explanation of what is quoted, and with `**My note:**` before
+each note. It goes through Android's share sheet or the clipboard, to the app the reader picks; over 100,000
+characters it is shared as a `.txt` file. It is not read back by the importer.

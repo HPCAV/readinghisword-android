@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_share.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="share_notes_title">Yan àkọsílẹ̀ láti pín</string>
+    <string name="share_notes_count">Tí a yàn: %1$d</string>
+    <string name="share_notes_p">Fi àmì sí àwọn tí o fẹ́, lẹ́yìn náà pín wọn tàbí ṣe àdàkọ wọn sínú áàpù mìíràn, bíi ìjíròrò AI tàbí ímeèlì. Ibi tí o bá fi wọ́n ránṣẹ́ sí nìkan ni wọ́n ń lọ.</string>
+    <string name="share_notes_all">Yan gbogbo rẹ̀</string>
+    <string name="share_notes_none">Mú àṣàyàn kúrò</string>
+    <string name="share_notes_too_long">Èyí ti pọ̀ jù láti ṣe àdàkọ. Lo Pín in dípò rẹ̀.</string>
+</resources>

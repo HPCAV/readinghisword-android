@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_share.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="share_notes_title">اختر الملاحظات للمشاركة</string>
+    <string name="share_notes_count">المحدَّد: %1$d</string>
+    <string name="share_notes_p">حدِّد ما تريده، ثم شاركه أو انسخه إلى تطبيق آخر، مثل محادثة ذكاء اصطناعي أو رسالة بريد إلكتروني. لا تذهب ملاحظاتك إلا إلى حيث ترسلها.</string>
+    <string name="share_notes_all">تحديد الكل</string>
+    <string name="share_notes_none">مسح التحديد</string>
+    <string name="share_notes_too_long">هذا أطول من أن يُنسخ. استخدم «مشاركة» بدلاً من ذلك.</string>
+</resources>

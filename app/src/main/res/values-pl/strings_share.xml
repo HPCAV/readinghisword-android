@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App-only strings: machine translation from values/strings_share.xml, awaiting native review (docs/i18n-review.md). -->
+<resources>
+    <string name="share_notes_title">Wybierz notatki do udostępnienia</string>
+    <string name="share_notes_count">Wybrano: %1$d</string>
+    <string name="share_notes_p">Zaznacz te, które chcesz, a potem udostępnij je lub skopiuj do innej aplikacji, na przykład czatu AI albo e-maila. Trafią tylko tam, dokąd je wyślesz.</string>
+    <string name="share_notes_all">Zaznacz wszystko</string>
+    <string name="share_notes_none">Wyczyść wybór</string>
+    <string name="share_notes_too_long">To za dużo do skopiowania. Użyj opcji Udostępnij.</string>
+</resources>
